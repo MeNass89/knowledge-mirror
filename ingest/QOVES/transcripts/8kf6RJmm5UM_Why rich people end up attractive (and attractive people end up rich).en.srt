@@ -1,0 +1,1225 @@
+1
+00:00:00,000 --> 00:00:01,670
+
+You've probably heard the phrase the
+
+2
+00:00:01,670 --> 00:00:01,680
+You've probably heard the phrase the
+ 
+
+3
+00:00:01,680 --> 00:00:03,270
+You've probably heard the phrase the
+rich and the beautiful before.
+
+4
+00:00:03,270 --> 00:00:03,280
+rich and the beautiful before.
+ 
+
+5
+00:00:03,280 --> 00:00:05,110
+rich and the beautiful before.
+Attractive people seem to end up with
+
+6
+00:00:05,110 --> 00:00:05,120
+Attractive people seem to end up with
+ 
+
+7
+00:00:05,120 --> 00:00:07,230
+Attractive people seem to end up with
+money and people with money seem to end
+
+8
+00:00:07,230 --> 00:00:07,240
+money and people with money seem to end
+ 
+
+9
+00:00:07,240 --> 00:00:09,270
+money and people with money seem to end
+up looking attractive. It feels like an
+
+10
+00:00:09,270 --> 00:00:09,280
+up looking attractive. It feels like an
+ 
+
+11
+00:00:09,280 --> 00:00:11,350
+up looking attractive. It feels like an
+unfair coincidence, but is it really?
+
+12
+00:00:11,350 --> 00:00:11,360
+unfair coincidence, but is it really?
+ 
+
+13
+00:00:11,360 --> 00:00:12,990
+unfair coincidence, but is it really?
+Try it yourself. One of these people
+
+14
+00:00:12,990 --> 00:00:13,000
+Try it yourself. One of these people
+ 
+
+15
+00:00:13,000 --> 00:00:15,150
+Try it yourself. One of these people
+earns 40,000 a year and the other one
+
+16
+00:00:15,150 --> 00:00:15,160
+earns 40,000 a year and the other one
+ 
+
+17
+00:00:15,160 --> 00:00:17,510
+earns 40,000 a year and the other one
+earns 100,000. Now guess which one earns
+
+18
+00:00:17,510 --> 00:00:17,520
+earns 100,000. Now guess which one earns
+ 
+
+19
+00:00:17,520 --> 00:00:19,390
+earns 100,000. Now guess which one earns
+more. The probability that you picked
+
+20
+00:00:19,390 --> 00:00:19,400
+more. The probability that you picked
+ 
+
+21
+00:00:19,400 --> 00:00:21,190
+more. The probability that you picked
+the one on the right is roughly two in
+
+22
+00:00:21,190 --> 00:00:21,200
+the one on the right is roughly two in
+ 
+
+23
+00:00:21,200 --> 00:00:22,870
+the one on the right is roughly two in
+three. That number comes from research
+
+24
+00:00:22,870 --> 00:00:22,880
+three. That number comes from research
+ 
+
+25
+00:00:22,880 --> 00:00:24,870
+three. That number comes from research
+by Bjornstedt and Roth where people sort
+
+26
+00:00:24,870 --> 00:00:24,880
+by Bjornstedt and Roth where people sort
+ 
+
+27
+00:00:24,880 --> 00:00:27,150
+by Bjornstedt and Roth where people sort
+faces into rich or poor from a single
+
+28
+00:00:27,150 --> 00:00:27,160
+faces into rich or poor from a single
+ 
+
+29
+00:00:27,160 --> 00:00:29,390
+faces into rich or poor from a single
+photo. They got it right far more often
+
+30
+00:00:29,390 --> 00:00:29,400
+photo. They got it right far more often
+ 
+
+31
+00:00:29,400 --> 00:00:31,110
+photo. They got it right far more often
+than just random chance. A job
+
+32
+00:00:31,110 --> 00:00:31,120
+than just random chance. A job
+ 
+
+33
+00:00:31,120 --> 00:00:33,150
+than just random chance. A job
+interview, a sales call, an investor
+
+34
+00:00:33,150 --> 00:00:33,160
+interview, a sales call, an investor
+ 
+
+35
+00:00:33,160 --> 00:00:34,670
+interview, a sales call, an investor
+pitch for your startup. Within the first
+
+36
+00:00:34,670 --> 00:00:34,680
+pitch for your startup. Within the first
+ 
+
+37
+00:00:34,680 --> 00:00:36,630
+pitch for your startup. Within the first
+second of seeing a face, your brain on
+
+38
+00:00:36,630 --> 00:00:36,640
+second of seeing a face, your brain on
+ 
+
+39
+00:00:36,640 --> 00:00:38,070
+second of seeing a face, your brain on
+the other side has already decided
+
+40
+00:00:38,070 --> 00:00:38,080
+the other side has already decided
+ 
+
+41
+00:00:38,080 --> 00:00:39,670
+the other side has already decided
+whether this person looks competent,
+
+42
+00:00:39,670 --> 00:00:39,680
+whether this person looks competent,
+ 
+
+43
+00:00:39,680 --> 00:00:41,230
+whether this person looks competent,
+honest, and worth paying more.
+
+44
+00:00:41,230 --> 00:00:41,240
+honest, and worth paying more.
+ 
+
+45
+00:00:41,240 --> 00:00:42,590
+honest, and worth paying more.
+Psychologists have a name for this and
+
+46
+00:00:42,590 --> 00:00:42,600
+Psychologists have a name for this and
+ 
+
+47
+00:00:42,600 --> 00:00:43,630
+Psychologists have a name for this and
+you've probably heard of it. It's the
+
+48
+00:00:43,630 --> 00:00:43,640
+you've probably heard of it. It's the
+ 
+
+49
+00:00:43,640 --> 00:00:45,670
+you've probably heard of it. It's the
+halo effect. Across decades of studies,
+
+50
+00:00:45,670 --> 00:00:45,680
+halo effect. Across decades of studies,
+ 
+
+51
+00:00:45,680 --> 00:00:47,070
+halo effect. Across decades of studies,
+people consistently rate attractive
+
+52
+00:00:47,070 --> 00:00:47,080
+people consistently rate attractive
+ 
+
+53
+00:00:47,080 --> 00:00:48,870
+people consistently rate attractive
+strangers as more intelligent, more
+
+54
+00:00:48,870 --> 00:00:48,880
+strangers as more intelligent, more
+ 
+
+55
+00:00:48,880 --> 00:00:51,230
+strangers as more intelligent, more
+competent, more honest, more trustworthy
+
+56
+00:00:51,230 --> 00:00:51,240
+competent, more honest, more trustworthy
+ 
+
+57
+00:00:51,240 --> 00:00:53,110
+competent, more honest, more trustworthy
+with nothing to go on but the face
+
+58
+00:00:53,110 --> 00:00:53,120
+with nothing to go on but the face
+ 
+
+59
+00:00:53,120 --> 00:00:55,030
+with nothing to go on but the face
+alone. And two economists, Hamermesh and
+
+60
+00:00:55,030 --> 00:00:55,040
+alone. And two economists, Hamermesh and
+ 
+
+61
+00:00:55,040 --> 00:00:56,550
+alone. And two economists, Hamermesh and
+Biddle, actually tried to put a dollar
+
+62
+00:00:56,550 --> 00:00:56,560
+Biddle, actually tried to put a dollar
+ 
+
+63
+00:00:56,560 --> 00:00:58,350
+Biddle, actually tried to put a dollar
+value on that bias and they called it
+
+64
+00:00:58,350 --> 00:00:58,360
+value on that bias and they called it
+ 
+
+65
+00:00:58,360 --> 00:00:59,990
+value on that bias and they called it
+the beauty premium. Their work suggests
+
+66
+00:00:59,990 --> 00:01:00,000
+the beauty premium. Their work suggests
+ 
+
+67
+00:01:00,000 --> 00:01:02,630
+the beauty premium. Their work suggests
+that above average looks pays roughly 5%
+
+68
+00:01:02,630 --> 00:01:02,640
+that above average looks pays roughly 5%
+ 
+
+69
+00:01:02,640 --> 00:01:04,590
+that above average looks pays roughly 5%
+more per year than average. Below
+
+70
+00:01:04,590 --> 00:01:04,600
+more per year than average. Below
+ 
+
+71
+00:01:04,600 --> 00:01:06,870
+more per year than average. Below
+average looks costs 5 to 10% less.
+
+72
+00:01:06,870 --> 00:01:06,880
+average looks costs 5 to 10% less.
+ 
+
+73
+00:01:06,880 --> 00:01:09,190
+average looks costs 5 to 10% less.
+Across almost every kind of job we see
+
+74
+00:01:09,190 --> 00:01:09,200
+Across almost every kind of job we see
+ 
+
+75
+00:01:09,200 --> 00:01:10,870
+Across almost every kind of job we see
+this. Even in a field like law where
+
+76
+00:01:10,870 --> 00:01:10,880
+this. Even in a field like law where
+ 
+
+77
+00:01:10,880 --> 00:01:12,910
+this. Even in a field like law where
+people are supposedly judged on talent
+
+78
+00:01:12,910 --> 00:01:12,920
+people are supposedly judged on talent
+ 
+
+79
+00:01:12,920 --> 00:01:14,390
+people are supposedly judged on talent
+and billable hours, not on what they
+
+80
+00:01:14,390 --> 00:01:14,400
+and billable hours, not on what they
+ 
+
+81
+00:01:14,400 --> 00:01:15,950
+and billable hours, not on what they
+look like. The same pair followed
+
+82
+00:01:15,950 --> 00:01:15,960
+look like. The same pair followed
+ 
+
+83
+00:01:15,960 --> 00:01:17,910
+look like. The same pair followed
+lawyers from one law school across their
+
+84
+00:01:17,910 --> 00:01:17,920
+lawyers from one law school across their
+ 
+
+85
+00:01:17,920 --> 00:01:19,870
+lawyers from one law school across their
+careers. Among the earlier cohort, the
+
+86
+00:01:19,870 --> 00:01:19,880
+careers. Among the earlier cohort, the
+ 
+
+87
+00:01:19,880 --> 00:01:21,710
+careers. Among the earlier cohort, the
+better looking ones were already earning
+
+88
+00:01:21,710 --> 00:01:21,720
+better looking ones were already earning
+ 
+
+89
+00:01:21,720 --> 00:01:23,550
+better looking ones were already earning
+more than their classmates within five
+
+90
+00:01:23,550 --> 00:01:23,560
+more than their classmates within five
+ 
+
+91
+00:01:23,560 --> 00:01:25,790
+more than their classmates within five
+years and that gap kept widening with
+
+92
+00:01:25,790 --> 00:01:25,800
+years and that gap kept widening with
+ 
+
+93
+00:01:25,800 --> 00:01:27,550
+years and that gap kept widening with
+time. And this is where the cycle just
+
+94
+00:01:27,550 --> 00:01:27,560
+time. And this is where the cycle just
+ 
+
+95
+00:01:27,560 --> 00:01:29,190
+time. And this is where the cycle just
+starts to feed itself. Because more
+
+96
+00:01:29,190 --> 00:01:29,200
+starts to feed itself. Because more
+ 
+
+97
+00:01:29,200 --> 00:01:31,230
+starts to feed itself. Because more
+money means more resources to improve
+
+98
+00:01:31,230 --> 00:01:31,240
+money means more resources to improve
+ 
+
+99
+00:01:31,240 --> 00:01:33,150
+money means more resources to improve
+how you look. More money can mean better
+
+100
+00:01:33,150 --> 00:01:33,160
+how you look. More money can mean better
+ 
+
+101
+00:01:33,160 --> 00:01:35,430
+how you look. More money can mean better
+skin care, daily sunscreen, or proper
+
+102
+00:01:35,430 --> 00:01:35,440
+skin care, daily sunscreen, or proper
+ 
+
+103
+00:01:35,440 --> 00:01:37,350
+skin care, daily sunscreen, or proper
+orthodontic care like braces and regular
+
+104
+00:01:37,350 --> 00:01:37,360
+orthodontic care like braces and regular
+ 
+
+105
+00:01:37,360 --> 00:01:38,830
+orthodontic care like braces and regular
+dental cleanings. And the numbers are
+
+106
+00:01:38,830 --> 00:01:38,840
+dental cleanings. And the numbers are
+ 
+
+107
+00:01:38,840 --> 00:01:40,870
+dental cleanings. And the numbers are
+not subtle. US government data shows the
+
+108
+00:01:40,870 --> 00:01:40,880
+not subtle. US government data shows the
+ 
+
+109
+00:01:40,880 --> 00:01:42,990
+not subtle. US government data shows the
+top earning fifth of households spend
+
+110
+00:01:42,990 --> 00:01:43,000
+top earning fifth of households spend
+ 
+
+111
+00:01:43,000 --> 00:01:44,710
+top earning fifth of households spend
+more than four times what the bottom
+
+112
+00:01:44,710 --> 00:01:44,720
+more than four times what the bottom
+ 
+
+113
+00:01:44,720 --> 00:01:46,670
+more than four times what the bottom
+fifth spends on personal care products
+
+114
+00:01:46,670 --> 00:01:46,680
+fifth spends on personal care products
+ 
+
+115
+00:01:46,680 --> 00:01:48,990
+fifth spends on personal care products
+and services. And money buys more than
+
+116
+00:01:48,990 --> 00:01:49,000
+and services. And money buys more than
+ 
+
+117
+00:01:49,000 --> 00:01:51,390
+and services. And money buys more than
+just products. It buys better food, more
+
+118
+00:01:51,390 --> 00:01:51,400
+just products. It buys better food, more
+ 
+
+119
+00:01:51,400 --> 00:01:53,870
+just products. It buys better food, more
+sleep, less time outdoors doing hard
+
+120
+00:01:53,870 --> 00:01:53,880
+sleep, less time outdoors doing hard
+ 
+
+121
+00:01:53,880 --> 00:01:55,950
+sleep, less time outdoors doing hard
+physical labor. Geronimus and colleagues
+
+122
+00:01:55,950 --> 00:01:55,960
+physical labor. Geronimus and colleagues
+ 
+
+123
+00:01:55,960 --> 00:01:57,990
+physical labor. Geronimus and colleagues
+called this the weathering hypothesis,
+
+124
+00:01:57,990 --> 00:01:58,000
+called this the weathering hypothesis,
+ 
+
+125
+00:01:58,000 --> 00:01:59,870
+called this the weathering hypothesis,
+the idea that decades of social and
+
+126
+00:01:59,870 --> 00:01:59,880
+the idea that decades of social and
+ 
+
+127
+00:01:59,880 --> 00:02:01,550
+the idea that decades of social and
+economic adversity accumulate as
+
+128
+00:02:01,550 --> 00:02:01,560
+economic adversity accumulate as
+ 
+
+129
+00:02:01,560 --> 00:02:03,469
+economic adversity accumulate as
+measurable physical wear on the body
+
+130
+00:02:03,469 --> 00:02:03,479
+measurable physical wear on the body
+ 
+
+131
+00:02:03,479 --> 00:02:05,630
+measurable physical wear on the body
+across stress hormone systems, such as
+
+132
+00:02:05,630 --> 00:02:05,640
+across stress hormone systems, such as
+ 
+
+133
+00:02:05,640 --> 00:02:07,230
+across stress hormone systems, such as
+blood pressure and immune function.
+
+134
+00:02:07,230 --> 00:02:07,240
+blood pressure and immune function.
+ 
+
+135
+00:02:07,240 --> 00:02:09,950
+blood pressure and immune function.
+Skin, hair, posture, the visible signals
+
+136
+00:02:09,950 --> 00:02:09,960
+Skin, hair, posture, the visible signals
+ 
+
+137
+00:02:09,960 --> 00:02:12,190
+Skin, hair, posture, the visible signals
+of age tend to surface earlier in people
+
+138
+00:02:12,190 --> 00:02:12,200
+of age tend to surface earlier in people
+ 
+
+139
+00:02:12,200 --> 00:02:13,750
+of age tend to surface earlier in people
+who spend decades under that kind of
+
+140
+00:02:13,750 --> 00:02:13,760
+who spend decades under that kind of
+ 
+
+141
+00:02:13,760 --> 00:02:15,470
+who spend decades under that kind of
+pressure. But most importantly, money
+
+142
+00:02:15,470 --> 00:02:15,480
+pressure. But most importantly, money
+ 
+
+143
+00:02:15,480 --> 00:02:17,470
+pressure. But most importantly, money
+buys expertise. The personal trainer who
+
+144
+00:02:17,470 --> 00:02:17,480
+buys expertise. The personal trainer who
+ 
+
+145
+00:02:17,480 --> 00:02:19,390
+buys expertise. The personal trainer who
+writes a plan tailored to your body and
+
+146
+00:02:19,390 --> 00:02:19,400
+writes a plan tailored to your body and
+ 
+
+147
+00:02:19,400 --> 00:02:20,830
+writes a plan tailored to your body and
+walks you through every technique, the
+
+148
+00:02:20,830 --> 00:02:20,840
+walks you through every technique, the
+ 
+
+149
+00:02:20,840 --> 00:02:22,230
+walks you through every technique, the
+nutritionist who knows your blood
+
+150
+00:02:22,230 --> 00:02:22,240
+nutritionist who knows your blood
+ 
+
+151
+00:02:22,240 --> 00:02:23,830
+nutritionist who knows your blood
+markers, your intolerances and
+
+152
+00:02:23,830 --> 00:02:23,840
+markers, your intolerances and
+ 
+
+153
+00:02:23,840 --> 00:02:25,949
+markers, your intolerances and
+preferences, and above all, the facial
+
+154
+00:02:25,949 --> 00:02:25,959
+preferences, and above all, the facial
+ 
+
+155
+00:02:25,959 --> 00:02:28,070
+preferences, and above all, the facial
+specialist who analyzes your face from
+
+156
+00:02:28,070 --> 00:02:28,080
+specialist who analyzes your face from
+ 
+
+157
+00:02:28,080 --> 00:02:29,949
+specialist who analyzes your face from
+skin tone to individual features to
+
+158
+00:02:29,949 --> 00:02:29,959
+skin tone to individual features to
+ 
+
+159
+00:02:29,959 --> 00:02:31,750
+skin tone to individual features to
+proportions, all the way to how
+
+160
+00:02:31,750 --> 00:02:31,760
+proportions, all the way to how
+ 
+
+161
+00:02:31,760 --> 00:02:33,670
+proportions, all the way to how
+everything works together. For decades,
+
+162
+00:02:33,670 --> 00:02:33,680
+everything works together. For decades,
+ 
+
+163
+00:02:33,680 --> 00:02:35,070
+everything works together. For decades,
+only the wealthy could afford that kind
+
+164
+00:02:35,070 --> 00:02:35,080
+only the wealthy could afford that kind
+ 
+
+165
+00:02:35,080 --> 00:02:36,710
+only the wealthy could afford that kind
+of expertise. The kind of analysis we
+
+166
+00:02:36,710 --> 00:02:36,720
+of expertise. The kind of analysis we
+ 
+
+167
+00:02:36,720 --> 00:02:38,510
+of expertise. The kind of analysis we
+now do at Cours used to cost thousands
+
+168
+00:02:38,510 --> 00:02:38,520
+now do at Cours used to cost thousands
+ 
+
+169
+00:02:38,520 --> 00:02:39,790
+now do at Cours used to cost thousands
+of dollars at private clinics in
+
+170
+00:02:39,790 --> 00:02:39,800
+of dollars at private clinics in
+ 
+
+171
+00:02:39,800 --> 00:02:41,110
+of dollars at private clinics in
+Hollywood, which literally made it
+
+172
+00:02:41,110 --> 00:02:41,120
+Hollywood, which literally made it
+ 
+
+173
+00:02:41,120 --> 00:02:43,070
+Hollywood, which literally made it
+accessible only to the rich and through
+
+174
+00:02:43,070 --> 00:02:43,080
+accessible only to the rich and through
+ 
+
+175
+00:02:43,080 --> 00:02:44,710
+accessible only to the rich and through
+them to the beautiful. And that's why it
+
+176
+00:02:44,710 --> 00:02:44,720
+them to the beautiful. And that's why it
+ 
+
+177
+00:02:44,720 --> 00:02:47,070
+them to the beautiful. And that's why it
+feels so unfair. The beauty premium pays
+
+178
+00:02:47,070 --> 00:02:47,080
+feels so unfair. The beauty premium pays
+ 
+
+179
+00:02:47,080 --> 00:02:48,590
+feels so unfair. The beauty premium pays
+for the beauty, and the beauty keeps
+
+180
+00:02:48,590 --> 00:02:48,600
+for the beauty, and the beauty keeps
+ 
+
+181
+00:02:48,600 --> 00:02:50,150
+for the beauty, and the beauty keeps
+paying the premium. But the cycle
+
+182
+00:02:50,150 --> 00:02:50,160
+paying the premium. But the cycle
+ 
+
+183
+00:02:50,160 --> 00:02:52,590
+paying the premium. But the cycle
+doesn't begin with what you earn. Money
+
+184
+00:02:52,590 --> 00:02:52,600
+doesn't begin with what you earn. Money
+ 
+
+185
+00:02:52,600 --> 00:02:54,350
+doesn't begin with what you earn. Money
+is not the only thing wealthy parents
+
+186
+00:02:54,350 --> 00:02:54,360
+is not the only thing wealthy parents
+ 
+
+187
+00:02:54,360 --> 00:02:56,350
+is not the only thing wealthy parents
+pass to their children. Identical twins
+
+188
+00:02:56,350 --> 00:02:56,360
+pass to their children. Identical twins
+ 
+
+189
+00:02:56,360 --> 00:02:58,270
+pass to their children. Identical twins
+share all their DNA. Paternal twins
+
+190
+00:02:58,270 --> 00:02:58,280
+share all their DNA. Paternal twins
+ 
+
+191
+00:02:58,280 --> 00:03:00,150
+share all their DNA. Paternal twins
+share only half. The gap in how similar
+
+192
+00:03:00,150 --> 00:03:00,160
+share only half. The gap in how similar
+ 
+
+193
+00:03:00,160 --> 00:03:02,110
+share only half. The gap in how similar
+they look on traits like attractiveness
+
+194
+00:03:02,110 --> 00:03:02,120
+they look on traits like attractiveness
+ 
+
+195
+00:03:02,120 --> 00:03:03,870
+they look on traits like attractiveness
+is how researchers measure what comes
+
+196
+00:03:03,870 --> 00:03:03,880
+is how researchers measure what comes
+ 
+
+197
+00:03:03,880 --> 00:03:05,710
+is how researchers measure what comes
+from genes. Across decades of studies,
+
+198
+00:03:05,710 --> 00:03:05,720
+from genes. Across decades of studies,
+ 
+
+199
+00:03:05,720 --> 00:03:07,390
+from genes. Across decades of studies,
+the answer for attractiveness keeps
+
+200
+00:03:07,390 --> 00:03:07,400
+the answer for attractiveness keeps
+ 
+
+201
+00:03:07,400 --> 00:03:10,110
+the answer for attractiveness keeps
+landing somewhere between 50% and 70%,
+
+202
+00:03:10,110 --> 00:03:10,120
+landing somewhere between 50% and 70%,
+ 
+
+203
+00:03:10,120 --> 00:03:11,990
+landing somewhere between 50% and 70%,
+and it tends to compound. People don't
+
+204
+00:03:11,990 --> 00:03:12,000
+and it tends to compound. People don't
+ 
+
+205
+00:03:12,000 --> 00:03:13,910
+and it tends to compound. People don't
+pair off at random. Across cultures,
+
+206
+00:03:13,910 --> 00:03:13,920
+pair off at random. Across cultures,
+ 
+
+207
+00:03:13,920 --> 00:03:15,430
+pair off at random. Across cultures,
+attractive people tend to partner with
+
+208
+00:03:15,430 --> 00:03:15,440
+attractive people tend to partner with
+ 
+
+209
+00:03:15,440 --> 00:03:17,070
+attractive people tend to partner with
+wealthy people, wealthy people with
+
+210
+00:03:17,070 --> 00:03:17,080
+wealthy people, wealthy people with
+ 
+
+211
+00:03:17,080 --> 00:03:18,910
+wealthy people, wealthy people with
+attractive people, and both with people
+
+212
+00:03:18,910 --> 00:03:18,920
+attractive people, and both with people
+ 
+
+213
+00:03:18,920 --> 00:03:20,949
+attractive people, and both with people
+of similar intelligence and education.
+
+214
+00:03:20,949 --> 00:03:20,959
+of similar intelligence and education.
+ 
+
+215
+00:03:20,959 --> 00:03:22,270
+of similar intelligence and education.
+Anthropologists have a name for this,
+
+216
+00:03:22,270 --> 00:03:22,280
+Anthropologists have a name for this,
+ 
+
+217
+00:03:22,280 --> 00:03:23,590
+Anthropologists have a name for this,
+and you've probably heard of that, too:
+
+218
+00:03:23,590 --> 00:03:23,600
+and you've probably heard of that, too:
+ 
+
+219
+00:03:23,600 --> 00:03:25,350
+and you've probably heard of that, too:
+assortative mating. What it means in
+
+220
+00:03:25,350 --> 00:03:25,360
+assortative mating. What it means in
+ 
+
+221
+00:03:25,360 --> 00:03:27,229
+assortative mating. What it means in
+practice is that good looks, cognitive
+
+222
+00:03:27,229 --> 00:03:27,239
+practice is that good looks, cognitive
+ 
+
+223
+00:03:27,239 --> 00:03:29,910
+practice is that good looks, cognitive
+ability, money keep ending up packaged
+
+224
+00:03:29,910 --> 00:03:29,920
+ability, money keep ending up packaged
+ 
+
+225
+00:03:29,920 --> 00:03:31,949
+ability, money keep ending up packaged
+in the same families generation after
+
+226
+00:03:31,949 --> 00:03:31,959
+in the same families generation after
+ 
+
+227
+00:03:31,959 --> 00:03:33,790
+in the same families generation after
+generation. You did not pick the deck
+
+228
+00:03:33,790 --> 00:03:33,800
+generation. You did not pick the deck
+ 
+
+229
+00:03:33,800 --> 00:03:35,430
+generation. You did not pick the deck
+that you were born with, but what you do
+
+230
+00:03:35,430 --> 00:03:35,440
+that you were born with, but what you do
+ 
+
+231
+00:03:35,440 --> 00:03:37,229
+that you were born with, but what you do
+with your face from here is up to you.
+
+232
+00:03:37,229 --> 00:03:37,239
+with your face from here is up to you.
+ 
+
+233
+00:03:37,239 --> 00:03:38,590
+with your face from here is up to you.
+We built Cours to give you personalized
+
+234
+00:03:38,590 --> 00:03:38,600
+We built Cours to give you personalized
+ 
+
+235
+00:03:38,600 --> 00:03:40,470
+We built Cours to give you personalized
+facial analysis and a non-surgical
+
+236
+00:03:40,470 --> 00:03:40,480
+facial analysis and a non-surgical
+ 
+
+237
+00:03:40,480 --> 00:03:42,270
+facial analysis and a non-surgical
+glow-up plan, informed by the scientific
+
+238
+00:03:42,270 --> 00:03:42,280
+glow-up plan, informed by the scientific
+ 
+
+239
+00:03:42,280 --> 00:03:43,949
+glow-up plan, informed by the scientific
+literature. The kind of work that used
+
+240
+00:03:43,949 --> 00:03:43,959
+literature. The kind of work that used
+ 
+
+241
+00:03:43,959 --> 00:03:45,870
+literature. The kind of work that used
+to cost thousands at private clinics is
+
+242
+00:03:45,870 --> 00:03:45,880
+to cost thousands at private clinics is
+ 
+
+243
+00:03:45,880 --> 00:03:47,990
+to cost thousands at private clinics is
+now available much more readily, only at
+
+244
+00:03:47,990 --> 00:03:48,000
+now available much more readily, only at
+ 
+
+245
+00:03:48,000 --> 00:03:50,720
+now available much more readily, only at
+cours.com.
+

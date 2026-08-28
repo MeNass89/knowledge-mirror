@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,320
+Do you have high or low cheek bones?
+
+2
+00:00:02,000 --> 00:00:04,640
+Here's a quick rough test that you can
+
+3
+00:00:03,320 --> 00:00:06,040
+use to tell. Imagine there's a line
+
+4
+00:00:04,640 --> 00:00:07,480
+going across the widest part of your
+
+5
+00:00:06,040 --> 00:00:09,200
+face. In most cases, this will be where
+
+6
+00:00:07,480 --> 00:00:10,800
+your cheekbones are. If this line is
+
+7
+00:00:09,200 --> 00:00:13,040
+closer to the top of your nose, you
+
+8
+00:00:10,800 --> 00:00:14,720
+probably have high cheekbones.
+
+9
+00:00:13,040 --> 00:00:16,720
+If it's closer to the base of your nose,
+
+10
+00:00:14,720 --> 00:00:18,080
+you probably have low cheekbones. If you
+
+11
+00:00:16,720 --> 00:00:20,840
+want us to analyze your face, head over
+
+12
+00:00:18,080 --> 00:00:20,840
+to goos.com.
+

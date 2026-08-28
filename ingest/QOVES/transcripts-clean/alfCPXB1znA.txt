@@ -1,0 +1,239 @@
+welcome to Hollywood versus reality
+episode 9 this week we're doing things a
+little differently and instead of
+looking at how photos are edited on
+Instagram we're looking at the behind
+the scenes of real time beauty editing
+software this is a big topic so this
+episode I'm focusing on Hollywood skin
+retouching aka beauty work before we
+begin a disclaimer as always that I'm
+not targeting or trying to harm anyone's
+brand and the video is simply meant to
+be informative so an Instagram versus
+reality episode 5 I gave a little teaser
+as to how faces could be edited in
+videos and you all wanted more a lot of
+the time the biggest giveaway to an
+influence is Photoshop edit on Instagram
+other live stories or videos which are
+much harder to edit consistently that is
+until now well not really now but the
+technology to live video edit has been
+around since 2002 with one of the very
+first visual effect companies
+Lola visual effects setting up shop in
+2004 these guys specialized in a niche
+type of VFX called beauty work aka
+anti-aging and they're just one of the
+many consultants in Hollywood the need
+to retouch comes as a direct result of
+high-definition cameras where the days
+of years passed actors such as Marlene
+Dietrich could get away with the DIY
+facelift of using tape and pins to pull
+her skin backwards the lower definition
+cameras wouldn't pick up the flaws or
+the tape that make us human as face
+tracking technology emerged one common
+type of edit is putting an actresses
+face on a more muscular body double like
+say after a long weekend of partying and
+looking bloated for the morning shoot
+The Curious Case of Benjamin Button came
+out in 2008 and for the five of you who
+haven't seen it yet it's about a man who
+was born at 80 and ages backwards to
+make Brad Pitt look 80 required serious
+computational horsepower which was an
+available year in 2004 when they did
+their first initial test to achieve this
+however they took Brad Pitt's normal
+face and created a market of it at
+different ages from 80 downwards from
+there they
+used 28 cameras and what's called a
+mervich on tool capture rig and got his
+facial animations which were then lifted
+onto a variety of smaller slimmer actors
+for the first 52 minutes of the film
+then Brad takes over with makeup wearing
+less and less as he gets younger
+throughout the film I brought up this
+example because a the director David
+Fincher didn't shy away from difficult
+cgi shots like Benjamin being naked in
+the bathtub
+with each shot costing from 500 to 2,500
+and with the total of 300 or so shots it
+was a very big part of the budget even
+back then and be this movie came out in
+2008 that's more than a decade ago and
+the CGI was more than possible even then
+what the visual effects crew lacked in
+computational power they made up for in
+meticulous hand-drawn CGI the only
+difference now is that the technology
+has drastically improved and the
+computer can fill in more of the fine
+details itself without needing a
+world-class compositor you see once
+you've placed another man's face onto a
+body double a compositing artist has to
+make sure that skin turns color
+highlights and shadows all match
+something that can take up to three days
+for a two or three second clip from
+start to render the fact is the majority
+if not all of the a-listers of Hollywood
+have Beauty work done in post-production
+usually by the producers request it's
+only recently that producers have become
+emboldened by the power of high-end VFX
+software going so far as to change an
+entire face or take 25 years off but in
+the past decade a lot of the beauty
+retouching was incredibly subtle like
+reducing a wrinkle here or a fold there
+the work was so secretive that only the
+Brad Pitt's of the world knew about it
+and only the highest level executives
+would pay off on it but nowadays you can
+do it too
+to the tune of 5,000 a year for the
+entry level software meet the flame
+suite developed by Autodesk around 1995
+you can pretty much edit your videos
+anywhere you wanted to at launch this
+software costs four hundred and fifty
+thousand dollars and came with its own
+workstation that could run in so you can
+tell it's about as exclusive as it gets
+it has more and less expensive versions
+for
+for markets but flame is the gold
+standard in compositing software for
+visual effects with most notable usage
+being in face tracking avatar but we're
+not concerned about that we're after
+beauty retouching here imagine photo
+retouching in Photoshop
+that's one frame of a much larger puzzle
+the edits you make to a photo the
+blemishes you remove and the wrinkles
+you smoothen are recorded by the
+computer and apply to every similar
+frame in a moving video this process of
+artificial intelligence greatly speeds
+up the process something the Benjamin
+Button crew didn't have in 2008 it's not
+the type of software you'd see on twitch
+livestream fail compilations but it's a
+type of hired retouching that's so
+subtle and so secretive you wouldn't
+even believe it existed without the
+behind the scenes footage the simplest
+most relatable way to explain how beauty
+visual effects works and flame itself
+works is by looking at your snapchat
+filters I remember when it first came
+out face tracking was clunky and often
+lost you if you turn your face too much
+but now it's an entirely different beast
+now imagine you're on set wearing a
+tracking mask to create a full 3d
+sculpture of your face how much more
+accurate would that be the filters you
+put on your face in snapchat videos work
+on the same principle the flame software
+User's it creates a map of specific
+features on your face
+the more points the heart of the
+computer works the only difference is
+you can edit specific features of the
+face model like removing a blemish on
+point XYZ which moves relative to the
+other points which themselves move
+relative to your face so it's being
+masked out in real-time I could liquefy
+and remove the entirety of the face by
+moving a few points on my 3d map what's
+even crazier with software that costs
+more than a house a algorithmically
+adjusts itself with little videos
+lighting color tone and even grain
+something a compositor would have to do
+by hand previously to me that's
+absolutely nuts but more often than not
+simply smoothening your skin isn't
+enough to remove wrinkles with a natural
+look so instead editors will transplant
+features from a young actor or actress
+onto the target leading me to a d aging
+masterpiece the Irishman
+Industrial Light and Magic the VFX
+company for the
+we said this was a movie about
+conversations and we needed a new system
+because the actors wanted to be
+themselves as a result bulky face
+markers and distracting green screens
+weren't used and over 1,750 de-aging
+shots were taken and digitally altered
+with custom-made software called flux
+for the two-and-a-half hour runtime
+that's a two hundred million dollar
+budget with the majority of it spent
+here where conventional DHE can pfx
+works by sculpting a model of the
+actor's face first and building it from
+the ground up this non intrusive method
+meticulously observes how light ages and
+D ages of face adding and removing
+wrinkles the biggest breakthrough
+however came from the custom-made camera
+rig using dual infrared cameras which
+are invisible to the main camera and add
+no shadows nor do they require any light
+so the computer still tracking face
+startup but making a mask in real time
+with invisible infrared so the acting is
+done with minimal takes and is as
+authentic as possible the VFX company
+then builds a new face to pull on them
+from the actors younger photos at that
+point if we can DHD face editing the
+neck the chin and the hands is a walk in
+the park
+the real challenge in Hollywood the
+aging a face by 20 odd years or so is
+that removing wrinkles removes subtle
+aspects of body language a younger face
+has to act younger down to how facial
+expressions are enunciated how they
+carried themselves and their projection
+in this video a channel called I fake
+managed to deh de niro using free
+software called deep fake lab I can't
+show you the video for copyright but if
+you watch it yourself you see they did a
+solid job but with most amateur edits it
+over does the editing rather than under
+doing it it's as a concept I talk about
+all the time on Instagram versus reality
+take a look at the eye reflections the
+doll like that 200 million dollar budget
+is the difference between an eight out
+of ten job and a ten out of ten job now
+before I finish up I mentioned deep fake
+lab and the software is about as nutty
+as it sounds if there's enough demand in
+the comments I'll go a more in-depth
+into how the flame software works VFX
+and defects but for now subscribe to the
+to catch part two of this real-time
+video editing special as always if you
+have any questions catch me over at my
+Instagram atrophy where I post all sorts
+of side VFX projects and answer you DMS
+

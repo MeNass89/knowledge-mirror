@@ -1,0 +1,465 @@
+1
+00:00:00,080 --> 00:00:02,389
+
+Which of these faces is a man and which
+
+2
+00:00:02,389 --> 00:00:02,399
+Which of these faces is a man and which
+ 
+
+3
+00:00:02,399 --> 00:00:04,510
+Which of these faces is a man and which
+is a
+
+4
+00:00:04,510 --> 00:00:04,520
+is a
+ 
+
+5
+00:00:04,520 --> 00:00:06,550
+is a
+woman? Now, what if I told you that
+
+6
+00:00:06,550 --> 00:00:06,560
+woman? Now, what if I told you that
+ 
+
+7
+00:00:06,560 --> 00:00:08,470
+woman? Now, what if I told you that
+they're both actually the same face and
+
+8
+00:00:08,470 --> 00:00:08,480
+they're both actually the same face and
+ 
+
+9
+00:00:08,480 --> 00:00:10,470
+they're both actually the same face and
+the only thing that's been edited is the
+
+10
+00:00:10,470 --> 00:00:10,480
+the only thing that's been edited is the
+ 
+
+11
+00:00:10,480 --> 00:00:12,549
+the only thing that's been edited is the
+coloration. The pair of photos are from
+
+12
+00:00:12,549 --> 00:00:12,559
+coloration. The pair of photos are from
+ 
+
+13
+00:00:12,559 --> 00:00:14,870
+coloration. The pair of photos are from
+a famous 2009 illusion by Richard
+
+14
+00:00:14,870 --> 00:00:14,880
+a famous 2009 illusion by Richard
+ 
+
+15
+00:00:14,880 --> 00:00:16,790
+a famous 2009 illusion by Richard
+Russell. First, he merged together
+
+16
+00:00:16,790 --> 00:00:16,800
+Russell. First, he merged together
+ 
+
+17
+00:00:16,800 --> 00:00:19,189
+Russell. First, he merged together
+averaged men's faces and women's faces
+
+18
+00:00:19,189 --> 00:00:19,199
+averaged men's faces and women's faces
+ 
+
+19
+00:00:19,199 --> 00:00:21,429
+averaged men's faces and women's faces
+to create a highly androgynous face that
+
+20
+00:00:21,429 --> 00:00:21,439
+to create a highly androgynous face that
+ 
+
+21
+00:00:21,439 --> 00:00:23,109
+to create a highly androgynous face that
+your brain is willing to interpret as
+
+22
+00:00:23,109 --> 00:00:23,119
+your brain is willing to interpret as
+ 
+
+23
+00:00:23,119 --> 00:00:25,910
+your brain is willing to interpret as
+either gender. Then, Russell exploited a
+
+24
+00:00:25,910 --> 00:00:25,920
+either gender. Then, Russell exploited a
+ 
+
+25
+00:00:25,920 --> 00:00:28,150
+either gender. Then, Russell exploited a
+little known fact about human facial
+
+26
+00:00:28,150 --> 00:00:28,160
+little known fact about human facial
+ 
+
+27
+00:00:28,160 --> 00:00:30,630
+little known fact about human facial
+sexual dimmorphism. On average, women's
+
+28
+00:00:30,630 --> 00:00:30,640
+sexual dimmorphism. On average, women's
+ 
+
+29
+00:00:30,640 --> 00:00:32,549
+sexual dimmorphism. On average, women's
+faces are slightly higher contrast
+
+30
+00:00:32,549 --> 00:00:32,559
+faces are slightly higher contrast
+ 
+
+31
+00:00:32,559 --> 00:00:34,950
+faces are slightly higher contrast
+around the eyes and lips and men's faces
+
+32
+00:00:34,950 --> 00:00:34,960
+around the eyes and lips and men's faces
+ 
+
+33
+00:00:34,960 --> 00:00:37,030
+around the eyes and lips and men's faces
+are slightly lower contrast. So to
+
+34
+00:00:37,030 --> 00:00:37,040
+are slightly lower contrast. So to
+ 
+
+35
+00:00:37,040 --> 00:00:38,630
+are slightly lower contrast. So to
+create the illusion, Russell simply
+
+36
+00:00:38,630 --> 00:00:38,640
+create the illusion, Russell simply
+ 
+
+37
+00:00:38,640 --> 00:00:40,150
+create the illusion, Russell simply
+added more contrast to the women's
+
+38
+00:00:40,150 --> 00:00:40,160
+added more contrast to the women's
+ 
+
+39
+00:00:40,160 --> 00:00:42,229
+added more contrast to the women's
+version by lightening everything except
+
+40
+00:00:42,229 --> 00:00:42,239
+version by lightening everything except
+ 
+
+41
+00:00:42,239 --> 00:00:44,229
+version by lightening everything except
+the eyes and lips and lowered contrast
+
+42
+00:00:44,229 --> 00:00:44,239
+the eyes and lips and lowered contrast
+ 
+
+43
+00:00:44,239 --> 00:00:45,910
+the eyes and lips and lowered contrast
+in the men's version by darkening
+
+44
+00:00:45,910 --> 00:00:45,920
+in the men's version by darkening
+ 
+
+45
+00:00:45,920 --> 00:00:47,670
+in the men's version by darkening
+everything except the lips and eyes.
+
+46
+00:00:47,670 --> 00:00:47,680
+everything except the lips and eyes.
+ 
+
+47
+00:00:47,680 --> 00:00:49,830
+everything except the lips and eyes.
+Your brain struggling to find gender
+
+48
+00:00:49,830 --> 00:00:49,840
+Your brain struggling to find gender
+ 
+
+49
+00:00:49,840 --> 00:00:51,910
+Your brain struggling to find gender
+information in the face takes the only
+
+50
+00:00:51,910 --> 00:00:51,920
+information in the face takes the only
+ 
+
+51
+00:00:51,920 --> 00:00:54,709
+information in the face takes the only
+cue it has and runs with it. And do note
+
+52
+00:00:54,709 --> 00:00:54,719
+cue it has and runs with it. And do note
+ 
+
+53
+00:00:54,719 --> 00:00:56,869
+cue it has and runs with it. And do note
+that this effect is not due to skin
+
+54
+00:00:56,869 --> 00:00:56,879
+that this effect is not due to skin
+ 
+
+55
+00:00:56,879 --> 00:00:58,869
+that this effect is not due to skin
+color. As Russell also showed, if you
+
+56
+00:00:58,869 --> 00:00:58,879
+color. As Russell also showed, if you
+ 
+
+57
+00:00:58,879 --> 00:01:00,709
+color. As Russell also showed, if you
+keep the skin color the exact same and
+
+58
+00:01:00,709 --> 00:01:00,719
+keep the skin color the exact same and
+ 
+
+59
+00:01:00,719 --> 00:01:02,869
+keep the skin color the exact same and
+simply darken the eyes and mouth, the
+
+60
+00:01:02,869 --> 00:01:02,879
+simply darken the eyes and mouth, the
+ 
+
+61
+00:01:02,879 --> 00:01:04,710
+simply darken the eyes and mouth, the
+higher contrast version once again looks
+
+62
+00:01:04,710 --> 00:01:04,720
+higher contrast version once again looks
+ 
+
+63
+00:01:04,720 --> 00:01:06,950
+higher contrast version once again looks
+like a woman. The effect still works.
+
+64
+00:01:06,950 --> 00:01:06,960
+like a woman. The effect still works.
+ 
+
+65
+00:01:06,960 --> 00:01:08,870
+like a woman. The effect still works.
+And as an aside, you can see if we add
+
+66
+00:01:08,870 --> 00:01:08,880
+And as an aside, you can see if we add
+ 
+
+67
+00:01:08,880 --> 00:01:11,429
+And as an aside, you can see if we add
+color to Russell's original illusion, it
+
+68
+00:01:11,429 --> 00:01:11,439
+color to Russell's original illusion, it
+ 
+
+69
+00:01:11,439 --> 00:01:13,350
+color to Russell's original illusion, it
+almost looks like the same face with and
+
+70
+00:01:13,350 --> 00:01:13,360
+almost looks like the same face with and
+ 
+
+71
+00:01:13,360 --> 00:01:15,510
+almost looks like the same face with and
+without makeup. This is incidentally
+
+72
+00:01:15,510 --> 00:01:15,520
+without makeup. This is incidentally
+ 
+
+73
+00:01:15,520 --> 00:01:17,789
+without makeup. This is incidentally
+part of how women can enhance facial
+
+74
+00:01:17,789 --> 00:01:17,799
+part of how women can enhance facial
+ 
+
+75
+00:01:17,799 --> 00:01:20,230
+part of how women can enhance facial
+femininity. It exaggerates women's
+
+76
+00:01:20,230 --> 00:01:20,240
+femininity. It exaggerates women's
+ 
+
+77
+00:01:20,240 --> 00:01:22,469
+femininity. It exaggerates women's
+naturally higher contrast features,
+
+78
+00:01:22,469 --> 00:01:22,479
+naturally higher contrast features,
+ 
+
+79
+00:01:22,479 --> 00:01:24,870
+naturally higher contrast features,
+making them look, well, extra womanly.
+
+80
+00:01:24,870 --> 00:01:24,880
+making them look, well, extra womanly.
+ 
+
+81
+00:01:24,880 --> 00:01:26,550
+making them look, well, extra womanly.
+But you notice if we simply raise the
+
+82
+00:01:26,550 --> 00:01:26,560
+But you notice if we simply raise the
+ 
+
+83
+00:01:26,560 --> 00:01:28,469
+But you notice if we simply raise the
+contrast on this male face, your brain
+
+84
+00:01:28,469 --> 00:01:28,479
+contrast on this male face, your brain
+ 
+
+85
+00:01:28,479 --> 00:01:30,149
+contrast on this male face, your brain
+will still interpret it as male. The
+
+86
+00:01:30,149 --> 00:01:30,159
+will still interpret it as male. The
+ 
+
+87
+00:01:30,159 --> 00:01:31,749
+will still interpret it as male. The
+trick only works if your brain is
+
+88
+00:01:31,749 --> 00:01:31,759
+trick only works if your brain is
+ 
+
+89
+00:01:31,759 --> 00:01:33,749
+trick only works if your brain is
+missing other cues. Anyway, if you want
+
+90
+00:01:33,749 --> 00:01:33,759
+missing other cues. Anyway, if you want
+ 
+
+91
+00:01:33,759 --> 00:01:35,350
+missing other cues. Anyway, if you want
+us to analyze your face, click the link
+
+92
+00:01:35,350 --> 00:01:35,360
+us to analyze your face, click the link
+ 
+
+93
+00:01:35,360 --> 00:01:38,520
+us to analyze your face, click the link
+in bio@cruz.com.
+

@@ -1,0 +1,161 @@
+# Chapter 8 — The Art of Vigilance (Situational Awareness)
+
+CHAPTER EIGHT
+
+
+
+                  THE ART OF VIGILANCE
+
+   Situational Awareness: The ability to absorb and process
+   meaningful information about our current environment
+
+
+Y OU ARE RIDING YOUR bicycle down a quiet country road on a spring
+afternoon. A few puffy white clouds hang in a crystal blue sky. The
+air is warm, but there’s a soft breeze from the west that rustles the
+fields on either side. You can hear birdsong and, in the distance, the
+buzz of a small airplane as you pedal down a ribbon of blacktop.
+    Sounds pretty peaceful, right? A quiet, empty road with nothing
+to distract you because nothing is happening.
+    Except that birdsong is the sound of chickadees in a panic over a
+raptor circling overhead. That field of wheat, waving almost as if it’s
+happy, is being ravaged by a disease called Cephalosporium stripe
+that will kill half of it. The breeze is the leading edge of a low-
+pressure system that will blow the gentle cumulus clouds away and
+replace them with thunderheads. The airplane is fine, though.
+    There are countless things happening at any given moment in
+almost any environment. And your senses are capable of taking in
+most of it. The eyes can absorb about ten million bits of information
+every second, the skin another million, the ears and nose a hundred
+thousand, the tongue another thousand. All of that information,
+more than eleven million bits each second, gets routed to the brain—
+which really has no need to process all of it. There’s nothing you can
+do about the chickadee, even if you understood its song. The weather
+is perfect for the moment. You are not a botanist, so you have no way
+of knowing what those yellow stripes are and no reason to care. Our
+brains naturally ignore irrelevant data and filter out the distracting
+parts, which usually isn’t a problem and is, when you’re on a pleasant
+bike ride, quite nice.
+   But now you’re in a New York City subway station, and your five-
+year-old has just slipped away on a downtown train. Suddenly all
+those extra millions of bits of data matter. Solving the immediate
+problem is going to be based on how much information you have at
+the moment you begin working toward a solution. The more you
+understand your environment, the more you can decipher what’s
+happening and why, the more of a head start you’ll have.
+   That’s what situational awareness means, and it’s directly
+correlated with optimal performance. The more you have of the
+former, the better you’ll be at the latter.
+
+                                  —
+
+ELEVEN MILLION BITS OF information every second is a daunting
+amount to process, even for our sophisticated brains. Fortunately,
+situational awareness isn’t necessarily about how much data our
+senses gather. It’s about how many patterns we recognize, catalog,
+and put into context. (Remember, patterns are collections of scripts,
+categories are how the brain sorts those patterns, and contexts are
+broader versions of categories.) For example, a few moments ago you
+saw a man in a uniform on the subway platform, which your brain
+immediately recognized as a person of authority who can help when
+your child goes off on a train by himself. There’s no need to think
+through an overwhelming amount of information. It’s a mental
+reflex: Uniform means authority means help.
+    That recognition happens in a specific part of the brain called the
+inferior temporal cortex. The IT cortex is constantly interacting with
+the hippocampus, where long-term memories are stored, and with
+the working memory in the forebrain. Think of that working memory
+as the RAM on your computer, keeping certain necessary
+information readily accessible. If you were almost out of gas, for
+example, the directions a passerby gave you to the nearest gas station
+—next left, two lights down, right on Elm—would be stored in your
+working memory, available for the short term but unnecessary for
+the long term.
+     Because it’s interacting with both the short- and long-term
+memories, the IT cortex is the workhorse of situational awareness.
+It’s in charge of matching incoming information and freshly written
+scripts (those lines of brain code) with familiar patterns and
+categories and contexts. The IT cortex is where the brain recognizes a
+context—I’m outdoors—that it links to a category—there are dark
+clouds above—and, finally, matches it to a pattern we can
+understand—it’s probably going to rain.
+     Clearly, part of situational awareness involves predictions and
+projections. Those dark clouds are significant because you know
+they’re associated with rain, and you can project yourself into a near
+future where you’ll get wet if you don’t get inside. We do this all the
+time without thinking, overlaying memories onto current
+circumstances to predict an outcome or alter our behavior. Traffic is
+stalled and you immediately recognize you’ll be late for work. The
+sun is at high noon on a cloudless day, so you put some sunscreen on
+your nose.
+     Everyone’s IT cortex is always working, just at different levels of
+intensity. Most people’s brains are less concerned with decoding
+patterns on a leisurely bike ride, for instance, than when a child goes
+AWOL on the subway. So what’s the difference between a person
+with high situational awareness and a person without as much?
+     In a word, vigilance. And that starts in the amygdala, the part of
+your brain associated with fear and the fight-flight-freeze response.
+“But the amygdala isn’t just about fear,” Andrew Huberman says.
+“It’s for threat detection.” A slightly tweaked amygdala, then, means
+a more finely tuned antenna for things that are out of place. There’s
+an amygdala sweet spot: too relaxed and you are oblivious to threats,
+but too alert and you tip into stress; your sympathetic nervous
+system takes over and, among other symptoms, your brain is taking
+in less information because your field of vision narrows.
+    “Situational awareness has this vigilance component,” Andrew
+says, “but we don’t want to confuse it with being stressed. It’s simply
+a way of looking for patterns. The difference with someone who is
+more vigilant is that they are constantly running scripts back and
+forth through the inferior temporal cortex, pattern-matching based
+on current context and updates.” Someone who has less situational
+awareness, on the other hand, is probably just matching information
+with memory and bypassing the IT cortex. It’s the difference between
+seeing a bunch of trees clumped together and understanding that
+you’re looking at a forest.
+
+                                  —
+
+SOME PEOPLE HAVE A propensity to engage their IT cortex more often
+and more intensely than others. They’re the ones who walk down a
+city street and notice the oncoming traffic, the dark alleys, the
+pedestrians who drift a little too close. They’re tuned in a bit more to
+the world around them, vigilantly scanning for threats both minor
+and major, or even things that just seem a little out of place. Others
+are set to a more relaxed state, barely noticing the gathering clouds,
+the agitated crowd, or any number of things going on around them.
+We all vacillate somewhat between those two states, our IT cortex
+more active in some situations, set to idle in others, but the level at
+which you generally function is the measure of your situational
+awareness.
+    As with any attribute, extremes can be detrimental. Too little
+situational awareness risks obliviousness to real danger. Too much,
+or hypervigilance, can wear out the nervous system and perhaps even
+mask an underlying paranoia. A constant state of fear keeps all of the
+sympathetic nervous system responses continually active, which is
+both exhausting and distracting.
+    If you typically operate closer to the oblivious side of the scale,
+though, it’s possible to bring yourself closer to the optimal middle.
+Think of the IT cortex as a muscle that can be exercised: Deliberate
+vigilance practiced often enough eventually will become natural
+vigilance. Again, the brain likes to find patterns, and we often tell it
+what to look for. If you’ve ever bought a new car, you probably
+understand this. You hardly ever saw, say, a Mazda 3 on the road
+until you started driving one—and then suddenly it appears to be the
+most popular car ever made. The supply hasn’t actually gone up, of
+course; you’ve just loaded a script into your brain that your IT cortex
+is tagging. When we focus on anything, we’re telling our brain to pick
+that pattern out of those eleven million bits of information per
+second. With repetition, those patterns become ingrained.
+    To exercise your IT cortex, pull the headphones out of your ears,
+put away your smartphone, and start paying attention to the world
+around you. Do it right now, even. Put this book down for a moment
+and identify everything blue in your surroundings. Big things, little
+things, all the things—it doesn’t matter. The next time you’re outside,
+notice how many sedans drive by and how many hatchbacks. Yes, it
+sounds random and maybe even silly, because it is. But this is how
+you develop situational awareness: through a deliberate practice of
+paying attention to the world around you, even if nothing
+particularly interesting is happening. The more new information you
+absorb, the more scripts and patterns your brain will create, which
+will allow you to be more comfortable, more aware, in more
+situations.

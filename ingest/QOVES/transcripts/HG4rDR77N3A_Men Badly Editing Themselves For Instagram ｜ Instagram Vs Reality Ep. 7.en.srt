@@ -1,0 +1,2835 @@
+1
+00:00:00,030 --> 00:00:02,240
+
+welcome to Instagram versus reality
+
+2
+00:00:02,240 --> 00:00:02,250
+welcome to Instagram versus reality
+ 
+
+3
+00:00:02,250 --> 00:00:05,360
+welcome to Instagram versus reality
+episode 7 if you needed the series here
+
+4
+00:00:05,360 --> 00:00:05,370
+episode 7 if you needed the series here
+ 
+
+5
+00:00:05,370 --> 00:00:06,740
+episode 7 if you needed the series here
+we go over some of the millions of
+
+6
+00:00:06,740 --> 00:00:06,750
+we go over some of the millions of
+ 
+
+7
+00:00:06,750 --> 00:00:09,080
+we go over some of the millions of
+pictures posted to Instagram daily and
+
+8
+00:00:09,080 --> 00:00:09,090
+pictures posted to Instagram daily and
+ 
+
+9
+00:00:09,090 --> 00:00:10,490
+pictures posted to Instagram daily and
+we talked about some of the edits and
+
+10
+00:00:10,490 --> 00:00:10,500
+we talked about some of the edits and
+ 
+
+11
+00:00:10,500 --> 00:00:12,290
+we talked about some of the edits and
+varnish op techniques that are used to
+
+12
+00:00:12,290 --> 00:00:12,300
+varnish op techniques that are used to
+ 
+
+13
+00:00:12,300 --> 00:00:14,780
+varnish op techniques that are used to
+get a similar effect as always I want to
+
+14
+00:00:14,780 --> 00:00:14,790
+get a similar effect as always I want to
+ 
+
+15
+00:00:14,790 --> 00:00:16,099
+get a similar effect as always I want to
+put up the disclaimer that I'm not
+
+16
+00:00:16,099 --> 00:00:16,109
+put up the disclaimer that I'm not
+ 
+
+17
+00:00:16,109 --> 00:00:18,050
+put up the disclaimer that I'm not
+trying to single anyone out or to harm
+
+18
+00:00:18,050 --> 00:00:18,060
+trying to single anyone out or to harm
+ 
+
+19
+00:00:18,060 --> 00:00:21,349
+trying to single anyone out or to harm
+or injure their brand now let me clarify
+
+20
+00:00:21,349 --> 00:00:21,359
+or injure their brand now let me clarify
+ 
+
+21
+00:00:21,359 --> 00:00:24,140
+or injure their brand now let me clarify
+some things from episode 6 I mentioned
+
+22
+00:00:24,140 --> 00:00:24,150
+some things from episode 6 I mentioned
+ 
+
+23
+00:00:24,150 --> 00:00:25,640
+some things from episode 6 I mentioned
+that in modeling the beauty standard
+
+24
+00:00:25,640 --> 00:00:25,650
+that in modeling the beauty standard
+ 
+
+25
+00:00:25,650 --> 00:00:26,120
+that in modeling the beauty standard
+once
+
+26
+00:00:26,120 --> 00:00:26,130
+once
+ 
+
+27
+00:00:26,130 --> 00:00:28,640
+once
+Slavik features in their models that's
+
+28
+00:00:28,640 --> 00:00:28,650
+Slavik features in their models that's
+ 
+
+29
+00:00:28,650 --> 00:00:31,429
+Slavik features in their models that's
+caused some confusion kula Slavic call a
+
+30
+00:00:31,429 --> 00:00:31,439
+caused some confusion kula Slavic call a
+ 
+
+31
+00:00:31,439 --> 00:00:33,530
+caused some confusion kula Slavic call a
+Scandinavian call it Germanic or call a
+
+32
+00:00:33,530 --> 00:00:33,540
+Scandinavian call it Germanic or call a
+ 
+
+33
+00:00:33,540 --> 00:00:36,049
+Scandinavian call it Germanic or call a
+Eurocentric there's a reason Russia has
+
+34
+00:00:36,049 --> 00:00:36,059
+Eurocentric there's a reason Russia has
+ 
+
+35
+00:00:36,059 --> 00:00:37,280
+Eurocentric there's a reason Russia has
+the highest number of models by
+
+36
+00:00:37,280 --> 00:00:37,290
+the highest number of models by
+ 
+
+37
+00:00:37,290 --> 00:00:39,350
+the highest number of models by
+population their features being one of
+
+38
+00:00:39,350 --> 00:00:39,360
+population their features being one of
+ 
+
+39
+00:00:39,360 --> 00:00:41,600
+population their features being one of
+them there's no point in arguing about
+
+40
+00:00:41,600 --> 00:00:41,610
+them there's no point in arguing about
+ 
+
+41
+00:00:41,610 --> 00:00:43,520
+them there's no point in arguing about
+semantics if you want to be really picky
+
+42
+00:00:43,520 --> 00:00:43,530
+semantics if you want to be really picky
+ 
+
+43
+00:00:43,530 --> 00:00:45,740
+semantics if you want to be really picky
+Caucasian features strictly refers to
+
+44
+00:00:45,740 --> 00:00:45,750
+Caucasian features strictly refers to
+ 
+
+45
+00:00:45,750 --> 00:00:47,900
+Caucasian features strictly refers to
+people from the Caucasus Mountains but
+
+46
+00:00:47,900 --> 00:00:47,910
+people from the Caucasus Mountains but
+ 
+
+47
+00:00:47,910 --> 00:00:50,240
+people from the Caucasus Mountains but
+we universally understand it to include
+
+48
+00:00:50,240 --> 00:00:50,250
+we universally understand it to include
+ 
+
+49
+00:00:50,250 --> 00:00:53,479
+we universally understand it to include
+a much larger group of people the point
+
+50
+00:00:53,479 --> 00:00:53,489
+a much larger group of people the point
+ 
+
+51
+00:00:53,489 --> 00:00:53,900
+a much larger group of people the point
+being
+
+52
+00:00:53,900 --> 00:00:53,910
+being
+ 
+
+53
+00:00:53,910 --> 00:00:56,180
+being
+Tony muffled enhanced his natural
+
+54
+00:00:56,180 --> 00:00:56,190
+Tony muffled enhanced his natural
+ 
+
+55
+00:00:56,190 --> 00:00:57,619
+Tony muffled enhanced his natural
+features to be more in line with
+
+56
+00:00:57,619 --> 00:00:57,629
+features to be more in line with
+ 
+
+57
+00:00:57,629 --> 00:01:00,080
+features to be more in line with
+Eurocentric standards you're not out
+
+58
+00:01:00,080 --> 00:01:00,090
+Eurocentric standards you're not out
+ 
+
+59
+00:01:00,090 --> 00:01:02,330
+Eurocentric standards you're not out
+here thirsting after Aziz Ansari's so
+
+60
+00:01:02,330 --> 00:01:02,340
+here thirsting after Aziz Ansari's so
+ 
+
+61
+00:01:02,340 --> 00:01:03,950
+here thirsting after Aziz Ansari's so
+they act like it has nothing to do with
+
+62
+00:01:03,950 --> 00:01:03,960
+they act like it has nothing to do with
+ 
+
+63
+00:01:03,960 --> 00:01:06,530
+they act like it has nothing to do with
+facial features is ridiculous your
+
+64
+00:01:06,530 --> 00:01:06,540
+facial features is ridiculous your
+ 
+
+65
+00:01:06,540 --> 00:01:07,820
+facial features is ridiculous your
+features are determined by your
+
+66
+00:01:07,820 --> 00:01:07,830
+features are determined by your
+ 
+
+67
+00:01:07,830 --> 00:01:09,920
+features are determined by your
+ethnicity that scientific fact
+
+68
+00:01:09,920 --> 00:01:09,930
+ethnicity that scientific fact
+ 
+
+69
+00:01:09,930 --> 00:01:11,840
+ethnicity that scientific fact
+scientists measured a whole range of
+
+70
+00:01:11,840 --> 00:01:11,850
+scientists measured a whole range of
+ 
+
+71
+00:01:11,850 --> 00:01:13,609
+scientists measured a whole range of
+facial features such as faced with an
+
+72
+00:01:13,609 --> 00:01:13,619
+facial features such as faced with an
+ 
+
+73
+00:01:13,619 --> 00:01:16,070
+facial features such as faced with an
+interview pollute distance to name a few
+
+74
+00:01:16,070 --> 00:01:16,080
+interview pollute distance to name a few
+ 
+
+75
+00:01:16,080 --> 00:01:17,990
+interview pollute distance to name a few
+and found significant variations by
+
+76
+00:01:17,990 --> 00:01:18,000
+and found significant variations by
+ 
+
+77
+00:01:18,000 --> 00:01:19,860
+and found significant variations by
+ethnicity
+
+78
+00:01:19,860 --> 00:01:19,870
+ethnicity
+ 
+
+79
+00:01:19,870 --> 00:01:21,690
+ethnicity
+while variations exist person-to-person
+
+80
+00:01:21,690 --> 00:01:21,700
+while variations exist person-to-person
+ 
+
+81
+00:01:21,700 --> 00:01:24,150
+while variations exist person-to-person
+these averages of human faces are the
+
+82
+00:01:24,150 --> 00:01:24,160
+these averages of human faces are the
+ 
+
+83
+00:01:24,160 --> 00:01:25,590
+these averages of human faces are the
+result of millions of facial data
+
+84
+00:01:25,590 --> 00:01:25,600
+result of millions of facial data
+ 
+
+85
+00:01:25,600 --> 00:01:27,210
+result of millions of facial data
+highlighting key differences between
+
+86
+00:01:27,210 --> 00:01:27,220
+highlighting key differences between
+ 
+
+87
+00:01:27,220 --> 00:01:29,870
+highlighting key differences between
+ethnic groups collect know shapes
+
+88
+00:01:29,870 --> 00:01:29,880
+ethnic groups collect know shapes
+ 
+
+89
+00:01:29,880 --> 00:01:32,550
+ethnic groups collect know shapes
+tourney's had a rhinoplasty but his eye
+
+90
+00:01:32,550 --> 00:01:32,560
+tourney's had a rhinoplasty but his eye
+ 
+
+91
+00:01:32,560 --> 00:01:34,350
+tourney's had a rhinoplasty but his eye
+color isn't down as I expressed in the
+
+92
+00:01:34,350 --> 00:01:34,360
+color isn't down as I expressed in the
+ 
+
+93
+00:01:34,360 --> 00:01:36,420
+color isn't down as I expressed in the
+video either way the point of the video
+
+94
+00:01:36,420 --> 00:01:36,430
+video either way the point of the video
+ 
+
+95
+00:01:36,430 --> 00:01:38,430
+video either way the point of the video
+was not an investigative journalism
+
+96
+00:01:38,430 --> 00:01:38,440
+was not an investigative journalism
+ 
+
+97
+00:01:38,440 --> 00:01:40,590
+was not an investigative journalism
+piece into uncovering tourneys real eyes
+
+98
+00:01:40,590 --> 00:01:40,600
+piece into uncovering tourneys real eyes
+ 
+
+99
+00:01:40,600 --> 00:01:42,630
+piece into uncovering tourneys real eyes
+it was to show you how easily fake
+
+100
+00:01:42,630 --> 00:01:42,640
+it was to show you how easily fake
+ 
+
+101
+00:01:42,640 --> 00:01:44,370
+it was to show you how easily fake
+contacts could be edited to look like
+
+102
+00:01:44,370 --> 00:01:44,380
+contacts could be edited to look like
+ 
+
+103
+00:01:44,380 --> 00:01:45,120
+contacts could be edited to look like
+the real thing
+
+104
+00:01:45,120 --> 00:01:45,130
+the real thing
+ 
+
+105
+00:01:45,130 --> 00:01:46,950
+the real thing
+especially when influencers have been
+
+106
+00:01:46,950 --> 00:01:46,960
+especially when influencers have been
+ 
+
+107
+00:01:46,960 --> 00:01:48,690
+especially when influencers have been
+proven to be faking it by their own
+
+108
+00:01:48,690 --> 00:01:48,700
+proven to be faking it by their own
+ 
+
+109
+00:01:48,700 --> 00:01:51,060
+proven to be faking it by their own
+fathers you can't deny it this is the
+
+110
+00:01:51,060 --> 00:01:51,070
+fathers you can't deny it this is the
+ 
+
+111
+00:01:51,070 --> 00:01:55,230
+fathers you can't deny it this is the
+reality that we live in open discussion
+
+112
+00:01:55,230 --> 00:01:55,240
+reality that we live in open discussion
+ 
+
+113
+00:01:55,240 --> 00:01:56,760
+reality that we live in open discussion
+is good into getting people to be more
+
+114
+00:01:56,760 --> 00:01:56,770
+is good into getting people to be more
+ 
+
+115
+00:01:56,770 --> 00:01:58,440
+is good into getting people to be more
+critical thinkers but to argue about
+
+116
+00:01:58,440 --> 00:01:58,450
+critical thinkers but to argue about
+ 
+
+117
+00:01:58,450 --> 00:02:00,510
+critical thinkers but to argue about
+semantics and technicalities blatantly
+
+118
+00:02:00,510 --> 00:02:00,520
+semantics and technicalities blatantly
+ 
+
+119
+00:02:00,520 --> 00:02:02,400
+semantics and technicalities blatantly
+ignores the real problem retracting from
+
+120
+00:02:02,400 --> 00:02:02,410
+ignores the real problem retracting from
+ 
+
+121
+00:02:02,410 --> 00:02:03,990
+ignores the real problem retracting from
+the message about Eurocentric beauty
+
+122
+00:02:03,990 --> 00:02:04,000
+the message about Eurocentric beauty
+ 
+
+123
+00:02:04,000 --> 00:02:06,540
+the message about Eurocentric beauty
+standards nobody is Instagram retouching
+
+124
+00:02:06,540 --> 00:02:06,550
+standards nobody is Instagram retouching
+ 
+
+125
+00:02:06,550 --> 00:02:07,710
+standards nobody is Instagram retouching
+themselves to follow the Mauritanian
+
+126
+00:02:07,710 --> 00:02:07,720
+themselves to follow the Mauritanian
+ 
+
+127
+00:02:07,720 --> 00:02:09,870
+themselves to follow the Mauritanian
+beauty standard of looking fatter for
+
+128
+00:02:09,870 --> 00:02:09,880
+beauty standard of looking fatter for
+ 
+
+129
+00:02:09,880 --> 00:02:11,550
+beauty standard of looking fatter for
+their potential husbands what is
+
+130
+00:02:11,550 --> 00:02:11,560
+their potential husbands what is
+ 
+
+131
+00:02:11,560 --> 00:02:13,230
+their potential husbands what is
+figuring their feet to achieve the lotus
+
+132
+00:02:13,230 --> 00:02:13,240
+figuring their feet to achieve the lotus
+ 
+
+133
+00:02:13,240 --> 00:02:15,420
+figuring their feet to achieve the lotus
+feet of Imperial China the getting
+
+134
+00:02:15,420 --> 00:02:15,430
+feet of Imperial China the getting
+ 
+
+135
+00:02:15,430 --> 00:02:17,400
+feet of Imperial China the getting
+rhinoplasties to get button noses and
+
+136
+00:02:17,400 --> 00:02:17,410
+rhinoplasties to get button noses and
+ 
+
+137
+00:02:17,410 --> 00:02:21,000
+rhinoplasties to get button noses and
+cataplexy ski slope features apparently
+
+138
+00:02:21,000 --> 00:02:21,010
+cataplexy ski slope features apparently
+ 
+
+139
+00:02:21,010 --> 00:02:22,920
+cataplexy ski slope features apparently
+I've been focusing on women editing
+
+140
+00:02:22,920 --> 00:02:22,930
+I've been focusing on women editing
+ 
+
+141
+00:02:22,930 --> 00:02:25,080
+I've been focusing on women editing
+their photos too much so this week we'll
+
+142
+00:02:25,080 --> 00:02:25,090
+their photos too much so this week we'll
+ 
+
+143
+00:02:25,090 --> 00:02:26,790
+their photos too much so this week we'll
+look at men photoshopping the images
+
+144
+00:02:26,790 --> 00:02:26,800
+look at men photoshopping the images
+ 
+
+145
+00:02:26,800 --> 00:02:32,370
+look at men photoshopping the images
+first picture in his face is so
+
+146
+00:02:32,370 --> 00:02:32,380
+first picture in his face is so
+ 
+
+147
+00:02:32,380 --> 00:02:34,260
+first picture in his face is so
+textualist it looks like a bad red loss
+
+148
+00:02:34,260 --> 00:02:34,270
+textualist it looks like a bad red loss
+ 
+
+149
+00:02:34,270 --> 00:02:36,600
+textualist it looks like a bad red loss
+so compare the texture on his hand with
+
+150
+00:02:36,600 --> 00:02:36,610
+so compare the texture on his hand with
+ 
+
+151
+00:02:36,610 --> 00:02:38,100
+so compare the texture on his hand with
+his face that's what his skin should
+
+152
+00:02:38,100 --> 00:02:38,110
+his face that's what his skin should
+ 
+
+153
+00:02:38,110 --> 00:02:40,320
+his face that's what his skin should
+look like obviously this is heavily
+
+154
+00:02:40,320 --> 00:02:40,330
+look like obviously this is heavily
+ 
+
+155
+00:02:40,330 --> 00:02:42,090
+look like obviously this is heavily
+edited but it's a good time to remind
+
+156
+00:02:42,090 --> 00:02:42,100
+edited but it's a good time to remind
+ 
+
+157
+00:02:42,100 --> 00:02:43,380
+edited but it's a good time to remind
+you all that if you go in a spirit in
+
+158
+00:02:43,380 --> 00:02:43,390
+you all that if you go in a spirit in
+ 
+
+159
+00:02:43,390 --> 00:02:45,210
+you all that if you go in a spirit in
+yourself you need to deliberately leave
+
+160
+00:02:45,210 --> 00:02:45,220
+yourself you need to deliberately leave
+ 
+
+161
+00:02:45,220 --> 00:02:47,729
+yourself you need to deliberately leave
+some falls in perfectly smooth and
+
+162
+00:02:47,729 --> 00:02:47,739
+some falls in perfectly smooth and
+ 
+
+163
+00:02:47,739 --> 00:02:49,979
+some falls in perfectly smooth and
+creaseless is a dead giveaway the
+
+164
+00:02:49,979 --> 00:02:49,989
+creaseless is a dead giveaway the
+ 
+
+165
+00:02:49,989 --> 00:02:51,900
+creaseless is a dead giveaway the
+majority of modeling retouching involves
+
+166
+00:02:51,900 --> 00:02:51,910
+majority of modeling retouching involves
+ 
+
+167
+00:02:51,910 --> 00:02:53,880
+majority of modeling retouching involves
+smoothening skin complexion and not
+
+168
+00:02:53,880 --> 00:02:53,890
+smoothening skin complexion and not
+ 
+
+169
+00:02:53,890 --> 00:02:56,340
+smoothening skin complexion and not
+erasing pores you can do everything in
+
+170
+00:02:56,340 --> 00:02:56,350
+erasing pores you can do everything in
+ 
+
+171
+00:02:56,350 --> 00:02:58,320
+erasing pores you can do everything in
+between but once you raise the pores you
+
+172
+00:02:58,320 --> 00:02:58,330
+between but once you raise the pores you
+ 
+
+173
+00:02:58,330 --> 00:03:00,630
+between but once you raise the pores you
+get the overdone look moving on
+
+174
+00:03:00,630 --> 00:03:00,640
+get the overdone look moving on
+ 
+
+175
+00:03:00,640 --> 00:03:02,759
+get the overdone look moving on
+this man has scaled the mountain with a
+
+176
+00:03:02,759 --> 00:03:02,769
+this man has scaled the mountain with a
+ 
+
+177
+00:03:02,769 --> 00:03:05,040
+this man has scaled the mountain with a
+very respectable view but why did he
+
+178
+00:03:05,040 --> 00:03:05,050
+very respectable view but why did he
+ 
+
+179
+00:03:05,050 --> 00:03:07,080
+very respectable view but why did he
+have to take his shirt off his sternum
+
+180
+00:03:07,080 --> 00:03:07,090
+have to take his shirt off his sternum
+ 
+
+181
+00:03:07,090 --> 00:03:08,699
+have to take his shirt off his sternum
+doesn't line up with his Linea Alba
+
+182
+00:03:08,699 --> 00:03:08,709
+doesn't line up with his Linea Alba
+ 
+
+183
+00:03:08,709 --> 00:03:10,530
+doesn't line up with his Linea Alba
+which is the line that splits your abs
+
+184
+00:03:10,530 --> 00:03:10,540
+which is the line that splits your abs
+ 
+
+185
+00:03:10,540 --> 00:03:12,930
+which is the line that splits your abs
+he's photoshopped on his abs because his
+
+186
+00:03:12,930 --> 00:03:12,940
+he's photoshopped on his abs because his
+ 
+
+187
+00:03:12,940 --> 00:03:14,670
+he's photoshopped on his abs because his
+chest is facing the same direction as
+
+188
+00:03:14,670 --> 00:03:14,680
+chest is facing the same direction as
+ 
+
+189
+00:03:14,680 --> 00:03:17,040
+chest is facing the same direction as
+his body but didn't use the wrap tool to
+
+190
+00:03:17,040 --> 00:03:17,050
+his body but didn't use the wrap tool to
+ 
+
+191
+00:03:17,050 --> 00:03:18,630
+his body but didn't use the wrap tool to
+angle the ABS to the correct perspective
+
+192
+00:03:18,630 --> 00:03:18,640
+angle the ABS to the correct perspective
+ 
+
+193
+00:03:18,640 --> 00:03:21,210
+angle the ABS to the correct perspective
+if you just face the camera dead-on he
+
+194
+00:03:21,210 --> 00:03:21,220
+if you just face the camera dead-on he
+ 
+
+195
+00:03:21,220 --> 00:03:23,190
+if you just face the camera dead-on he
+could probably pull this off I'm pretty
+
+196
+00:03:23,190 --> 00:03:23,200
+could probably pull this off I'm pretty
+ 
+
+197
+00:03:23,200 --> 00:03:24,420
+could probably pull this off I'm pretty
+impressed that he managed to keep the
+
+198
+00:03:24,420 --> 00:03:24,430
+impressed that he managed to keep the
+ 
+
+199
+00:03:24,430 --> 00:03:26,280
+impressed that he managed to keep the
+tattoo on his obliques I'm gonna guess
+
+200
+00:03:26,280 --> 00:03:26,290
+tattoo on his obliques I'm gonna guess
+ 
+
+201
+00:03:26,290 --> 00:03:27,660
+tattoo on his obliques I'm gonna guess
+that this was done by lowering the
+
+202
+00:03:27,660 --> 00:03:27,670
+that this was done by lowering the
+ 
+
+203
+00:03:27,670 --> 00:03:29,370
+that this was done by lowering the
+opacity of the ABS layer and then
+
+204
+00:03:29,370 --> 00:03:29,380
+opacity of the ABS layer and then
+ 
+
+205
+00:03:29,380 --> 00:03:30,750
+opacity of the ABS layer and then
+putting a mask over the tattoo
+
+206
+00:03:30,750 --> 00:03:30,760
+putting a mask over the tattoo
+ 
+
+207
+00:03:30,760 --> 00:03:33,120
+putting a mask over the tattoo
+the lighter tattoo is his real skin
+
+208
+00:03:33,120 --> 00:03:33,130
+the lighter tattoo is his real skin
+ 
+
+209
+00:03:33,130 --> 00:03:35,790
+the lighter tattoo is his real skin
+either it does only update every day or
+
+210
+00:03:35,790 --> 00:03:35,800
+either it does only update every day or
+ 
+
+211
+00:03:35,800 --> 00:03:36,990
+either it does only update every day or
+the rest of his body isn't
+
+212
+00:03:36,990 --> 00:03:37,000
+the rest of his body isn't
+ 
+
+213
+00:03:37,000 --> 00:03:38,790
+the rest of his body isn't
+well-developed enough to be in harmony
+
+214
+00:03:38,790 --> 00:03:38,800
+well-developed enough to be in harmony
+ 
+
+215
+00:03:38,800 --> 00:03:41,580
+well-developed enough to be in harmony
+with the photoshopped abs I know this
+
+216
+00:03:41,580 --> 00:03:41,590
+with the photoshopped abs I know this
+ 
+
+217
+00:03:41,590 --> 00:03:43,500
+with the photoshopped abs I know this
+next one isn't really Photoshop but it's
+
+218
+00:03:43,500 --> 00:03:43,510
+next one isn't really Photoshop but it's
+ 
+
+219
+00:03:43,510 --> 00:03:44,880
+next one isn't really Photoshop but it's
+an interesting concept to talk about
+
+220
+00:03:44,880 --> 00:03:44,890
+an interesting concept to talk about
+ 
+
+221
+00:03:44,890 --> 00:03:47,220
+an interesting concept to talk about
+apparently these type of drawn on edits
+
+222
+00:03:47,220 --> 00:03:47,230
+apparently these type of drawn on edits
+ 
+
+223
+00:03:47,230 --> 00:03:48,900
+apparently these type of drawn on edits
+were performed for prisoners so that
+
+224
+00:03:48,900 --> 00:03:48,910
+were performed for prisoners so that
+ 
+
+225
+00:03:48,910 --> 00:03:50,550
+were performed for prisoners so that
+they'd have a respectable further to
+
+226
+00:03:50,550 --> 00:03:50,560
+they'd have a respectable further to
+ 
+
+227
+00:03:50,560 --> 00:03:52,830
+they'd have a respectable further to
+present technically it's not even an
+
+228
+00:03:52,830 --> 00:03:52,840
+present technically it's not even an
+ 
+
+229
+00:03:52,840 --> 00:03:55,250
+present technically it's not even an
+edit it's just a cardboard cutout
+
+230
+00:03:55,250 --> 00:03:55,260
+edit it's just a cardboard cutout
+ 
+
+231
+00:03:55,260 --> 00:03:58,710
+edit it's just a cardboard cutout
+here's another old-school example skin
+
+232
+00:03:58,710 --> 00:03:58,720
+here's another old-school example skin
+ 
+
+233
+00:03:58,720 --> 00:04:00,270
+here's another old-school example skin
+retouching has been around for a very
+
+234
+00:04:00,270 --> 00:04:00,280
+retouching has been around for a very
+ 
+
+235
+00:04:00,280 --> 00:04:01,080
+retouching has been around for a very
+long time
+
+236
+00:04:01,080 --> 00:04:01,090
+long time
+ 
+
+237
+00:04:01,090 --> 00:04:03,300
+long time
+as I explained in a previous video this
+
+238
+00:04:03,300 --> 00:04:03,310
+as I explained in a previous video this
+ 
+
+239
+00:04:03,310 --> 00:04:05,370
+as I explained in a previous video this
+was done by editing the negative
+
+240
+00:04:05,370 --> 00:04:05,380
+was done by editing the negative
+ 
+
+241
+00:04:05,380 --> 00:04:07,410
+was done by editing the negative
+directly or by using a faint blur lens
+
+242
+00:04:07,410 --> 00:04:07,420
+directly or by using a faint blur lens
+ 
+
+243
+00:04:07,420 --> 00:04:09,660
+directly or by using a faint blur lens
+in case of video recording to reduce
+
+244
+00:04:09,660 --> 00:04:09,670
+in case of video recording to reduce
+ 
+
+245
+00:04:09,670 --> 00:04:12,420
+in case of video recording to reduce
+skin resolution up close an inclined
+
+246
+00:04:12,420 --> 00:04:12,430
+skin resolution up close an inclined
+ 
+
+247
+00:04:12,430 --> 00:04:14,580
+skin resolution up close an inclined
+table was often used that shone light
+
+248
+00:04:14,580 --> 00:04:14,590
+table was often used that shone light
+ 
+
+249
+00:04:14,590 --> 00:04:16,860
+table was often used that shone light
+from behind the original negative was
+
+250
+00:04:16,860 --> 00:04:16,870
+from behind the original negative was
+ 
+
+251
+00:04:16,870 --> 00:04:18,360
+from behind the original negative was
+varnished to stop it from reacting with
+
+252
+00:04:18,360 --> 00:04:18,370
+varnished to stop it from reacting with
+ 
+
+253
+00:04:18,370 --> 00:04:20,280
+varnished to stop it from reacting with
+the light much like a layer in Photoshop
+
+254
+00:04:20,280 --> 00:04:20,290
+the light much like a layer in Photoshop
+ 
+
+255
+00:04:20,290 --> 00:04:22,980
+the light much like a layer in Photoshop
+the artist would paint achingly draw on
+
+256
+00:04:22,980 --> 00:04:22,990
+the artist would paint achingly draw on
+ 
+
+257
+00:04:22,990 --> 00:04:25,110
+the artist would paint achingly draw on
+the desirable edits like a painting with
+
+258
+00:04:25,110 --> 00:04:25,120
+the desirable edits like a painting with
+ 
+
+259
+00:04:25,120 --> 00:04:27,090
+the desirable edits like a painting with
+silver highlights on to the negative
+
+260
+00:04:27,090 --> 00:04:27,100
+silver highlights on to the negative
+ 
+
+261
+00:04:27,100 --> 00:04:29,220
+silver highlights on to the negative
+directly and then develop both layers
+
+262
+00:04:29,220 --> 00:04:29,230
+directly and then develop both layers
+ 
+
+263
+00:04:29,230 --> 00:04:29,820
+directly and then develop both layers
+together
+
+264
+00:04:29,820 --> 00:04:29,830
+together
+ 
+
+265
+00:04:29,830 --> 00:04:32,250
+together
+I put the source in the description so
+
+266
+00:04:32,250 --> 00:04:32,260
+I put the source in the description so
+ 
+
+267
+00:04:32,260 --> 00:04:33,120
+I put the source in the description so
+you should have a look it's a very
+
+268
+00:04:33,120 --> 00:04:33,130
+you should have a look it's a very
+ 
+
+269
+00:04:33,130 --> 00:04:37,170
+you should have a look it's a very
+comprehensive article on the topic this
+
+270
+00:04:37,170 --> 00:04:37,180
+comprehensive article on the topic this
+ 
+
+271
+00:04:37,180 --> 00:04:39,810
+comprehensive article on the topic this
+man is running for Congress I have so
+
+272
+00:04:39,810 --> 00:04:39,820
+man is running for Congress I have so
+ 
+
+273
+00:04:39,820 --> 00:04:41,610
+man is running for Congress I have so
+many questions what I love about this
+
+274
+00:04:41,610 --> 00:04:41,620
+many questions what I love about this
+ 
+
+275
+00:04:41,620 --> 00:04:43,620
+many questions what I love about this
+photo is not the horribly blurred face
+
+276
+00:04:43,620 --> 00:04:43,630
+photo is not the horribly blurred face
+ 
+
+277
+00:04:43,630 --> 00:04:44,760
+photo is not the horribly blurred face
+but the fact that he photoshopped
+
+278
+00:04:44,760 --> 00:04:44,770
+but the fact that he photoshopped
+ 
+
+279
+00:04:44,770 --> 00:04:46,500
+but the fact that he photoshopped
+himself in front of a low resolution
+
+280
+00:04:46,500 --> 00:04:46,510
+himself in front of a low resolution
+ 
+
+281
+00:04:46,510 --> 00:04:48,870
+himself in front of a low resolution
+picture of the American flag and it
+
+282
+00:04:48,870 --> 00:04:48,880
+picture of the American flag and it
+ 
+
+283
+00:04:48,880 --> 00:04:50,790
+picture of the American flag and it
+wasn't even done well if you want to
+
+284
+00:04:50,790 --> 00:04:50,800
+wasn't even done well if you want to
+ 
+
+285
+00:04:50,800 --> 00:04:52,620
+wasn't even done well if you want to
+crop something out you have to take your
+
+286
+00:04:52,620 --> 00:04:52,630
+crop something out you have to take your
+ 
+
+287
+00:04:52,630 --> 00:04:54,510
+crop something out you have to take your
+time and do it with the pen tool it's
+
+288
+00:04:54,510 --> 00:04:54,520
+time and do it with the pen tool it's
+ 
+
+289
+00:04:54,520 --> 00:04:56,010
+time and do it with the pen tool it's
+the best way to avoid taking your
+
+290
+00:04:56,010 --> 00:04:56,020
+the best way to avoid taking your
+ 
+
+291
+00:04:56,020 --> 00:05:00,060
+the best way to avoid taking your
+background with you like this here's an
+
+292
+00:05:00,060 --> 00:05:00,070
+background with you like this here's an
+ 
+
+293
+00:05:00,070 --> 00:05:02,700
+background with you like this here's an
+example of photo versus video the fact
+
+294
+00:05:02,700 --> 00:05:02,710
+example of photo versus video the fact
+ 
+
+295
+00:05:02,710 --> 00:05:04,080
+example of photo versus video the fact
+that he's wearing the same outfit
+
+296
+00:05:04,080 --> 00:05:04,090
+that he's wearing the same outfit
+ 
+
+297
+00:05:04,090 --> 00:05:05,700
+that he's wearing the same outfit
+suggests that these two images were
+
+298
+00:05:05,700 --> 00:05:05,710
+suggests that these two images were
+ 
+
+299
+00:05:05,710 --> 00:05:08,100
+suggests that these two images were
+taken quite closely apart I want to give
+
+300
+00:05:08,100 --> 00:05:08,110
+taken quite closely apart I want to give
+ 
+
+301
+00:05:08,110 --> 00:05:09,360
+taken quite closely apart I want to give
+him the benefit of the doubt and say
+
+302
+00:05:09,360 --> 00:05:09,370
+him the benefit of the doubt and say
+ 
+
+303
+00:05:09,370 --> 00:05:11,430
+him the benefit of the doubt and say
+maybe that he took his photos after a
+
+304
+00:05:11,430 --> 00:05:11,440
+maybe that he took his photos after a
+ 
+
+305
+00:05:11,440 --> 00:05:13,080
+maybe that he took his photos after a
+good pump at the gym but there are so
+
+306
+00:05:13,080 --> 00:05:13,090
+good pump at the gym but there are so
+ 
+
+307
+00:05:13,090 --> 00:05:14,670
+good pump at the gym but there are so
+many features like his shoulders and
+
+308
+00:05:14,670 --> 00:05:14,680
+many features like his shoulders and
+ 
+
+309
+00:05:14,680 --> 00:05:16,770
+many features like his shoulders and
+especially his clavicles which are far
+
+310
+00:05:16,770 --> 00:05:16,780
+especially his clavicles which are far
+ 
+
+311
+00:05:16,780 --> 00:05:18,810
+especially his clavicles which are far
+broader than anything the gym can help
+
+312
+00:05:18,810 --> 00:05:18,820
+broader than anything the gym can help
+ 
+
+313
+00:05:18,820 --> 00:05:21,480
+broader than anything the gym can help
+you with the tattoo on his bicep is also
+
+314
+00:05:21,480 --> 00:05:21,490
+you with the tattoo on his bicep is also
+ 
+
+315
+00:05:21,490 --> 00:05:23,640
+you with the tattoo on his bicep is also
+straightened even if he gained some size
+
+316
+00:05:23,640 --> 00:05:23,650
+straightened even if he gained some size
+ 
+
+317
+00:05:23,650 --> 00:05:25,800
+straightened even if he gained some size
+on your biceps unless the skin migrated
+
+318
+00:05:25,800 --> 00:05:25,810
+on your biceps unless the skin migrated
+ 
+
+319
+00:05:25,810 --> 00:05:28,380
+on your biceps unless the skin migrated
+down like an octogenarian then there's
+
+320
+00:05:28,380 --> 00:05:28,390
+down like an octogenarian then there's
+ 
+
+321
+00:05:28,390 --> 00:05:29,610
+down like an octogenarian then there's
+no other way of explaining how the
+
+322
+00:05:29,610 --> 00:05:29,620
+no other way of explaining how the
+ 
+
+323
+00:05:29,620 --> 00:05:31,830
+no other way of explaining how the
+tattoo would straighten itself his
+
+324
+00:05:31,830 --> 00:05:31,840
+tattoo would straighten itself his
+ 
+
+325
+00:05:31,840 --> 00:05:33,600
+tattoo would straighten itself his
+forearms are also considerably larger
+
+326
+00:05:33,600 --> 00:05:33,610
+forearms are also considerably larger
+ 
+
+327
+00:05:33,610 --> 00:05:35,460
+forearms are also considerably larger
+the size that takes years and years of
+
+328
+00:05:35,460 --> 00:05:35,470
+the size that takes years and years of
+ 
+
+329
+00:05:35,470 --> 00:05:37,440
+the size that takes years and years of
+dedicated training because forearms and
+
+330
+00:05:37,440 --> 00:05:37,450
+dedicated training because forearms and
+ 
+
+331
+00:05:37,450 --> 00:05:38,850
+dedicated training because forearms and
+calves are some of the most resilient
+
+332
+00:05:38,850 --> 00:05:38,860
+calves are some of the most resilient
+ 
+
+333
+00:05:38,860 --> 00:05:41,550
+calves are some of the most resilient
+and stubborn muscles to grow I really
+
+334
+00:05:41,550 --> 00:05:41,560
+and stubborn muscles to grow I really
+ 
+
+335
+00:05:41,560 --> 00:05:42,930
+and stubborn muscles to grow I really
+wanted to give this guy the benefit of
+
+336
+00:05:42,930 --> 00:05:42,940
+wanted to give this guy the benefit of
+ 
+
+337
+00:05:42,940 --> 00:05:44,550
+wanted to give this guy the benefit of
+the doubt but then I found these photos
+
+338
+00:05:44,550 --> 00:05:44,560
+the doubt but then I found these photos
+ 
+
+339
+00:05:44,560 --> 00:05:46,590
+the doubt but then I found these photos
+there's no shadow in this
+
+340
+00:05:46,590 --> 00:05:46,600
+there's no shadow in this
+ 
+
+341
+00:05:46,600 --> 00:05:48,390
+there's no shadow in this
+and he's clearly photoshopped himself in
+
+342
+00:05:48,390 --> 00:05:48,400
+and he's clearly photoshopped himself in
+ 
+
+343
+00:05:48,400 --> 00:05:50,280
+and he's clearly photoshopped himself in
+because the white balance on his body
+
+344
+00:05:50,280 --> 00:05:50,290
+because the white balance on his body
+ 
+
+345
+00:05:50,290 --> 00:05:52,710
+because the white balance on his body
+doesn't match the background users on
+
+346
+00:05:52,710 --> 00:05:52,720
+doesn't match the background users on
+ 
+
+347
+00:05:52,720 --> 00:05:55,140
+doesn't match the background users on
+our / Instagram reality also say that
+
+348
+00:05:55,140 --> 00:05:55,150
+our / Instagram reality also say that
+ 
+
+349
+00:05:55,150 --> 00:05:57,270
+our / Instagram reality also say that
+he's heavily editing his legs as they're
+
+350
+00:05:57,270 --> 00:05:57,280
+he's heavily editing his legs as they're
+ 
+
+351
+00:05:57,280 --> 00:05:59,490
+he's heavily editing his legs as they're
+a different size every month that's a
+
+352
+00:05:59,490 --> 00:05:59,500
+a different size every month that's a
+ 
+
+353
+00:05:59,500 --> 00:06:01,110
+a different size every month that's a
+lot of editing work and don't get me
+
+354
+00:06:01,110 --> 00:06:01,120
+lot of editing work and don't get me
+ 
+
+355
+00:06:01,120 --> 00:06:02,760
+lot of editing work and don't get me
+wrong some of these a good edits that
+
+356
+00:06:02,760 --> 00:06:02,770
+wrong some of these a good edits that
+ 
+
+357
+00:06:02,770 --> 00:06:04,560
+wrong some of these a good edits that
+were undone early by his video
+
+358
+00:06:04,560 --> 00:06:04,570
+were undone early by his video
+ 
+
+359
+00:06:04,570 --> 00:06:07,560
+were undone early by his video
+appearances my experience I've noticed
+
+360
+00:06:07,560 --> 00:06:07,570
+appearances my experience I've noticed
+ 
+
+361
+00:06:07,570 --> 00:06:09,210
+appearances my experience I've noticed
+that guys edit their bodies more and
+
+362
+00:06:09,210 --> 00:06:09,220
+that guys edit their bodies more and
+ 
+
+363
+00:06:09,220 --> 00:06:10,890
+that guys edit their bodies more and
+girls edit their face and small
+
+364
+00:06:10,890 --> 00:06:10,900
+girls edit their face and small
+ 
+
+365
+00:06:10,900 --> 00:06:12,720
+girls edit their face and small
+he's a simple case of the liquify tool
+
+366
+00:06:12,720 --> 00:06:12,730
+he's a simple case of the liquify tool
+ 
+
+367
+00:06:12,730 --> 00:06:15,360
+he's a simple case of the liquify tool
+with the road sloping upwards could have
+
+368
+00:06:15,360 --> 00:06:15,370
+with the road sloping upwards could have
+ 
+
+369
+00:06:15,370 --> 00:06:17,790
+with the road sloping upwards could have
+easily strayed in the road back and this
+
+370
+00:06:17,790 --> 00:06:17,800
+easily strayed in the road back and this
+ 
+
+371
+00:06:17,800 --> 00:06:19,410
+easily strayed in the road back and this
+wouldn't have been a problem but this is
+
+372
+00:06:19,410 --> 00:06:19,420
+wouldn't have been a problem but this is
+ 
+
+373
+00:06:19,420 --> 00:06:21,330
+wouldn't have been a problem but this is
+the disadvantage with facetune which is
+
+374
+00:06:21,330 --> 00:06:21,340
+the disadvantage with facetune which is
+ 
+
+375
+00:06:21,340 --> 00:06:23,340
+the disadvantage with facetune which is
+consumer great software versus Photoshop
+
+376
+00:06:23,340 --> 00:06:23,350
+consumer great software versus Photoshop
+ 
+
+377
+00:06:23,350 --> 00:06:24,630
+consumer great software versus Photoshop
+which is professional-grade
+
+378
+00:06:24,630 --> 00:06:24,640
+which is professional-grade
+ 
+
+379
+00:06:24,640 --> 00:06:26,640
+which is professional-grade
+using your thumbs you can't get the
+
+380
+00:06:26,640 --> 00:06:26,650
+using your thumbs you can't get the
+ 
+
+381
+00:06:26,650 --> 00:06:28,800
+using your thumbs you can't get the
+level of accuracy or control needed to
+
+382
+00:06:28,800 --> 00:06:28,810
+level of accuracy or control needed to
+ 
+
+383
+00:06:28,810 --> 00:06:31,140
+level of accuracy or control needed to
+straighten the road back up in a student
+
+384
+00:06:31,140 --> 00:06:31,150
+straighten the road back up in a student
+ 
+
+385
+00:06:31,150 --> 00:06:34,350
+straighten the road back up in a student
+and here's another liquify edit possibly
+
+386
+00:06:34,350 --> 00:06:34,360
+and here's another liquify edit possibly
+ 
+
+387
+00:06:34,360 --> 00:06:36,330
+and here's another liquify edit possibly
+thin B tapers on men like this are
+
+388
+00:06:36,330 --> 00:06:36,340
+thin B tapers on men like this are
+ 
+
+389
+00:06:36,340 --> 00:06:38,400
+thin B tapers on men like this are
+actually quite possible but incredibly
+
+390
+00:06:38,400 --> 00:06:38,410
+actually quite possible but incredibly
+ 
+
+391
+00:06:38,410 --> 00:06:41,490
+actually quite possible but incredibly
+rare IFBB Pro Brian Buchanan was known
+
+392
+00:06:41,490 --> 00:06:41,500
+rare IFBB Pro Brian Buchanan was known
+ 
+
+393
+00:06:41,500 --> 00:06:43,920
+rare IFBB Pro Brian Buchanan was known
+for his waist liquify edit done here
+
+394
+00:06:43,920 --> 00:06:43,930
+for his waist liquify edit done here
+ 
+
+395
+00:06:43,930 --> 00:06:46,350
+for his waist liquify edit done here
+also distorts his arm into jello if
+
+396
+00:06:46,350 --> 00:06:46,360
+also distorts his arm into jello if
+ 
+
+397
+00:06:46,360 --> 00:06:47,820
+also distorts his arm into jello if
+you're going to do this stand in front
+
+398
+00:06:47,820 --> 00:06:47,830
+you're going to do this stand in front
+ 
+
+399
+00:06:47,830 --> 00:06:50,150
+you're going to do this stand in front
+of a simple background like a plain wall
+
+400
+00:06:50,150 --> 00:06:50,160
+of a simple background like a plain wall
+ 
+
+401
+00:06:50,160 --> 00:06:55,080
+of a simple background like a plain wall
+and here's another deco fired it but
+
+402
+00:06:55,080 --> 00:06:55,090
+and here's another deco fired it but
+ 
+
+403
+00:06:55,090 --> 00:06:57,150
+and here's another deco fired it but
+this time for his thighs he's dragged
+
+404
+00:06:57,150 --> 00:06:57,160
+this time for his thighs he's dragged
+ 
+
+405
+00:06:57,160 --> 00:06:58,440
+this time for his thighs he's dragged
+the part down with spinning tires
+
+406
+00:06:58,440 --> 00:06:58,450
+the part down with spinning tires
+ 
+
+407
+00:06:58,450 --> 00:07:00,630
+the part down with spinning tires
+actually made his size smaller which is
+
+408
+00:07:00,630 --> 00:07:00,640
+actually made his size smaller which is
+ 
+
+409
+00:07:00,640 --> 00:07:02,910
+actually made his size smaller which is
+which is the first for me but looking
+
+410
+00:07:02,910 --> 00:07:02,920
+which is the first for me but looking
+ 
+
+411
+00:07:02,920 --> 00:07:04,650
+which is the first for me but looking
+around there's also a sudden blur in
+
+412
+00:07:04,650 --> 00:07:04,660
+around there's also a sudden blur in
+ 
+
+413
+00:07:04,660 --> 00:07:05,970
+around there's also a sudden blur in
+here which as I talked about in a
+
+414
+00:07:05,970 --> 00:07:05,980
+here which as I talked about in a
+ 
+
+415
+00:07:05,980 --> 00:07:08,190
+here which as I talked about in a
+previous video is an artifact left
+
+416
+00:07:08,190 --> 00:07:08,200
+previous video is an artifact left
+ 
+
+417
+00:07:08,200 --> 00:07:10,890
+previous video is an artifact left
+behind by liquify tool use he's very
+
+418
+00:07:10,890 --> 00:07:10,900
+behind by liquify tool use he's very
+ 
+
+419
+00:07:10,900 --> 00:07:12,990
+behind by liquify tool use he's very
+slightly pulled his pelvic bone out to
+
+420
+00:07:12,990 --> 00:07:13,000
+slightly pulled his pelvic bone out to
+ 
+
+421
+00:07:13,000 --> 00:07:15,420
+slightly pulled his pelvic bone out to
+get a more defined V taper the edits are
+
+422
+00:07:15,420 --> 00:07:15,430
+get a more defined V taper the edits are
+ 
+
+423
+00:07:15,430 --> 00:07:16,860
+get a more defined V taper the edits are
+very small and subtle which is the
+
+424
+00:07:16,860 --> 00:07:16,870
+very small and subtle which is the
+ 
+
+425
+00:07:16,870 --> 00:07:18,390
+very small and subtle which is the
+correct way of doing it and if it
+
+426
+00:07:18,390 --> 00:07:18,400
+correct way of doing it and if it
+ 
+
+427
+00:07:18,400 --> 00:07:19,650
+correct way of doing it and if it
+weren't for the background it would have
+
+428
+00:07:19,650 --> 00:07:19,660
+weren't for the background it would have
+ 
+
+429
+00:07:19,660 --> 00:07:22,170
+weren't for the background it would have
+been a hundred percent possible I know
+
+430
+00:07:22,170 --> 00:07:22,180
+been a hundred percent possible I know
+ 
+
+431
+00:07:22,180 --> 00:07:23,970
+been a hundred percent possible I know
+it's another liquify edit but it's got
+
+432
+00:07:23,970 --> 00:07:23,980
+it's another liquify edit but it's got
+ 
+
+433
+00:07:23,980 --> 00:07:25,770
+it's another liquify edit but it's got
+something that I want to talk about if
+
+434
+00:07:25,770 --> 00:07:25,780
+something that I want to talk about if
+ 
+
+435
+00:07:25,780 --> 00:07:27,180
+something that I want to talk about if
+you zoom in you can see the Matt
+
+436
+00:07:27,180 --> 00:07:27,190
+you zoom in you can see the Matt
+ 
+
+437
+00:07:27,190 --> 00:07:28,890
+you zoom in you can see the Matt
+deforming to his will at least
+
+438
+00:07:28,890 --> 00:07:28,900
+deforming to his will at least
+ 
+
+439
+00:07:28,900 --> 00:07:30,870
+deforming to his will at least
+skillfully others whose waist and brings
+
+440
+00:07:30,870 --> 00:07:30,880
+skillfully others whose waist and brings
+ 
+
+441
+00:07:30,880 --> 00:07:33,330
+skillfully others whose waist and brings
+the mat along with it even without the
+
+442
+00:07:33,330 --> 00:07:33,340
+the mat along with it even without the
+ 
+
+443
+00:07:33,340 --> 00:07:35,310
+the mat along with it even without the
+mat the reason why this picture seems
+
+444
+00:07:35,310 --> 00:07:35,320
+mat the reason why this picture seems
+ 
+
+445
+00:07:35,320 --> 00:07:37,980
+mat the reason why this picture seems
+uncanny is because he has a 10% body fat
+
+446
+00:07:37,980 --> 00:07:37,990
+uncanny is because he has a 10% body fat
+ 
+
+447
+00:07:37,990 --> 00:07:40,410
+uncanny is because he has a 10% body fat
+waist while clearly not being 10 percent
+
+448
+00:07:40,410 --> 00:07:40,420
+waist while clearly not being 10 percent
+ 
+
+449
+00:07:40,420 --> 00:07:40,860
+waist while clearly not being 10 percent
+body fat
+
+450
+00:07:40,860 --> 00:07:40,870
+body fat
+ 
+
+451
+00:07:40,870 --> 00:07:42,780
+body fat
+it's like this further as someone in the
+
+452
+00:07:42,780 --> 00:07:42,790
+it's like this further as someone in the
+ 
+
+453
+00:07:42,790 --> 00:07:44,610
+it's like this further as someone in the
+comments pointed out is an 80 kilogram
+
+454
+00:07:44,610 --> 00:07:44,620
+comments pointed out is an 80 kilogram
+ 
+
+455
+00:07:44,620 --> 00:07:47,160
+comments pointed out is an 80 kilogram
+beauty on a 50 kilogram girl this is the
+
+456
+00:07:47,160 --> 00:07:47,170
+beauty on a 50 kilogram girl this is the
+ 
+
+457
+00:07:47,170 --> 00:07:48,990
+beauty on a 50 kilogram girl this is the
+equivalent for guys where love handles
+
+458
+00:07:48,990 --> 00:07:49,000
+equivalent for guys where love handles
+ 
+
+459
+00:07:49,000 --> 00:07:51,030
+equivalent for guys where love handles
+are typically the last to go and only
+
+460
+00:07:51,030 --> 00:07:51,040
+are typically the last to go and only
+ 
+
+461
+00:07:51,040 --> 00:07:53,370
+are typically the last to go and only
+ever disappear at 10 percent body fat at
+
+462
+00:07:53,370 --> 00:07:53,380
+ever disappear at 10 percent body fat at
+ 
+
+463
+00:07:53,380 --> 00:07:54,719
+ever disappear at 10 percent body fat at
+which point the ABS should be far more
+
+464
+00:07:54,719 --> 00:07:54,729
+which point the ABS should be far more
+ 
+
+465
+00:07:54,729 --> 00:07:56,580
+which point the ABS should be far more
+defined I'd guess that he's actually
+
+466
+00:07:56,580 --> 00:07:56,590
+defined I'd guess that he's actually
+ 
+
+467
+00:07:56,590 --> 00:08:04,110
+defined I'd guess that he's actually
+meant to be at 15% body fat
+
+468
+00:08:04,110 --> 00:08:04,120
+
+ 
+
+469
+00:08:04,120 --> 00:08:06,520
+
+you would think that considering most
+
+470
+00:08:06,520 --> 00:08:06,530
+you would think that considering most
+ 
+
+471
+00:08:06,530 --> 00:08:08,410
+you would think that considering most
+men exclusively rely on the liquify tool
+
+472
+00:08:08,410 --> 00:08:08,420
+men exclusively rely on the liquify tool
+ 
+
+473
+00:08:08,420 --> 00:08:10,060
+men exclusively rely on the liquify tool
+they would have probably learned how to
+
+474
+00:08:10,060 --> 00:08:10,070
+they would have probably learned how to
+ 
+
+475
+00:08:10,070 --> 00:08:12,310
+they would have probably learned how to
+use it by now this fine gentleman has
+
+476
+00:08:12,310 --> 00:08:12,320
+use it by now this fine gentleman has
+ 
+
+477
+00:08:12,320 --> 00:08:14,290
+use it by now this fine gentleman has
+pulled his traps upwards which is odd
+
+478
+00:08:14,290 --> 00:08:14,300
+pulled his traps upwards which is odd
+ 
+
+479
+00:08:14,300 --> 00:08:15,610
+pulled his traps upwards which is odd
+because he could have added to his
+
+480
+00:08:15,610 --> 00:08:15,620
+because he could have added to his
+ 
+
+481
+00:08:15,620 --> 00:08:17,470
+because he could have added to his
+biceps or his shoulders very slightly
+
+482
+00:08:17,470 --> 00:08:17,480
+biceps or his shoulders very slightly
+ 
+
+483
+00:08:17,480 --> 00:08:19,960
+biceps or his shoulders very slightly
+but instead went for the busiest part of
+
+484
+00:08:19,960 --> 00:08:19,970
+but instead went for the busiest part of
+ 
+
+485
+00:08:19,970 --> 00:08:21,910
+but instead went for the busiest part of
+the photo resulting in this tsunami
+
+486
+00:08:21,910 --> 00:08:21,920
+the photo resulting in this tsunami
+ 
+
+487
+00:08:21,920 --> 00:08:30,010
+the photo resulting in this tsunami
+warning system in the background I'm
+
+488
+00:08:30,010 --> 00:08:30,020
+warning system in the background I'm
+ 
+
+489
+00:08:30,020 --> 00:08:31,600
+warning system in the background I'm
+going to finish up with one more liquify
+
+490
+00:08:31,600 --> 00:08:31,610
+going to finish up with one more liquify
+ 
+
+491
+00:08:31,610 --> 00:08:33,610
+going to finish up with one more liquify
+even I'm getting bored of it by now but
+
+492
+00:08:33,610 --> 00:08:33,620
+even I'm getting bored of it by now but
+ 
+
+493
+00:08:33,620 --> 00:08:35,560
+even I'm getting bored of it by now but
+photos like this aren't really gonna
+
+494
+00:08:35,560 --> 00:08:35,570
+photos like this aren't really gonna
+ 
+
+495
+00:08:35,570 --> 00:08:37,810
+photos like this aren't really gonna
+help you learn anything new so when I
+
+496
+00:08:37,810 --> 00:08:37,820
+help you learn anything new so when I
+ 
+
+497
+00:08:37,820 --> 00:08:40,180
+help you learn anything new so when I
+keep going this picture looks like a
+
+498
+00:08:40,180 --> 00:08:40,190
+keep going this picture looks like a
+ 
+
+499
+00:08:40,190 --> 00:08:42,100
+keep going this picture looks like a
+normal picture for the most part but his
+
+500
+00:08:42,100 --> 00:08:42,110
+normal picture for the most part but his
+ 
+
+501
+00:08:42,110 --> 00:08:44,770
+normal picture for the most part but his
+biceps are huge enough to bend the wall
+
+502
+00:08:44,770 --> 00:08:44,780
+biceps are huge enough to bend the wall
+ 
+
+503
+00:08:44,780 --> 00:08:46,780
+biceps are huge enough to bend the wall
+around him this is a great picture to
+
+504
+00:08:46,780 --> 00:08:46,790
+around him this is a great picture to
+ 
+
+505
+00:08:46,790 --> 00:08:48,850
+around him this is a great picture to
+use to explain image artifacts I go
+
+506
+00:08:48,850 --> 00:08:48,860
+use to explain image artifacts I go
+ 
+
+507
+00:08:48,860 --> 00:08:50,800
+use to explain image artifacts I go
+in-depth in this video here but you can
+
+508
+00:08:50,800 --> 00:08:50,810
+in-depth in this video here but you can
+ 
+
+509
+00:08:50,810 --> 00:08:52,690
+in-depth in this video here but you can
+clearly see the sudden aura of blur
+
+510
+00:08:52,690 --> 00:08:52,700
+clearly see the sudden aura of blur
+ 
+
+511
+00:08:52,700 --> 00:08:55,030
+clearly see the sudden aura of blur
+forming at the outline of his suit the
+
+512
+00:08:55,030 --> 00:08:55,040
+forming at the outline of his suit the
+ 
+
+513
+00:08:55,040 --> 00:08:56,830
+forming at the outline of his suit the
+more you stretch the image and he's
+
+514
+00:08:56,830 --> 00:08:56,840
+more you stretch the image and he's
+ 
+
+515
+00:08:56,840 --> 00:08:58,840
+more you stretch the image and he's
+really pushed his Adobe gains the
+
+516
+00:08:58,840 --> 00:08:58,850
+really pushed his Adobe gains the
+ 
+
+517
+00:08:58,850 --> 00:09:00,730
+really pushed his Adobe gains the
+greater the computer blurs the image to
+
+518
+00:09:00,730 --> 00:09:00,740
+greater the computer blurs the image to
+ 
+
+519
+00:09:00,740 --> 00:09:02,560
+greater the computer blurs the image to
+make up for the missing pixels the
+
+520
+00:09:02,560 --> 00:09:02,570
+make up for the missing pixels the
+ 
+
+521
+00:09:02,570 --> 00:09:04,120
+make up for the missing pixels the
+patterns on this side of the wall are
+
+522
+00:09:04,120 --> 00:09:04,130
+patterns on this side of the wall are
+ 
+
+523
+00:09:04,130 --> 00:09:06,100
+patterns on this side of the wall are
+straight while here they're all sorts of
+
+524
+00:09:06,100 --> 00:09:06,110
+straight while here they're all sorts of
+ 
+
+525
+00:09:06,110 --> 00:09:07,720
+straight while here they're all sorts of
+how good School of Witchcraft and
+
+526
+00:09:07,720 --> 00:09:07,730
+how good School of Witchcraft and
+ 
+
+527
+00:09:07,730 --> 00:09:10,180
+how good School of Witchcraft and
+Wizardry and then go back to normal if
+
+528
+00:09:10,180 --> 00:09:10,190
+Wizardry and then go back to normal if
+ 
+
+529
+00:09:10,190 --> 00:09:11,530
+Wizardry and then go back to normal if
+you're going to make your biceps bigger
+
+530
+00:09:11,530 --> 00:09:11,540
+you're going to make your biceps bigger
+ 
+
+531
+00:09:11,540 --> 00:09:13,150
+you're going to make your biceps bigger
+make sure you enlarge in your hands
+
+532
+00:09:13,150 --> 00:09:13,160
+make sure you enlarge in your hands
+ 
+
+533
+00:09:13,160 --> 00:09:15,070
+make sure you enlarge in your hands
+proportionally too or you end up like
+
+534
+00:09:15,070 --> 00:09:15,080
+proportionally too or you end up like
+ 
+
+535
+00:09:15,080 --> 00:09:17,920
+proportionally too or you end up like
+this all right so that's the end of
+
+536
+00:09:17,920 --> 00:09:17,930
+this all right so that's the end of
+ 
+
+537
+00:09:17,930 --> 00:09:19,840
+this all right so that's the end of
+another episode more videos in the
+
+538
+00:09:19,840 --> 00:09:19,850
+another episode more videos in the
+ 
+
+539
+00:09:19,850 --> 00:09:21,820
+another episode more videos in the
+defining Beauty series are coming out in
+
+540
+00:09:21,820 --> 00:09:21,830
+defining Beauty series are coming out in
+ 
+
+541
+00:09:21,830 --> 00:09:23,410
+defining Beauty series are coming out in
+three to four days where I'll talk about
+
+542
+00:09:23,410 --> 00:09:23,420
+three to four days where I'll talk about
+ 
+
+543
+00:09:23,420 --> 00:09:25,270
+three to four days where I'll talk about
+the importance of eye shape and I
+
+544
+00:09:25,270 --> 00:09:25,280
+the importance of eye shape and I
+ 
+
+545
+00:09:25,280 --> 00:09:27,520
+the importance of eye shape and I
+support follow me on Instagram where I
+
+546
+00:09:27,520 --> 00:09:27,530
+support follow me on Instagram where I
+ 
+
+547
+00:09:27,530 --> 00:09:29,410
+support follow me on Instagram where I
+do edits like this of my day-to-day life
+
+548
+00:09:29,410 --> 00:09:29,420
+do edits like this of my day-to-day life
+ 
+
+549
+00:09:29,420 --> 00:09:31,600
+do edits like this of my day-to-day life
+and you can always send me messages or
+
+550
+00:09:31,600 --> 00:09:31,610
+and you can always send me messages or
+ 
+
+551
+00:09:31,610 --> 00:09:33,130
+and you can always send me messages or
+pictures to look at if you want my
+
+552
+00:09:33,130 --> 00:09:33,140
+pictures to look at if you want my
+ 
+
+553
+00:09:33,140 --> 00:09:35,470
+pictures to look at if you want my
+opinion on it as always if you enjoy the
+
+554
+00:09:35,470 --> 00:09:35,480
+opinion on it as always if you enjoy the
+ 
+
+555
+00:09:35,480 --> 00:09:37,300
+opinion on it as always if you enjoy the
+content be sure to LIKE and subscribe to
+
+556
+00:09:37,300 --> 00:09:37,310
+content be sure to LIKE and subscribe to
+ 
+
+557
+00:09:37,310 --> 00:09:37,990
+content be sure to LIKE and subscribe to
+show you support
+
+558
+00:09:37,990 --> 00:09:38,000
+show you support
+ 
+
+559
+00:09:38,000 --> 00:09:40,540
+show you support
+enable notifications if you really like
+
+560
+00:09:40,540 --> 00:09:40,550
+enable notifications if you really like
+ 
+
+561
+00:09:40,550 --> 00:09:42,250
+enable notifications if you really like
+the content and help me out in the
+
+562
+00:09:42,250 --> 00:09:42,260
+the content and help me out in the
+ 
+
+563
+00:09:42,260 --> 00:09:43,390
+the content and help me out in the
+comments if there's something I've
+
+564
+00:09:43,390 --> 00:09:43,400
+comments if there's something I've
+ 
+
+565
+00:09:43,400 --> 00:09:46,820
+comments if there's something I've
+missed or I don't know about the photos
+
+566
+00:09:46,820 --> 00:09:46,830
+missed or I don't know about the photos
+ 
+
+567
+00:09:46,830 --> 00:10:01,820
+missed or I don't know about the photos
+[Music]
+

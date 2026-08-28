@@ -1,0 +1,1574 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html lang="en">
+<head>
+<!-- Start of TrueVault Polaris Code Block -->
+<script src="https://polaris.truevaultcdn.com/static/pc/ZUZ2MAA6A/polaris.js">
+</script>
+<!-- End of TrueVault Polaris Code Block -->
+<script>
+window.generateQualiaEventId = function(){
+	var clientuuid = document.cookie.match(/clientuuid\=([a-z0-9\-]+);/i)[1] || ''
+
+	var eventuuid = null;
+	if ( typeof window !== 'undefined' && window.crypto && window.crypto.randomUUID ) {
+		eventuuid = crypto.randomUUID()
+	} else {
+		eventuuid = Date.now().toString(36) + "" + Math.random().toString(36).substring(2)
+	}
+
+	return clientuuid + "/" + eventuuid
+}
+</script>
+<script>
+window.dataLayer = window.dataLayer || []
+</script>
+<script>
+window.gtmLoadEventId = generateQualiaEventId()
+dataLayer.push( { 'qualia.data': { 'gtmLoadEventId': window.gtmLoadEventId } } )
+</script>
+<script>
+dataLayer.push({"ipgeo.data":{"country_code":"BE"}})
+dataLayer.push({"author":"Jamie Wheal","media_type":"PodcastEpisode"})
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://measure.qualialife.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KBGPT5');</script>
+<!-- End Google Tag Manager -->
+
+<script src="https://www.google.com/recaptcha/enterprise.js?render=6LdI4lUqAAAAAK-8IyeMcKfkY0DCu-jCGAe0ePeX"></script>
+
+<!-- Start VWO Async SmartCode -->
+<link rel="preconnect" href="https://dev.visualwebsiteoptimizer.com" />
+<script type='text/javascript' id='vwoCode'>
+window._vwo_code ||
+(function () {
+var w=window,
+d=document;
+var account_id=1185139,
+version=2.2,
+settings_tolerance=2000,
+hide_element='body',
+hide_element_style = 'opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important';
+/* DO NOT EDIT BELOW THIS LINE */
+var f=0, v;
+if(f=!1,v=d.querySelector('#vwoCode'),cc={},-1<d.URL.indexOf('__vwo_disable__')||w._vwo_code)return;try{var e=JSON.parse(localStorage.getItem('_vwo_'+account_id+'_config'));cc=e&&'object'==typeof e?e:{}}catch(e){}function r(t){try{return decodeURIComponent(t)}catch(e){return t}}var s=function(){var e={combination:[],combinationChoose:[],split:[],exclude:[],uuid:null,consent:null,optOut:null},t=d.cookie||'';if(!t)return e;for(var n,i,o=/(?:^|;\s*)(?:(_vis_opt_exp_(\d+)_combi=([^;]*))|(_vis_opt_exp_(\d+)_combi_choose=([^;]*))|(_vis_opt_exp_(\d+)_split=([^:;]*))|(_vis_opt_exp_(\d+)_exclude=[^;]*)|(_vis_opt_out=([^;]*))|(_vwo_global_opt_out=[^;]*)|(_vwo_uuid=([^;]*))|(_vwo_consent=([^;]*)))/g;null!==(n=o.exec(t));)try{n[1]?e.combination.push({id:n[2],value:r(n[3])}):n[4]?e.combinationChoose.push({id:n[5],value:r(n[6])}):n[7]?e.split.push({id:n[8],value:r(n[9])}):n[10]?e.exclude.push({id:n[11]}):n[12]?e.optOut=r(n[13]):n[14]?e.optOut=!0:n[15]?e.uuid=r(n[16]):n[17]&&(i=r(n[18]),e.consent=i&&3<=i.length?i.substring(0,3):null)}catch(e){}return e}();function i(){var e=function(){if(w.VWO&&Array.isArray(w.VWO))for(var e=0;e<w.VWO.length;e++){var t=w.VWO[e];if(Array.isArray(t)&&('setVisitorId'===t[0]||'setSessionId'===t[0]))return!0}return!1}(),t='a='+account_id+'&u='+encodeURIComponent(w._vis_opt_url||d.URL)+'&vn='+version+'&ph=1'+('undefined'!=typeof platform?'&p='+platform:'')+'&st='+w.performance.now();e||((n=function(){var e,t=[],n={},i=w.VWO&&w.VWO.appliedCampaigns||{};for(e in i){var o=i[e]&&i[e].v;o&&(t.push(e+'-'+o+'-1'),n[e]=!0)}if(s&&s.combination)for(var r=0;r<s.combination.length;r++){var a=s.combination[r];n[a.id]||t.push(a.id+'-'+a.value)}return t.join('|')}())&&(t+='&c='+n),(n=function(){var e=[],t={};if(s&&s.combinationChoose)for(var n=0;n<s.combinationChoose.length;n++){var i=s.combinationChoose[n];e.push(i.id+'-'+i.value),t[i.id]=!0}if(s&&s.split)for(var o=0;o<s.split.length;o++)t[(i=s.split[o]).id]||e.push(i.id+'-'+i.value);return e.join('|')}())&&(t+='&cc='+n),(n=function(){var e={},t=[];if(w.VWO&&Array.isArray(w.VWO))for(var n=0;n<w.VWO.length;n++){var i=w.VWO[n];if(Array.isArray(i)&&'setVariation'===i[0]&&i[1]&&Array.isArray(i[1]))for(var o=0;o<i[1].length;o++){var r,a=i[1][o];a&&'object'==typeof a&&(r=a.e,a=a.v,r&&a&&(e[r]=a))}}for(r in e)t.push(r+'-'+e[r]);return t.join('|')}())&&(t+='&sv='+n)),s&&s.optOut&&(t+='&o='+s.optOut);var n=function(){var e=[],t={};if(s&&s.exclude)for(var n=0;n<s.exclude.length;n++){var i=s.exclude[n];t[i.id]||(e.push(i.id),t[i.id]=!0)}return e.join('|')}();return n&&(t+='&e='+n),s&&s.uuid&&(t+='&id='+s.uuid),s&&s.consent&&(t+='&consent='+s.consent),w.name&&-1<w.name.indexOf('_vis_preview')&&(t+='&pM=true'),w.VWO&&w.VWO.ed&&(t+='&ed='+w.VWO.ed),t}code={nonce:v&&v.nonce,library_tolerance:function(){return'undefined'!=typeof library_tolerance?library_tolerance:void 0},settings_tolerance:function(){return cc.sT||settings_tolerance},hide_element_style:function(){return'{'+(cc.hES||hide_element_style)+'}'},hide_element:function(){return performance.getEntriesByName('first-contentful-paint')[0]?'':'string'==typeof cc.hE?cc.hE:hide_element},getVersion:function(){return version},finish:function(e){var t;f||(f=!0,(t=d.getElementById('_vis_opt_path_hides'))&&t.parentNode.removeChild(t),e&&((new Image).src='https://dev.visualwebsiteoptimizer.com/ee.gif?a='+account_id+e))},finished:function(){return f},addScript:function(e){var t=d.createElement('script');t.type='text/javascript',e.src?t.src=e.src:t.text=e.text,v&&t.setAttribute('nonce',v.nonce),d.getElementsByTagName('head')[0].appendChild(t)},load:function(e,t){t=t||{};var n=new XMLHttpRequest;n.open('GET',e,!0),n.withCredentials=!t.dSC,n.responseType=t.responseType||'text',n.onload=function(){if(t.onloadCb)return t.onloadCb(n,e);200===n.status?_vwo_code.addScript({text:n.responseText}):_vwo_code.finish('&e=loading_failure:'+e)},n.onerror=function(){if(t.onerrorCb)return t.onerrorCb(e);_vwo_code.finish('&e=loading_failure:'+e)},n.send()},init:function(){var e,t=this.settings_tolerance();w._vwo_settings_timer=setTimeout(function(){_vwo_code.finish()},t),'body'!==this.hide_element()?(n=d.createElement('style'),e=(t=this.hide_element())?t+this.hide_element_style():'',t=d.getElementsByTagName('head')[0],n.setAttribute('id','_vis_opt_path_hides'),v&&n.setAttribute('nonce',v.nonce),n.setAttribute('type','text/css'),n.styleSheet?n.styleSheet.cssText=e:n.appendChild(d.createTextNode(e)),t.appendChild(n)):(n=d.getElementsByTagName('head')[0],(e=d.createElement('div')).style.cssText='z-index: 2147483647 !important;position: fixed !important;left: 0 !important;top: 0 !important;width: 100% !important;height: 100% !important;background: white !important;',e.setAttribute('id','_vis_opt_path_hides'),e.classList.add('_vis_hide_layer'),n.parentNode.insertBefore(e,n.nextSibling));var n='https://dev.visualwebsiteoptimizer.com/j.php?'+i();-1!==w.location.search.indexOf('_vwo_xhr')?this.addScript({src:n}):this.load(n+'&x=true',{l:1})}};w._vwo_code=code;code.init();})();
+</script>
+<!-- End VWO Async SmartCode -->
+<title>
+Jamie Wheal and Rich Diviney on Building Core Strengths and Resilience | Qualia
+</title>
+<meta content="Rich Diviney, joins Jamie Wheal for a fascinating discussion surrounding the value and development of vital attributes." name="description">
+<meta charset="utf-8">
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<meta content="light only" name="color-scheme">
+<link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide-core.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+<script defer="defer" src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+
+<link rel="icon" type="image/x-icon" href="/assets/favicon-4d202b0820ec6a5eca9f7bd27028cf2ec04875860cc23d67bb67073cf134d5f3.png" />
+<meta content="Jamie Wheal and Rich Diviney on Building Core Strengths and Resilience | Qualia" property="og:title">
+<meta content="article" property="og:type">
+<meta content="Qualia" property="og:site_name">
+<meta content="https://www.qualialife.com/attributes-rich-diviney-optimal-psychology" property="og:url">
+<meta content="Rich Diviney, joins Jamie Wheal for a fascinating discussion surrounding the value and development of vital attributes." property="og:description">
+<meta content="https://cdn1.neurohacker.com/HTiMBxMmUEciJabtN1dqwAXB.jpg" property="og:image">
+<meta content="Jamie Wheal and Rich Diviney on Building Core Strengths and Resilience | Qualia" property="twitter:title">
+<meta content="summary_large_image" property="twitter:card">
+<meta content="@theneurohacker" property="twitter:site">
+<meta content="https://www.qualialife.com/attributes-rich-diviney-optimal-psychology" property="twitter:url">
+<meta content="Rich Diviney, joins Jamie Wheal for a fascinating discussion surrounding the value and development of vital attributes." property="twitter:description">
+<meta content="https://cdn1.neurohacker.com/HTiMBxMmUEciJabtN1dqwAXB.jpg" property="twitter:image">
+<meta content="https://cdn1.neurohacker.com/HTiMBxMmUEciJabtN1dqwAXB.jpg" property="twitter:image:src">
+
+<link rel="stylesheet" href="/assets/nhc-590a26f6bea61e9f2239c5ed5eaf28ba69b1367519f2cb45589558cbafbdba9f.css" media="all" />
+<link rel="stylesheet" href="/assets/tailwind-0daaeb113855003d0325924dc6eeeab8a32c8c9dc6fa5385c9a530a18c6f4f8a.css" media="all" />
+<style>
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtE6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtU6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuk6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWu06FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtk6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtE6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWvU6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtU6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuk6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWu06FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWtk6FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWt06FxZCJgvAQ.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: italic;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 300;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  /* cyrillic-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSKmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  }
+  /* cyrillic */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSumu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+  }
+  /* greek-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSOmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+1F00-1FFF;
+  }
+  /* greek */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSymu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0370-03FF;
+  }
+  /* hebrew */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS2mu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+  }
+  /* vietnamese */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSCmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+  }
+  /* latin-ext */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTSGmu0SC55K5gw.woff2) format('woff2');
+    unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  /* latin */
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 800;
+    font-stretch: 100%;
+    font-display: swap;
+    src: url(https://fonts.gstatic.com/s/opensans/v29/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+</style>
+<style>
+  /*!
+  * Font Awesome Free 5.0.10 by @fontawesome - https://fontawesome.com
+  * License - https://fontawesome.com/license (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+  */
+  .fa,.fab,.fal,.far,.fas{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:inline-block;font-style:normal;font-variant:normal;text-rendering:auto;line-height:1}.fa-lg{font-size:1.33333em;line-height:.75em;vertical-align:-.0667em}.fa-xs{font-size:.75em}.fa-sm{font-size:.875em}.fa-1x{font-size:1em}.fa-2x{font-size:2em}.fa-3x{font-size:3em}.fa-4x{font-size:4em}.fa-5x{font-size:5em}.fa-6x{font-size:6em}.fa-7x{font-size:7em}.fa-8x{font-size:8em}.fa-9x{font-size:9em}.fa-10x{font-size:10em}.fa-fw{text-align:center;width:1.25em}.fa-ul{list-style-type:none;margin-left:2.5em;padding-left:0}.fa-ul>li{position:relative}.fa-li{left:-2em;position:absolute;text-align:center;width:2em;line-height:inherit}.fa-border{border:.08em solid #eee;border-radius:.1em;padding:.2em .25em .15em}.fa-pull-left{float:left}.fa-pull-right{float:right}.fa.fa-pull-left,.fab.fa-pull-left,.fal.fa-pull-left,.far.fa-pull-left,.fas.fa-pull-left{margin-right:.3em}.fa.fa-pull-right,.fab.fa-pull-right,.fal.fa-pull-right,.far.fa-pull-right,.fas.fa-pull-right{margin-left:.3em}.fa-spin{animation:a 2s infinite linear}.fa-pulse{animation:a 1s infinite steps(8)}@keyframes a{0%{transform:rotate(0deg)}to{transform:rotate(1turn)}}.fa-rotate-90{-ms-filter:"progid:DXImageTransform.Microsoft.BasicImage(rotation=1)";transform:rotate(90deg)}.fa-rotate-180{-ms-filter:"progid:DXImageTransform.Microsoft.BasicImage(rotation=2)";transform:rotate(180deg)}.fa-rotate-270{-ms-filter:"progid:DXImageTransform.Microsoft.BasicImage(rotation=3)";transform:rotate(270deg)}.fa-flip-horizontal{-ms-filter:"progid:DXImageTransform.Microsoft.BasicImage(rotation=0, mirror=1)";transform:scaleX(-1)}.fa-flip-vertical{transform:scaleY(-1)}.fa-flip-horizontal.fa-flip-vertical,.fa-flip-vertical{-ms-filter:"progid:DXImageTransform.Microsoft.BasicImage(rotation=2, mirror=1)"}.fa-flip-horizontal.fa-flip-vertical{transform:scale(-1)}:root .fa-flip-horizontal,:root .fa-flip-vertical,:root .fa-rotate-90,:root .fa-rotate-180,:root .fa-rotate-270{-webkit-filter:none;filter:none}.fa-stack{display:inline-block;height:2em;line-height:2em;position:relative;vertical-align:middle;width:2em}.fa-stack-1x,.fa-stack-2x{left:0;position:absolute;text-align:center;width:100%}.fa-stack-1x{line-height:inherit}.fa-stack-2x{font-size:2em}.fa-inverse{color:#fff}.fa-500px:before{content:"\f26e"}.fa-accessible-icon:before{content:"\f368"}.fa-accusoft:before{content:"\f369"}.fa-address-book:before{content:"\f2b9"}.fa-address-card:before{content:"\f2bb"}.fa-adjust:before{content:"\f042"}.fa-adn:before{content:"\f170"}.fa-adversal:before{content:"\f36a"}.fa-affiliatetheme:before{content:"\f36b"}.fa-algolia:before{content:"\f36c"}.fa-align-center:before{content:"\f037"}.fa-align-justify:before{content:"\f039"}.fa-align-left:before{content:"\f036"}.fa-align-right:before{content:"\f038"}.fa-allergies:before{content:"\f461"}.fa-amazon:before{content:"\f270"}.fa-amazon-pay:before{content:"\f42c"}.fa-ambulance:before{content:"\f0f9"}.fa-american-sign-language-interpreting:before{content:"\f2a3"}.fa-amilia:before{content:"\f36d"}.fa-anchor:before{content:"\f13d"}.fa-android:before{content:"\f17b"}.fa-angellist:before{content:"\f209"}.fa-angle-double-down:before{content:"\f103"}.fa-angle-double-left:before{content:"\f100"}.fa-angle-double-right:before{content:"\f101"}.fa-angle-double-up:before{content:"\f102"}.fa-angle-down:before{content:"\f107"}.fa-angle-left:before{content:"\f104"}.fa-angle-right:before{content:"\f105"}.fa-angle-up:before{content:"\f106"}.fa-angrycreative:before{content:"\f36e"}.fa-angular:before{content:"\f420"}.fa-app-store:before{content:"\f36f"}.fa-app-store-ios:before{content:"\f370"}.fa-apper:before{content:"\f371"}.fa-apple:before{content:"\f179"}.fa-apple-pay:before{content:"\f415"}.fa-archive:before{content:"\f187"}.fa-arrow-alt-circle-down:before{content:"\f358"}.fa-arrow-alt-circle-left:before{content:"\f359"}.fa-arrow-alt-circle-right:before{content:"\f35a"}.fa-arrow-alt-circle-up:before{content:"\f35b"}.fa-arrow-circle-down:before{content:"\f0ab"}.fa-arrow-circle-left:before{content:"\f0a8"}.fa-arrow-circle-right:before{content:"\f0a9"}.fa-arrow-circle-up:before{content:"\f0aa"}.fa-arrow-down:before{content:"\f063"}.fa-arrow-left:before{content:"\f060"}.fa-arrow-right:before{content:"\f061"}.fa-arrow-up:before{content:"\f062"}.fa-arrows-alt:before{content:"\f0b2"}.fa-arrows-alt-h:before{content:"\f337"}.fa-arrows-alt-v:before{content:"\f338"}.fa-assistive-listening-systems:before{content:"\f2a2"}.fa-asterisk:before{content:"\f069"}.fa-asymmetrik:before{content:"\f372"}.fa-at:before{content:"\f1fa"}.fa-audible:before{content:"\f373"}.fa-audio-description:before{content:"\f29e"}.fa-autoprefixer:before{content:"\f41c"}.fa-avianex:before{content:"\f374"}.fa-aviato:before{content:"\f421"}.fa-aws:before{content:"\f375"}.fa-backward:before{content:"\f04a"}.fa-balance-scale:before{content:"\f24e"}.fa-ban:before{content:"\f05e"}.fa-band-aid:before{content:"\f462"}.fa-bandcamp:before{content:"\f2d5"}.fa-barcode:before{content:"\f02a"}.fa-bars:before{content:"\f0c9"}.fa-baseball-ball:before{content:"\f433"}.fa-basketball-ball:before{content:"\f434"}.fa-bath:before{content:"\f2cd"}.fa-battery-empty:before{content:"\f244"}.fa-battery-full:before{content:"\f240"}.fa-battery-half:before{content:"\f242"}.fa-battery-quarter:before{content:"\f243"}.fa-battery-three-quarters:before{content:"\f241"}.fa-bed:before{content:"\f236"}.fa-beer:before{content:"\f0fc"}.fa-behance:before{content:"\f1b4"}.fa-behance-square:before{content:"\f1b5"}.fa-bell:before{content:"\f0f3"}.fa-bell-slash:before{content:"\f1f6"}.fa-bicycle:before{content:"\f206"}.fa-bimobject:before{content:"\f378"}.fa-binoculars:before{content:"\f1e5"}.fa-birthday-cake:before{content:"\f1fd"}.fa-bitbucket:before{content:"\f171"}.fa-bitcoin:before{content:"\f379"}.fa-bity:before{content:"\f37a"}.fa-black-tie:before{content:"\f27e"}.fa-blackberry:before{content:"\f37b"}.fa-blind:before{content:"\f29d"}.fa-blogger:before{content:"\f37c"}.fa-blogger-b:before{content:"\f37d"}.fa-bluetooth:before{content:"\f293"}.fa-bluetooth-b:before{content:"\f294"}.fa-bold:before{content:"\f032"}.fa-bolt:before{content:"\f0e7"}.fa-bomb:before{content:"\f1e2"}.fa-book:before{content:"\f02d"}.fa-bookmark:before{content:"\f02e"}.fa-bowling-ball:before{content:"\f436"}.fa-box:before{content:"\f466"}.fa-box-open:before{content:"\f49e"}.fa-boxes:before{content:"\f468"}.fa-braille:before{content:"\f2a1"}.fa-briefcase:before{content:"\f0b1"}.fa-briefcase-medical:before{content:"\f469"}.fa-btc:before{content:"\f15a"}.fa-bug:before{content:"\f188"}.fa-building:before{content:"\f1ad"}.fa-bullhorn:before{content:"\f0a1"}.fa-bullseye:before{content:"\f140"}.fa-burn:before{content:"\f46a"}.fa-buromobelexperte:before{content:"\f37f"}.fa-bus:before{content:"\f207"}.fa-buysellads:before{content:"\f20d"}.fa-calculator:before{content:"\f1ec"}.fa-calendar:before{content:"\f133"}.fa-calendar-alt:before{content:"\f073"}.fa-calendar-check:before{content:"\f274"}.fa-calendar-minus:before{content:"\f272"}.fa-calendar-plus:before{content:"\f271"}.fa-calendar-times:before{content:"\f273"}.fa-camera:before{content:"\f030"}.fa-camera-retro:before{content:"\f083"}.fa-capsules:before{content:"\f46b"}.fa-car:before{content:"\f1b9"}.fa-caret-down:before{content:"\f0d7"}.fa-caret-left:before{content:"\f0d9"}.fa-caret-right:before{content:"\f0da"}.fa-caret-square-down:before{content:"\f150"}.fa-caret-square-left:before{content:"\f191"}.fa-caret-square-right:before{content:"\f152"}.fa-caret-square-up:before{content:"\f151"}.fa-caret-up:before{content:"\f0d8"}.fa-cart-arrow-down:before{content:"\f218"}.fa-cart-plus:before{content:"\f217"}.fa-cc-amazon-pay:before{content:"\f42d"}.fa-cc-amex:before{content:"\f1f3"}.fa-cc-apple-pay:before{content:"\f416"}.fa-cc-diners-club:before{content:"\f24c"}.fa-cc-discover:before{content:"\f1f2"}.fa-cc-jcb:before{content:"\f24b"}.fa-cc-mastercard:before{content:"\f1f1"}.fa-cc-paypal:before{content:"\f1f4"}.fa-cc-stripe:before{content:"\f1f5"}.fa-cc-visa:before{content:"\f1f0"}.fa-centercode:before{content:"\f380"}.fa-certificate:before{content:"\f0a3"}.fa-chart-area:before{content:"\f1fe"}.fa-chart-bar:before{content:"\f080"}.fa-chart-line:before{content:"\f201"}.fa-chart-pie:before{content:"\f200"}.fa-check:before{content:"\f00c"}.fa-check-circle:before{content:"\f058"}.fa-check-square:before{content:"\f14a"}.fa-chess:before{content:"\f439"}.fa-chess-bishop:before{content:"\f43a"}.fa-chess-board:before{content:"\f43c"}.fa-chess-king:before{content:"\f43f"}.fa-chess-knight:before{content:"\f441"}.fa-chess-pawn:before{content:"\f443"}.fa-chess-queen:before{content:"\f445"}.fa-chess-rook:before{content:"\f447"}.fa-chevron-circle-down:before{content:"\f13a"}.fa-chevron-circle-left:before{content:"\f137"}.fa-chevron-circle-right:before{content:"\f138"}.fa-chevron-circle-up:before{content:"\f139"}.fa-chevron-down:before{content:"\f078"}.fa-chevron-left:before{content:"\f053"}.fa-chevron-right:before{content:"\f054"}.fa-chevron-up:before{content:"\f077"}.fa-child:before{content:"\f1ae"}.fa-chrome:before{content:"\f268"}.fa-circle:before{content:"\f111"}.fa-circle-notch:before{content:"\f1ce"}.fa-clipboard:before{content:"\f328"}.fa-clipboard-check:before{content:"\f46c"}.fa-clipboard-list:before{content:"\f46d"}.fa-clock:before{content:"\f017"}.fa-clone:before{content:"\f24d"}.fa-closed-captioning:before{content:"\f20a"}.fa-cloud:before{content:"\f0c2"}.fa-cloud-download-alt:before{content:"\f381"}.fa-cloud-upload-alt:before{content:"\f382"}.fa-cloudscale:before{content:"\f383"}.fa-cloudsmith:before{content:"\f384"}.fa-cloudversify:before{content:"\f385"}.fa-code:before{content:"\f121"}.fa-code-branch:before{content:"\f126"}.fa-codepen:before{content:"\f1cb"}.fa-codiepie:before{content:"\f284"}.fa-coffee:before{content:"\f0f4"}.fa-cog:before{content:"\f013"}.fa-cogs:before{content:"\f085"}.fa-columns:before{content:"\f0db"}.fa-comment:before{content:"\f075"}.fa-comment-alt:before{content:"\f27a"}.fa-comment-dots:before{content:"\f4ad"}.fa-comment-slash:before{content:"\f4b3"}.fa-comments:before{content:"\f086"}.fa-compass:before{content:"\f14e"}.fa-compress:before{content:"\f066"}.fa-connectdevelop:before{content:"\f20e"}.fa-contao:before{content:"\f26d"}.fa-copy:before{content:"\f0c5"}.fa-copyright:before{content:"\f1f9"}.fa-couch:before{content:"\f4b8"}.fa-cpanel:before{content:"\f388"}.fa-creative-commons:before{content:"\f25e"}.fa-credit-card:before{content:"\f09d"}.fa-crop:before{content:"\f125"}.fa-crosshairs:before{content:"\f05b"}.fa-css3:before{content:"\f13c"}.fa-css3-alt:before{content:"\f38b"}.fa-cube:before{content:"\f1b2"}.fa-cubes:before{content:"\f1b3"}.fa-cut:before{content:"\f0c4"}.fa-cuttlefish:before{content:"\f38c"}.fa-d-and-d:before{content:"\f38d"}.fa-dashcube:before{content:"\f210"}.fa-database:before{content:"\f1c0"}.fa-deaf:before{content:"\f2a4"}.fa-delicious:before{content:"\f1a5"}.fa-deploydog:before{content:"\f38e"}.fa-deskpro:before{content:"\f38f"}.fa-desktop:before{content:"\f108"}.fa-deviantart:before{content:"\f1bd"}.fa-diagnoses:before{content:"\f470"}.fa-digg:before{content:"\f1a6"}.fa-digital-ocean:before{content:"\f391"}.fa-discord:before{content:"\f392"}.fa-discourse:before{content:"\f393"}.fa-dna:before{content:"\f471"}.fa-dochub:before{content:"\f394"}.fa-docker:before{content:"\f395"}.fa-dollar-sign:before{content:"\f155"}.fa-dolly:before{content:"\f472"}.fa-dolly-flatbed:before{content:"\f474"}.fa-donate:before{content:"\f4b9"}.fa-dot-circle:before{content:"\f192"}.fa-dove:before{content:"\f4ba"}.fa-download:before{content:"\f019"}.fa-draft2digital:before{content:"\f396"}.fa-dribbble:before{content:"\f17d"}.fa-dribbble-square:before{content:"\f397"}.fa-dropbox:before{content:"\f16b"}.fa-drupal:before{content:"\f1a9"}.fa-dyalog:before{content:"\f399"}.fa-earlybirds:before{content:"\f39a"}.fa-edge:before{content:"\f282"}.fa-edit:before{content:"\f044"}.fa-eject:before{content:"\f052"}.fa-elementor:before{content:"\f430"}.fa-ellipsis-h:before{content:"\f141"}.fa-ellipsis-v:before{content:"\f142"}.fa-ember:before{content:"\f423"}.fa-empire:before{content:"\f1d1"}.fa-envelope:before{content:"\f0e0"}.fa-envelope-open:before{content:"\f2b6"}.fa-envelope-square:before{content:"\f199"}.fa-envira:before{content:"\f299"}.fa-eraser:before{content:"\f12d"}.fa-erlang:before{content:"\f39d"}.fa-ethereum:before{content:"\f42e"}.fa-etsy:before{content:"\f2d7"}.fa-euro-sign:before{content:"\f153"}.fa-exchange-alt:before{content:"\f362"}.fa-exclamation:before{content:"\f12a"}.fa-exclamation-circle:before{content:"\f06a"}.fa-exclamation-triangle:before{content:"\f071"}.fa-expand:before{content:"\f065"}.fa-expand-arrows-alt:before{content:"\f31e"}.fa-expeditedssl:before{content:"\f23e"}.fa-external-link-alt:before{content:"\f35d"}.fa-external-link-square-alt:before{content:"\f360"}.fa-eye:before{content:"\f06e"}.fa-eye-dropper:before{content:"\f1fb"}.fa-eye-slash:before{content:"\f070"}.fa-facebook:before{content:"\f09a"}.fa-facebook-f:before{content:"\f39e"}.fa-facebook-messenger:before{content:"\f39f"}.fa-facebook-square:before{content:"\f082"}.fa-fast-backward:before{content:"\f049"}.fa-fast-forward:before{content:"\f050"}.fa-fax:before{content:"\f1ac"}.fa-female:before{content:"\f182"}.fa-fighter-jet:before{content:"\f0fb"}.fa-file:before{content:"\f15b"}.fa-file-alt:before{content:"\f15c"}.fa-file-archive:before{content:"\f1c6"}.fa-file-audio:before{content:"\f1c7"}.fa-file-code:before{content:"\f1c9"}.fa-file-excel:before{content:"\f1c3"}.fa-file-image:before{content:"\f1c5"}.fa-file-medical:before{content:"\f477"}.fa-file-medical-alt:before{content:"\f478"}.fa-file-pdf:before{content:"\f1c1"}.fa-file-powerpoint:before{content:"\f1c4"}.fa-file-video:before{content:"\f1c8"}.fa-file-word:before{content:"\f1c2"}.fa-film:before{content:"\f008"}.fa-filter:before{content:"\f0b0"}.fa-fire:before{content:"\f06d"}.fa-fire-extinguisher:before{content:"\f134"}.fa-firefox:before{content:"\f269"}.fa-first-aid:before{content:"\f479"}.fa-first-order:before{content:"\f2b0"}.fa-firstdraft:before{content:"\f3a1"}.fa-flag:before{content:"\f024"}.fa-flag-checkered:before{content:"\f11e"}.fa-flask:before{content:"\f0c3"}.fa-flickr:before{content:"\f16e"}.fa-flipboard:before{content:"\f44d"}.fa-fly:before{content:"\f417"}.fa-folder:before{content:"\f07b"}.fa-folder-open:before{content:"\f07c"}.fa-font:before{content:"\f031"}.fa-font-awesome:before{content:"\f2b4"}.fa-font-awesome-alt:before{content:"\f35c"}.fa-font-awesome-flag:before{content:"\f425"}.fa-fonticons:before{content:"\f280"}.fa-fonticons-fi:before{content:"\f3a2"}.fa-football-ball:before{content:"\f44e"}.fa-fort-awesome:before{content:"\f286"}.fa-fort-awesome-alt:before{content:"\f3a3"}.fa-forumbee:before{content:"\f211"}.fa-forward:before{content:"\f04e"}.fa-foursquare:before{content:"\f180"}.fa-free-code-camp:before{content:"\f2c5"}.fa-freebsd:before{content:"\f3a4"}.fa-frown:before{content:"\f119"}.fa-futbol:before{content:"\f1e3"}.fa-gamepad:before{content:"\f11b"}.fa-gavel:before{content:"\f0e3"}.fa-gem:before{content:"\f3a5"}.fa-genderless:before{content:"\f22d"}.fa-get-pocket:before{content:"\f265"}.fa-gg:before{content:"\f260"}.fa-gg-circle:before{content:"\f261"}.fa-gift:before{content:"\f06b"}.fa-git:before{content:"\f1d3"}.fa-git-square:before{content:"\f1d2"}.fa-github:before{content:"\f09b"}.fa-github-alt:before{content:"\f113"}.fa-github-square:before{content:"\f092"}.fa-gitkraken:before{content:"\f3a6"}.fa-gitlab:before{content:"\f296"}.fa-gitter:before{content:"\f426"}.fa-glass-martini:before{content:"\f000"}.fa-glide:before{content:"\f2a5"}.fa-glide-g:before{content:"\f2a6"}.fa-globe:before{content:"\f0ac"}.fa-gofore:before{content:"\f3a7"}.fa-golf-ball:before{content:"\f450"}.fa-goodreads:before{content:"\f3a8"}.fa-goodreads-g:before{content:"\f3a9"}.fa-google:before{content:"\f1a0"}.fa-google-drive:before{content:"\f3aa"}.fa-google-play:before{content:"\f3ab"}.fa-google-plus:before{content:"\f2b3"}.fa-google-plus-g:before{content:"\f0d5"}.fa-google-plus-square:before{content:"\f0d4"}.fa-google-wallet:before{content:"\f1ee"}.fa-graduation-cap:before{content:"\f19d"}.fa-gratipay:before{content:"\f184"}.fa-grav:before{content:"\f2d6"}.fa-gripfire:before{content:"\f3ac"}.fa-grunt:before{content:"\f3ad"}.fa-gulp:before{content:"\f3ae"}.fa-h-square:before{content:"\f0fd"}.fa-hacker-news:before{content:"\f1d4"}.fa-hacker-news-square:before{content:"\f3af"}.fa-hand-holding:before{content:"\f4bd"}.fa-hand-holding-heart:before{content:"\f4be"}.fa-hand-holding-usd:before{content:"\f4c0"}.fa-hand-lizard:before{content:"\f258"}.fa-hand-paper:before{content:"\f256"}.fa-hand-peace:before{content:"\f25b"}.fa-hand-point-down:before{content:"\f0a7"}.fa-hand-point-left:before{content:"\f0a5"}.fa-hand-point-right:before{content:"\f0a4"}.fa-hand-point-up:before{content:"\f0a6"}.fa-hand-pointer:before{content:"\f25a"}.fa-hand-rock:before{content:"\f255"}.fa-hand-scissors:before{content:"\f257"}.fa-hand-spock:before{content:"\f259"}.fa-hands:before{content:"\f4c2"}.fa-hands-helping:before{content:"\f4c4"}.fa-handshake:before{content:"\f2b5"}.fa-hashtag:before{content:"\f292"}.fa-hdd:before{content:"\f0a0"}.fa-heading:before{content:"\f1dc"}.fa-headphones:before{content:"\f025"}.fa-heart:before{content:"\f004"}.fa-heartbeat:before{content:"\f21e"}.fa-hips:before{content:"\f452"}.fa-hire-a-helper:before{content:"\f3b0"}.fa-history:before{content:"\f1da"}.fa-hockey-puck:before{content:"\f453"}.fa-home:before{content:"\f015"}.fa-hooli:before{content:"\f427"}.fa-hospital:before{content:"\f0f8"}.fa-hospital-alt:before{content:"\f47d"}.fa-hospital-symbol:before{content:"\f47e"}.fa-hotjar:before{content:"\f3b1"}.fa-hourglass:before{content:"\f254"}.fa-hourglass-end:before{content:"\f253"}.fa-hourglass-half:before{content:"\f252"}.fa-hourglass-start:before{content:"\f251"}.fa-houzz:before{content:"\f27c"}.fa-html5:before{content:"\f13b"}.fa-hubspot:before{content:"\f3b2"}.fa-i-cursor:before{content:"\f246"}.fa-id-badge:before{content:"\f2c1"}.fa-id-card:before{content:"\f2c2"}.fa-id-card-alt:before{content:"\f47f"}.fa-image:before{content:"\f03e"}.fa-images:before{content:"\f302"}.fa-imdb:before{content:"\f2d8"}.fa-inbox:before{content:"\f01c"}.fa-indent:before{content:"\f03c"}.fa-industry:before{content:"\f275"}.fa-info:before{content:"\f129"}.fa-info-circle:before{content:"\f05a"}.fa-instagram:before{content:"\f16d"}.fa-internet-explorer:before{content:"\f26b"}.fa-ioxhost:before{content:"\f208"}.fa-italic:before{content:"\f033"}.fa-itunes:before{content:"\f3b4"}.fa-itunes-note:before{content:"\f3b5"}.fa-java:before{content:"\f4e4"}.fa-jenkins:before{content:"\f3b6"}.fa-joget:before{content:"\f3b7"}.fa-joomla:before{content:"\f1aa"}.fa-js:before{content:"\f3b8"}.fa-js-square:before{content:"\f3b9"}.fa-jsfiddle:before{content:"\f1cc"}.fa-key:before{content:"\f084"}.fa-keyboard:before{content:"\f11c"}.fa-keycdn:before{content:"\f3ba"}.fa-kickstarter:before{content:"\f3bb"}.fa-kickstarter-k:before{content:"\f3bc"}.fa-korvue:before{content:"\f42f"}.fa-language:before{content:"\f1ab"}.fa-laptop:before{content:"\f109"}.fa-laravel:before{content:"\f3bd"}.fa-lastfm:before{content:"\f202"}.fa-lastfm-square:before{content:"\f203"}.fa-leaf:before{content:"\f06c"}.fa-leanpub:before{content:"\f212"}.fa-lemon:before{content:"\f094"}.fa-less:before{content:"\f41d"}.fa-level-down-alt:before{content:"\f3be"}.fa-level-up-alt:before{content:"\f3bf"}.fa-life-ring:before{content:"\f1cd"}.fa-lightbulb:before{content:"\f0eb"}.fa-line:before{content:"\f3c0"}.fa-link:before{content:"\f0c1"}.fa-linkedin:before{content:"\f08c"}.fa-linkedin-in:before{content:"\f0e1"}.fa-linode:before{content:"\f2b8"}.fa-linux:before{content:"\f17c"}.fa-lira-sign:before{content:"\f195"}.fa-list:before{content:"\f03a"}.fa-list-alt:before{content:"\f022"}.fa-list-ol:before{content:"\f0cb"}.fa-list-ul:before{content:"\f0ca"}.fa-location-arrow:before{content:"\f124"}.fa-lock:before{content:"\f023"}.fa-lock-open:before{content:"\f3c1"}.fa-long-arrow-alt-down:before{content:"\f309"}.fa-long-arrow-alt-left:before{content:"\f30a"}.fa-long-arrow-alt-right:before{content:"\f30b"}.fa-long-arrow-alt-up:before{content:"\f30c"}.fa-low-vision:before{content:"\f2a8"}.fa-lyft:before{content:"\f3c3"}.fa-magento:before{content:"\f3c4"}.fa-magic:before{content:"\f0d0"}.fa-magnet:before{content:"\f076"}.fa-male:before{content:"\f183"}.fa-map:before{content:"\f279"}.fa-map-marker:before{content:"\f041"}.fa-map-marker-alt:before{content:"\f3c5"}.fa-map-pin:before{content:"\f276"}.fa-map-signs:before{content:"\f277"}.fa-mars:before{content:"\f222"}.fa-mars-double:before{content:"\f227"}.fa-mars-stroke:before{content:"\f229"}.fa-mars-stroke-h:before{content:"\f22b"}.fa-mars-stroke-v:before{content:"\f22a"}.fa-maxcdn:before{content:"\f136"}.fa-medapps:before{content:"\f3c6"}.fa-medium:before{content:"\f23a"}.fa-medium-m:before{content:"\f3c7"}.fa-medkit:before{content:"\f0fa"}.fa-medrt:before{content:"\f3c8"}.fa-meetup:before{content:"\f2e0"}.fa-meh:before{content:"\f11a"}.fa-mercury:before{content:"\f223"}.fa-microchip:before{content:"\f2db"}.fa-microphone:before{content:"\f130"}.fa-microphone-slash:before{content:"\f131"}.fa-microsoft:before{content:"\f3ca"}.fa-minus:before{content:"\f068"}.fa-minus-circle:before{content:"\f056"}.fa-minus-square:before{content:"\f146"}.fa-mix:before{content:"\f3cb"}.fa-mixcloud:before{content:"\f289"}.fa-mizuni:before{content:"\f3cc"}.fa-mobile:before{content:"\f10b"}.fa-mobile-alt:before{content:"\f3cd"}.fa-modx:before{content:"\f285"}.fa-monero:before{content:"\f3d0"}.fa-money-bill-alt:before{content:"\f3d1"}.fa-moon:before{content:"\f186"}.fa-motorcycle:before{content:"\f21c"}.fa-mouse-pointer:before{content:"\f245"}.fa-music:before{content:"\f001"}.fa-napster:before{content:"\f3d2"}.fa-neuter:before{content:"\f22c"}.fa-newspaper:before{content:"\f1ea"}.fa-nintendo-switch:before{content:"\f418"}.fa-node:before{content:"\f419"}.fa-node-js:before{content:"\f3d3"}.fa-notes-medical:before{content:"\f481"}.fa-npm:before{content:"\f3d4"}.fa-ns8:before{content:"\f3d5"}.fa-nutritionix:before{content:"\f3d6"}.fa-object-group:before{content:"\f247"}.fa-object-ungroup:before{content:"\f248"}.fa-odnoklassniki:before{content:"\f263"}.fa-odnoklassniki-square:before{content:"\f264"}.fa-opencart:before{content:"\f23d"}.fa-openid:before{content:"\f19b"}.fa-opera:before{content:"\f26a"}.fa-optin-monster:before{content:"\f23c"}.fa-osi:before{content:"\f41a"}.fa-outdent:before{content:"\f03b"}.fa-page4:before{content:"\f3d7"}.fa-pagelines:before{content:"\f18c"}.fa-paint-brush:before{content:"\f1fc"}.fa-palfed:before{content:"\f3d8"}.fa-pallet:before{content:"\f482"}.fa-paper-plane:before{content:"\f1d8"}.fa-paperclip:before{content:"\f0c6"}.fa-parachute-box:before{content:"\f4cd"}.fa-paragraph:before{content:"\f1dd"}.fa-paste:before{content:"\f0ea"}.fa-patreon:before{content:"\f3d9"}.fa-pause:before{content:"\f04c"}.fa-pause-circle:before{content:"\f28b"}.fa-paw:before{content:"\f1b0"}.fa-paypal:before{content:"\f1ed"}.fa-pen-square:before{content:"\f14b"}.fa-pencil-alt:before{content:"\f303"}.fa-people-carry:before{content:"\f4ce"}.fa-percent:before{content:"\f295"}.fa-periscope:before{content:"\f3da"}.fa-phabricator:before{content:"\f3db"}.fa-phoenix-framework:before{content:"\f3dc"}.fa-phone:before{content:"\f095"}.fa-phone-slash:before{content:"\f3dd"}.fa-phone-square:before{content:"\f098"}.fa-phone-volume:before{content:"\f2a0"}.fa-php:before{content:"\f457"}.fa-pied-piper:before{content:"\f2ae"}.fa-pied-piper-alt:before{content:"\f1a8"}.fa-pied-piper-hat:before{content:"\f4e5"}.fa-pied-piper-pp:before{content:"\f1a7"}.fa-piggy-bank:before{content:"\f4d3"}.fa-pills:before{content:"\f484"}.fa-pinterest:before{content:"\f0d2"}.fa-pinterest-p:before{content:"\f231"}.fa-pinterest-square:before{content:"\f0d3"}.fa-plane:before{content:"\f072"}.fa-play:before{content:"\f04b"}.fa-play-circle:before{content:"\f144"}.fa-playstation:before{content:"\f3df"}.fa-plug:before{content:"\f1e6"}.fa-plus:before{content:"\f067"}.fa-plus-circle:before{content:"\f055"}.fa-plus-square:before{content:"\f0fe"}.fa-podcast:before{content:"\f2ce"}.fa-poo:before{content:"\f2fe"}.fa-pound-sign:before{content:"\f154"}.fa-power-off:before{content:"\f011"}.fa-prescription-bottle:before{content:"\f485"}.fa-prescription-bottle-alt:before{content:"\f486"}.fa-print:before{content:"\f02f"}.fa-procedures:before{content:"\f487"}.fa-product-hunt:before{content:"\f288"}.fa-pushed:before{content:"\f3e1"}.fa-puzzle-piece:before{content:"\f12e"}.fa-python:before{content:"\f3e2"}.fa-qq:before{content:"\f1d6"}.fa-qrcode:before{content:"\f029"}.fa-question:before{content:"\f128"}.fa-question-circle:before{content:"\f059"}.fa-quidditch:before{content:"\f458"}.fa-quinscape:before{content:"\f459"}.fa-quora:before{content:"\f2c4"}.fa-quote-left:before{content:"\f10d"}.fa-quote-right:before{content:"\f10e"}.fa-random:before{content:"\f074"}.fa-ravelry:before{content:"\f2d9"}.fa-react:before{content:"\f41b"}.fa-readme:before{content:"\f4d5"}.fa-rebel:before{content:"\f1d0"}.fa-recycle:before{content:"\f1b8"}.fa-red-river:before{content:"\f3e3"}.fa-reddit:before{content:"\f1a1"}.fa-reddit-alien:before{content:"\f281"}.fa-reddit-square:before{content:"\f1a2"}.fa-redo:before{content:"\f01e"}.fa-redo-alt:before{content:"\f2f9"}.fa-registered:before{content:"\f25d"}.fa-rendact:before{content:"\f3e4"}.fa-renren:before{content:"\f18b"}.fa-reply:before{content:"\f3e5"}.fa-reply-all:before{content:"\f122"}.fa-replyd:before{content:"\f3e6"}.fa-resolving:before{content:"\f3e7"}.fa-retweet:before{content:"\f079"}.fa-ribbon:before{content:"\f4d6"}.fa-road:before{content:"\f018"}.fa-rocket:before{content:"\f135"}.fa-rocketchat:before{content:"\f3e8"}.fa-rockrms:before{content:"\f3e9"}.fa-rss:before{content:"\f09e"}.fa-rss-square:before{content:"\f143"}.fa-ruble-sign:before{content:"\f158"}.fa-rupee-sign:before{content:"\f156"}.fa-safari:before{content:"\f267"}.fa-sass:before{content:"\f41e"}.fa-save:before{content:"\f0c7"}.fa-schlix:before{content:"\f3ea"}.fa-scribd:before{content:"\f28a"}.fa-search:before{content:"\f002"}.fa-search-minus:before{content:"\f010"}.fa-search-plus:before{content:"\f00e"}.fa-searchengin:before{content:"\f3eb"}.fa-seedling:before{content:"\f4d8"}.fa-sellcast:before{content:"\f2da"}.fa-sellsy:before{content:"\f213"}.fa-server:before{content:"\f233"}.fa-servicestack:before{content:"\f3ec"}.fa-share:before{content:"\f064"}.fa-share-alt:before{content:"\f1e0"}.fa-share-alt-square:before{content:"\f1e1"}.fa-share-square:before{content:"\f14d"}.fa-shekel-sign:before{content:"\f20b"}.fa-shield-alt:before{content:"\f3ed"}.fa-ship:before{content:"\f21a"}.fa-shipping-fast:before{content:"\f48b"}.fa-shirtsinbulk:before{content:"\f214"}.fa-shopping-bag:before{content:"\f290"}.fa-shopping-basket:before{content:"\f291"}.fa-shopping-cart:before{content:"\f07a"}.fa-shower:before{content:"\f2cc"}.fa-sign:before{content:"\f4d9"}.fa-sign-in-alt:before{content:"\f2f6"}.fa-sign-language:before{content:"\f2a7"}.fa-sign-out-alt:before{content:"\f2f5"}.fa-signal:before{content:"\f012"}.fa-simplybuilt:before{content:"\f215"}.fa-sistrix:before{content:"\f3ee"}.fa-sitemap:before{content:"\f0e8"}.fa-skyatlas:before{content:"\f216"}.fa-skype:before{content:"\f17e"}.fa-slack:before{content:"\f198"}.fa-slack-hash:before{content:"\f3ef"}.fa-sliders-h:before{content:"\f1de"}.fa-slideshare:before{content:"\f1e7"}.fa-smile:before{content:"\f118"}.fa-smoking:before{content:"\f48d"}.fa-snapchat:before{content:"\f2ab"}.fa-snapchat-ghost:before{content:"\f2ac"}.fa-snapchat-square:before{content:"\f2ad"}.fa-snowflake:before{content:"\f2dc"}.fa-sort:before{content:"\f0dc"}.fa-sort-alpha-down:before{content:"\f15d"}.fa-sort-alpha-up:before{content:"\f15e"}.fa-sort-amount-down:before{content:"\f160"}.fa-sort-amount-up:before{content:"\f161"}.fa-sort-down:before{content:"\f0dd"}.fa-sort-numeric-down:before{content:"\f162"}.fa-sort-numeric-up:before{content:"\f163"}.fa-sort-up:before{content:"\f0de"}.fa-soundcloud:before{content:"\f1be"}.fa-space-shuttle:before{content:"\f197"}.fa-speakap:before{content:"\f3f3"}.fa-spinner:before{content:"\f110"}.fa-spotify:before{content:"\f1bc"}.fa-square:before{content:"\f0c8"}.fa-square-full:before{content:"\f45c"}.fa-stack-exchange:before{content:"\f18d"}.fa-stack-overflow:before{content:"\f16c"}.fa-star:before{content:"\f005"}.fa-star-half:before{content:"\f089"}.fa-staylinked:before{content:"\f3f5"}.fa-steam:before{content:"\f1b6"}.fa-steam-square:before{content:"\f1b7"}.fa-steam-symbol:before{content:"\f3f6"}.fa-step-backward:before{content:"\f048"}.fa-step-forward:before{content:"\f051"}.fa-stethoscope:before{content:"\f0f1"}.fa-sticker-mule:before{content:"\f3f7"}.fa-sticky-note:before{content:"\f249"}.fa-stop:before{content:"\f04d"}.fa-stop-circle:before{content:"\f28d"}.fa-stopwatch:before{content:"\f2f2"}.fa-strava:before{content:"\f428"}.fa-street-view:before{content:"\f21d"}.fa-strikethrough:before{content:"\f0cc"}.fa-stripe:before{content:"\f429"}.fa-stripe-s:before{content:"\f42a"}.fa-studiovinari:before{content:"\f3f8"}.fa-stumbleupon:before{content:"\f1a4"}.fa-stumbleupon-circle:before{content:"\f1a3"}.fa-subscript:before{content:"\f12c"}.fa-subway:before{content:"\f239"}.fa-suitcase:before{content:"\f0f2"}.fa-sun:before{content:"\f185"}.fa-superpowers:before{content:"\f2dd"}.fa-superscript:before{content:"\f12b"}.fa-supple:before{content:"\f3f9"}.fa-sync:before{content:"\f021"}.fa-sync-alt:before{content:"\f2f1"}.fa-syringe:before{content:"\f48e"}.fa-table:before{content:"\f0ce"}.fa-table-tennis:before{content:"\f45d"}.fa-tablet:before{content:"\f10a"}.fa-tablet-alt:before{content:"\f3fa"}.fa-tablets:before{content:"\f490"}.fa-tachometer-alt:before{content:"\f3fd"}.fa-tag:before{content:"\f02b"}.fa-tags:before{content:"\f02c"}.fa-tape:before{content:"\f4db"}.fa-tasks:before{content:"\f0ae"}.fa-taxi:before{content:"\f1ba"}.fa-telegram:before{content:"\f2c6"}.fa-telegram-plane:before{content:"\f3fe"}.fa-tencent-weibo:before{content:"\f1d5"}.fa-terminal:before{content:"\f120"}.fa-text-height:before{content:"\f034"}.fa-text-width:before{content:"\f035"}.fa-th:before{content:"\f00a"}.fa-th-large:before{content:"\f009"}.fa-th-list:before{content:"\f00b"}.fa-themeisle:before{content:"\f2b2"}.fa-thermometer:before{content:"\f491"}.fa-thermometer-empty:before{content:"\f2cb"}.fa-thermometer-full:before{content:"\f2c7"}.fa-thermometer-half:before{content:"\f2c9"}.fa-thermometer-quarter:before{content:"\f2ca"}.fa-thermometer-three-quarters:before{content:"\f2c8"}.fa-thumbs-down:before{content:"\f165"}.fa-thumbs-up:before{content:"\f164"}.fa-thumbtack:before{content:"\f08d"}.fa-ticket-alt:before{content:"\f3ff"}.fa-times:before{content:"\f00d"}.fa-times-circle:before{content:"\f057"}.fa-tint:before{content:"\f043"}.fa-toggle-off:before{content:"\f204"}.fa-toggle-on:before{content:"\f205"}.fa-trademark:before{content:"\f25c"}.fa-train:before{content:"\f238"}.fa-transgender:before{content:"\f224"}.fa-transgender-alt:before{content:"\f225"}.fa-trash:before{content:"\f1f8"}.fa-trash-alt:before{content:"\f2ed"}.fa-tree:before{content:"\f1bb"}.fa-trello:before{content:"\f181"}.fa-tripadvisor:before{content:"\f262"}.fa-trophy:before{content:"\f091"}.fa-truck:before{content:"\f0d1"}.fa-truck-loading:before{content:"\f4de"}.fa-truck-moving:before{content:"\f4df"}.fa-tty:before{content:"\f1e4"}.fa-tumblr:before{content:"\f173"}.fa-tumblr-square:before{content:"\f174"}.fa-tv:before{content:"\f26c"}.fa-twitch:before{content:"\f1e8"}.fa-twitter:before{content:"\f099"}.fa-twitter-square:before{content:"\f081"}.fa-typo3:before{content:"\f42b"}.fa-uber:before{content:"\f402"}.fa-uikit:before{content:"\f403"}.fa-umbrella:before{content:"\f0e9"}.fa-underline:before{content:"\f0cd"}.fa-undo:before{content:"\f0e2"}.fa-undo-alt:before{content:"\f2ea"}.fa-uniregistry:before{content:"\f404"}.fa-universal-access:before{content:"\f29a"}.fa-university:before{content:"\f19c"}.fa-unlink:before{content:"\f127"}.fa-unlock:before{content:"\f09c"}.fa-unlock-alt:before{content:"\f13e"}.fa-untappd:before{content:"\f405"}.fa-upload:before{content:"\f093"}.fa-usb:before{content:"\f287"}.fa-user:before{content:"\f007"}.fa-user-circle:before{content:"\f2bd"}.fa-user-md:before{content:"\f0f0"}.fa-user-plus:before{content:"\f234"}.fa-user-secret:before{content:"\f21b"}.fa-user-times:before{content:"\f235"}.fa-users:before{content:"\f0c0"}.fa-ussunnah:before{content:"\f407"}.fa-utensil-spoon:before{content:"\f2e5"}.fa-utensils:before{content:"\f2e7"}.fa-vaadin:before{content:"\f408"}.fa-venus:before{content:"\f221"}.fa-venus-double:before{content:"\f226"}.fa-venus-mars:before{content:"\f228"}.fa-viacoin:before{content:"\f237"}.fa-viadeo:before{content:"\f2a9"}.fa-viadeo-square:before{content:"\f2aa"}.fa-vial:before{content:"\f492"}.fa-vials:before{content:"\f493"}.fa-viber:before{content:"\f409"}.fa-video:before{content:"\f03d"}.fa-video-slash:before{content:"\f4e2"}.fa-vimeo:before{content:"\f40a"}.fa-vimeo-square:before{content:"\f194"}.fa-vimeo-v:before{content:"\f27d"}.fa-vine:before{content:"\f1ca"}.fa-vk:before{content:"\f189"}.fa-vnv:before{content:"\f40b"}.fa-volleyball-ball:before{content:"\f45f"}.fa-volume-down:before{content:"\f027"}.fa-volume-off:before{content:"\f026"}.fa-volume-up:before{content:"\f028"}.fa-vuejs:before{content:"\f41f"}.fa-warehouse:before{content:"\f494"}.fa-weibo:before{content:"\f18a"}.fa-weight:before{content:"\f496"}.fa-weixin:before{content:"\f1d7"}.fa-whatsapp:before{content:"\f232"}.fa-whatsapp-square:before{content:"\f40c"}.fa-wheelchair:before{content:"\f193"}.fa-whmcs:before{content:"\f40d"}.fa-wifi:before{content:"\f1eb"}.fa-wikipedia-w:before{content:"\f266"}.fa-window-close:before{content:"\f410"}.fa-window-maximize:before{content:"\f2d0"}.fa-window-minimize:before{content:"\f2d1"}.fa-window-restore:before{content:"\f2d2"}.fa-windows:before{content:"\f17a"}.fa-wine-glass:before{content:"\f4e3"}.fa-won-sign:before{content:"\f159"}.fa-wordpress:before{content:"\f19a"}.fa-wordpress-simple:before{content:"\f411"}.fa-wpbeginner:before{content:"\f297"}.fa-wpexplorer:before{content:"\f2de"}.fa-wpforms:before{content:"\f298"}.fa-wrench:before{content:"\f0ad"}.fa-x-ray:before{content:"\f497"}.fa-xbox:before{content:"\f412"}.fa-xing:before{content:"\f168"}.fa-xing-square:before{content:"\f169"}.fa-y-combinator:before{content:"\f23b"}.fa-yahoo:before{content:"\f19e"}.fa-yandex:before{content:"\f413"}.fa-yandex-international:before{content:"\f414"}.fa-yelp:before{content:"\f1e9"}.fa-yen-sign:before{content:"\f157"}.fa-yoast:before{content:"\f2b1"}.fa-youtube:before{content:"\f167"}.fa-youtube-square:before{content:"\f431"}.sr-only{border:0;clip:rect(0,0,0,0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.sr-only-focusable:active,.sr-only-focusable:focus{clip:auto;height:auto;margin:0;overflow:visible;position:static;width:auto}@font-face{font-family:Font Awesome\ 5 Brands;font-style:normal;font-weight:400;src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.eot);src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.eot?#iefix) format("embedded-opentype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.woff2) format("woff2"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.woff) format("woff"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.ttf) format("truetype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-brands-400.svg#fontawesome) format("svg")}.fab{font-family:Font Awesome\ 5 Brands}@font-face{font-family:Font Awesome\ 5 Free;font-style:normal;font-weight:400;src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.eot);src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.eot?#iefix) format("embedded-opentype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.woff2) format("woff2"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.woff) format("woff"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.ttf) format("truetype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-regular-400.svg#fontawesome) format("svg")}.far{font-weight:400}@font-face{font-family:Font Awesome\ 5 Free;font-style:normal;font-weight:900;src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.eot);src:url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.eot?#iefix) format("embedded-opentype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.woff2) format("woff2"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.woff) format("woff"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.ttf) format("truetype"),url(https://use.fontawesome.com/releases/v5.0.10/webfonts/fa-solid-900.svg#fontawesome) format("svg")}.fa,.far,.fas{font-family:Font Awesome\ 5 Free}.fa,.fas{font-weight:900}
+</style>
+
+<link href="https://www.qualialife.com/attributes-rich-diviney-optimal-psychology" rel="canonical">
+<!--[if lt IE 9]>
+<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+<![endif]-->
+<meta content="app-id=1293899173" name="apple-itunes-app">
+<meta content="9CF08568E8D05042F253350D040D4E1F" name="msvalidate.01">
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="EOz8aoLgzwH4OVSPTm6d9lVH-iM47edE0sFc7N89sPEadLhrnBqUtZfxRFDCSFzfDaLLqnXegkOvQwQGAiO3Kw" />
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://measure.qualialife.com/ns.html?id=GTM-KBGPT5"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="wrapper">
+<header class="header header--sticky" id="header" role="none">
+<section aria-label="Notices" class="topbar" role="banner" style="padding: 5px 0; font-size: 12px; line-height: 1.4;">
+<div class="tw-container tw-mx-auto tw-px-4">
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full tw-px-0">
+<div class="tw-flex tw-items-center">
+<div class="tw-mb-0 tw-grow tw-text-center">
+<p class="info">
+<a class="tw-text-nhc-off-white" href="/shop/qualia-stem-cell-bogo">
+Buy 1 Get 1 FREE + FREE Shipping on Qualia Stem Cell!**
+</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<nav aria-label="Site Header" class="header-nav" id="navigation" role="banner">
+<div class="tw-container tw-mx-auto md:tw-px-4">
+<div class="tw-flex tw-flex-nowrap tw-items-center">
+<div class="logo tw-mr-auto">
+<a href="/">
+<img alt="Qualia" class="logo-dark" src="https://cdn1.neurohacker.com/k0s8wwuv2h4dcqne1v1ft6eisymv.png">
+<img alt="Qualia" class="logo-light" src="https://cdn1.neurohacker.com/ah0qdugya98d95v0xeqfexsyrgsm.png">
+</a>
+</div>
+<div class="nav-menu tw-ml-auto" id="main_nav_mobile_submenu">
+<ul aria-label="Main" role="navigation">
+<li class="nav-menu-item dd-menu-dropdown-icon nhc-expandable-item">
+<a aria-controls="main_nav_products_submenu" aria-expanded="false" aria-haspopup="true" class="nhc-expandable-controller" href="#" role="button">
+Products
+</a>
+<div class="nav-dropdown col3-dropdown center nhc-expandable-controlled" id="main_nav_products_submenu">
+<div class="tw-container tw-mx-auto tw-px-4">
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full lg:tw-w-1/2">
+<ul>
+<li>
+<span class="dropdown-title" style="font-size:14px;">
+Brain & Memory
+</span>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-mind">
+Qualia Mind
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-mind-caffeine-free">
+Qualia Mind Caffeine Free
+</a>
+</li>
+<li>
+<span class="dropdown-title" style="font-size:14px;">
+Healthy Aging
+</span>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-mitochondria">
+Qualia Mitochondria+
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-nad">
+Qualia NAD+
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-senolytic">
+Qualia Senolytic
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-joint">
+Qualia Joint Health
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-stem-cell">
+Qualia Stem Cell
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-creatine">
+Qualia Creatine+
+</a>
+</li>
+<li>
+<span class="dropdown-title" style="font-size:14px;">
+Sleep
+</span>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-magnesium">
+Qualia Magnesium+
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-night">
+Qualia Night
+</a>
+</li>
+</ul>
+</div>
+<div class="tw-w-full lg:tw-w-1/2">
+<ul>
+<li>
+<span class="dropdown-title" style="font-size:14px;">
+Digestion
+</span>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-probiotic">
+Qualia Probiotic+
+</a>
+</li>
+<li>
+<a class="dropdown-title" href="/bundles" style="font-size:14px;">
+Bundles
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-repair-protocol">
+The Total Repair Bundle
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-ultimate-longevity-bundle">
+The Ultimate Longevity Bundle
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/shop/qualia-bestseller-bundle">
+Qualia Bestseller Bundle
+</a>
+</li>
+<li>
+<span class="dropdown-title" style="font-size:14px;">
+More Product Info
+</span>
+</li>
+<li>
+<a class="tw-ml-4" href="/reviews">
+Reviews
+</a>
+</li>
+<li>
+<a class="tw-ml-4" href="/formulation">
+Ingredients
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-menu-item dd-menu-dropdown-icon nhc-expandable-item">
+<a aria-controls="main_nav_science_submenu" aria-expanded="false" aria-haspopup="true" class="nhc-expandable-controller" href="#" role="button">
+Science
+</a>
+<div class="nav-dropdown nhc-expandable-controlled" id="main_nav_science_submenu">
+<ul>
+<li>
+<a href="/studies">
+Studies
+</a>
+</li>
+<li>
+<a href="/research_program">
+Join Our Research Community
+</a>
+</li>
+<li>
+<a href="/approach">
+Approach
+</a>
+</li>
+<li>
+<a href="/formulation">
+Formulations
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="nav-menu-item dd-menu-dropdown-icon nhc-expandable-item">
+<a aria-controls="main_nav_learn_submenu" aria-expanded="false" aria-haspopup="true" class="nhc-expandable-controller" href="#" role="button">
+Learn
+</a>
+<div class="nav-dropdown nhc-expandable-controlled" id="main_nav_learn_submenu">
+<ul>
+<li>
+<a href="/about">
+About Us
+</a>
+</li>
+<li>
+<a href="/blog">
+Blog
+</a>
+</li>
+<li>
+<a href="/collective_insights_podcast">
+Podcast
+</a>
+</li>
+<li>
+<a href="/media">
+Media
+</a>
+</li>
+<li>
+<a href="/faqs">
+FAQ
+</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="nav-menu-item">
+<a href="/shop">
+Shop
+</a>
+</li>
+</ul>
+</div>
+<div class="nav-icons" style="min-width: 7em;min-height:3em">
+<div class="nav-icon-item lg:tw-hidden">
+<span aria-controls="main_nav_mobile_submenu" aria-expanded="false" aria-haspopup="true" aria-label="Toggle navigation" class="nav-icon-trigger menu-mobile-btn tw-align-middle" role="button">
+<i class="fas"></i>
+</span>
+</div>
+<div class="nav-icon-item nhc-expandable-item">
+<span aria-controls="main_nav_search_submenu" aria-expanded="false" aria-haspopup="true" aria-label="Toggle Search Menu" class="nav-icon-trigger search-menu_btn tw-align-middle nhc-expandable-controller" role="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+</span>
+<div class="search-menu-bar nhc-expandable-controlled" id="main_nav_search_submenu">
+<form action="/search" accept-charset="UTF-8" method="get"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><input type="search" name="q" id="q" value="" class="seach-input input--sm tw-w-full" placeholder="Please Enter Keywords" role="search" aria-label="Search Term" />
+<button class="tw-btn tw-btn-md tw-btn-black tw-float-right tw-mt-3">
+<i class="fas fa-search"></i>
+Search
+</button>
+</form></div>
+</div>
+<div class="nav-icon-item tw-relative" x-data="{ open: false }">
+<a aria-label="Login" href="#" onclick="event.preventDefault(); window.dispatchEvent(new CustomEvent(&#39;modal:show&#39;, { detail: { id: &#39;application_login_modal&#39; } }))">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+</a>
+</div>
+<div class="nav-icon-item">
+<a aria-label="Your Cart" class="tw-relative tw-inline-block" href="/cart" onclick="event.preventDefault(); window.dispatchEvent(new CustomEvent(&#39;cart:toggle&#39;))">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+<span class="tw-absolute tw--top-2 tw--right-3 tw-bg-nhc-gold tw-text-white tw-text-[10px] tw-font-bold tw-leading-none tw-min-w-[16px] tw-h-4 tw-flex tw-items-center tw-justify-center tw-rounded-full tw-pointer-events-none tw-hidden" id="cart-count-badge"></span>
+</a>
+</div>
+<div class="nav-icon-item tw-hidden">
+<a href="/privacy-policy#accessibility">
+Click to view our Accessibility Policy or contact us with accessibility related questions link
+</a>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<script>
+  (function() {
+  	var header = document.querySelector('.header--sticky');
+  	if (!header) return;
+  	var nav = header.querySelector('.header-nav');
+  	if (!nav) return;
+  	var offset = nav.offsetTop + 400;
+  	window.addEventListener('scroll', function() {
+  		if (window.scrollY >= offset) header.classList.add('fixed');
+  		else header.classList.remove('fixed');
+  	}, { passive: true });
+  })();
+</script>
+
+<div id="flash-container" style="display:none">
+<div class="tw-px-4 sm:tw-w-10/12 sm:tw-mx-auto" id="flash">
+</div>
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"PodcastEpisode","name":"Attributes - Rich Diviney - Optimal Psychology","description":"Rich Diviney, joins Jamie Wheal for a fascinating discussion surrounding the value and development of vital attributes.","datePublished":"2022-08-23T08:00:46Z","url":"https://www.qualialife.com/attributes-rich-diviney-optimal-psychology","image":"https://cdn1.neurohacker.com/cqSCiDx1iGshmrdTZT3Z1VmY.jpg","author":{"@type":"Person","name":"Jamie Wheal","url":"https://www.qualialife.com/people/jamie-wheal"},"publisher":{"@type":"Organization","name":"Neurohacker Collective","logo":{"@type":"ImageObject","url":"http://cdn1.neurohacker.com/uploads/logo-neurohcker-df797441-7498-4e73-a5b7-1eb988ca7c61.png"}},"partOfSeries":{"@type":"PodcastSeries","name":"Collective Insights","url":"https://www.qualialife.com/podcast"},"keywords":"mindset, psychology, attributes, neuroscience, brain, human performance, peak performance, leadership, resilience, mental toughness, stress resilience","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.qualialife.com"},{"@type":"ListItem","position":2,"name":"Podcast","item":"https://www.qualialife.com/podcast"},{"@type":"ListItem","position":3,"name":"Attributes - Rich Diviney - Optimal Psychology","item":"https://www.qualialife.com/attributes-rich-diviney-optimal-psychology"}]}}
+</script>
+<section class="tw-py-8">
+<div class="tw-container tw-mx-auto tw-px-4">
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full lg:tw-w-3/4 lg:tw-pr-8">
+<div class="blog-post-hr">
+<div class="blog-post tw-mb-8">
+<div class="post-meta">
+<div class="tw-mb-4" style="text-transform: none;">
+<a href="/">
+Home
+</a>
+&nbsp;>&nbsp;
+<a href="/collective_insights_podcast">
+Podcast
+</a>
+&nbsp;>
+Attributes - Rich Diviney - Optimal Psychology
+</div>
+<div class="updated">
+Last Updated on
+August 23, 2022
+</div>
+</div>
+<div class="post-header">
+<h1 class="tw-mb-0 tw-font-light tw-normal-case" style="letter-spacing: 2px;">
+Attributes - Rich Diviney - Optimal Psychology
+</h1>
+<h2 class="tw-text-2xl tw-pt-0 tw-mb-0 tw-font-light tw-normal-case">
+
+</h2>
+</div>
+<div class="post-author tw-mt-4">
+<span>
+<img class="tw-rounded-full tw-inline-block" src="https://cdn1.neurohacker.com/6vusZHGuurHCscPDDZnXF6fb.jpg" style="max-width:24px;">
+Written by
+<a class="author-staffwriters" href="/people/staffwriters">
+Jamie Wheal
+</a>
+</span>
+</div>
+<div class="post-media tw-mt-4">
+<img alt="Attributes - Rich Diviney - Optimal Psychology" srcset="https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/2d797df71fc128a429e423c4faf4b66527d821efee0d86117026210b1354e58b#resolution-286.0x160.88 286w,https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/483d2b22efe4bf614d13d60a7450693d4d1f6ffa84f757a0f2c8b8e3365e7ed7#resolution-575.0x323.44 575w,https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/a7390b02e01ecf694210f0268bcc485681bf8d2dfe4b59f10ec5dbe83a13d74f#resolution-767.0x431.44 767w,https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/55291fd4e13ccc59ac9ee2edac9f4f994a90cbdc4dd9b0114ebd9a486e7bb14b#resolution-991.0x557.44 991w,https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/b2b564bfa09f5db3267de28a41b50654b5c50d5f0ffa635958943e62d874ad0c#resolution-1199.0x674.44 1199w,https://cdn1.neurohacker.com/variants/cqSCiDx1iGshmrdTZT3Z1VmY.jpg/67169f3ce1e792ce661c488708039464e790461d5a54df0002d180c5d8485a00#resolution-1920x1080 1920w" src="https://cdn1.neurohacker.com/cqSCiDx1iGshmrdTZT3Z1VmY.jpg" />
+</div>
+<div class="post-entry fr-view">
+
+<h2>How Grit Attributes Help us Build a Resilient Mind</h2><p>Rich Diviney, joins <a href="https://www.qualialife.com/people/jamie-wheal" target="_blank">Jamie Wheal</a> for a discussion surrounding the value and development of attributes. For those of you who loved Jamie’s Stealing Fire, Rich Davis (a nom de guerre for Diviney) was the opening story in that book. Their friendship and passion for peak performance, flow states, and optimal psychology runs deep, fostering an educational and moving discussion.<br><br>Rich Diviney is a former Navy SEAL Commander who served in 13 overseas deployments. Throughout his career, Rich was intimately involved in the specialized SEAL selection process, whittling down hundreds of extraordinary candidates to a handful of the most elite performers. Oddly, which candidates washed out and which succeeded was often wildly unpredictable. Some had the right skills and still failed. At first glance others were more easily dismissible but would prove to be top performers.&nbsp;</p><p>Rich discerned that beneath obvious skills were hidden drivers of performance, surprising core attributes that determine how resilient we are. And he’s here today to share that knowledge with us. Jamie and Rich discuss:</p><ul><li>Attributes vs. skills: what’s the difference?</li><li>How do cognitive biases impact attribute development?</li><li>Why we need experiential environments to refine attributes.</li><li>How loss of identity, tribe, and purpose can lead to PTSD, even in high performers.</li><li>The attributes we need to face a future of uncertainty with courage, hope and resilience.</li><li>Why the courage attribute is multifaceted.</li></ul><blockquote>Skills tell you what is. Attributes tell you what could be. - Rich Diviney<br></blockquote><p><a href="https://www.amazon.com/dp/0593133943?tag=neurohacker-20" target="_blank">Rich’s book</a> is a team favorite around here, and for good reason. Buckle up, you’re in for a fascinating discussion. Listen in now.&nbsp;</p><p><iframe src="https://player.blubrry.com/id/87849299?cache=1717107221#textcolor-Dark&amp;backgroundcolor-eeeeee&amp;num-episodes-5" title="Blubrry Podcast Player" scrolling="no" width="100%" height="165px" frameborder="0" data-dashlane-frameid="15859"></iframe></p><p><a href="https://www.qualialife.com/how-grit-attributes-help-us-build-a-resilient-mind-an-interview-with-rich-diviney" target="_blank"><img class="fr-dib fr-draggable" src="https://cdn1.neurohacker.com/H5AMAt72LFFVqT9C4UHBiaTS.png" style="width: 225px;"></a></p><p><strong>Related Links</strong></p><p>Website: <a href="https://theattributes.com/" target="_blank">theattributes.com</a><br>Book: <a href="https://www.amazon.com/dp/0593133943?tag=neurohacker-20" target="_blank">The Attributes: 25 Hidden Drivers of Optimal Performance</a><br><a href="https://www.linkedin.com/in/richdiviney/" target="_blank">LinkedIn</a><br><a href="https://www.instagram.com/rich_diviney/" target="_blank">Instagram</a><br><a href="https://www.facebook.com/RichDiviney/" target="_blank">Facebook</a></p>
+</div>
+<div class="post-carousel tw-py-12">
+<h2 class="tw-text-center tw-mb-4">
+recommended episodes
+</h2>
+<div class="splide" data-splide="{&quot;type&quot;:&quot;loop&quot;,&quot;autoWidth&quot;:true,&quot;focus&quot;:&quot;center&quot;,&quot;pagination&quot;:true,&quot;arrows&quot;:false,&quot;mediaQuery&quot;:&quot;min&quot;,&quot;breakpoints&quot;:{&quot;992&quot;:{&quot;type&quot;:&quot;slide&quot;,&quot;arrows&quot;:true,&quot;focus&quot;:0}}}">
+</div>
+<div class="tw-text-center">
+<a class="tw-inline-block tw-text-center tw-border-2 tw-border-solid tw-border-[#323232] tw-text-[#323232] tw-bg-transparent hover:tw-bg-[#323232] hover:tw-text-white tw-transition-colors tw-rounded tw-text-sm tw-leading-[2rem] tw-font-light tw-px-8 tw-py-1 tw-no-underline hover:tw-no-underline" href="/collective_insights_podcast">See More Episodes</a>
+</div>
+
+</div>
+<div class="post-tag tw-float-left">
+<span>
+<a href="/blog?tagged=mindset">
+mindset
+</a>
+</span>
+<span>
+<a href="/blog?tagged=psychology">
+psychology
+</a>
+</span>
+<span>
+<a href="/blog?tagged=attributes">
+attributes
+</a>
+</span>
+<span>
+<a href="/blog?tagged=neuroscience">
+neuroscience
+</a>
+</span>
+<span>
+<a href="/blog?tagged=brain">
+brain
+</a>
+</span>
+<span>
+<a href="/blog?tagged=human+performance">
+human performance
+</a>
+</span>
+<span>
+<a href="/blog?tagged=peak+performance">
+peak performance
+</a>
+</span>
+<span>
+<a href="/blog?tagged=leadership">
+leadership
+</a>
+</span>
+<span>
+<a href="/blog?tagged=resilience">
+resilience
+</a>
+</span>
+<span>
+<a href="/blog?tagged=mental+toughness">
+mental toughness
+</a>
+</span>
+<span>
+<a href="/blog?tagged=stress+resilience">
+stress resilience
+</a>
+</span>
+</div>
+</div>
+</div>
+</div>
+<div class="tw-w-full lg:tw-w-1/4 tw-mt-8 sm:tw-mt-0">
+<div class="tw-mt-8 sm:tw-mt-0">
+<div class="sidebar-widget">
+<a href="https://www.qualialife.com/shop/qualia-aging-backwards-bundle">
+<img alt="Aging Backwards Bundle" class="tw-h-auto tw-mx-auto" src="https://cdn1.neurohacker.com/hdl58mgps8na9suctj8r1jmnlc61.jpg" style="max-width: 220px;">
+</a>
+</div>
+<div class="sidebar-widget">
+<h5>
+Recent Episodes
+</h5>
+<hr>
+<ul class="widget-post">
+<li>
+<a class="widget-post-media" href="https://www.qualialife.com/happiness-robert-waldinger-md-relationships">
+<img alt="Happiness - Robert Waldinger, MD - Relationships" class="lazy" data-src="https://cdn1.neurohacker.com/dqgcvx3v6u8dp1vfwrkcn9k4paeu.jpg">
+</a>
+<div class="widget-post-info">
+<h6>
+<a href="https://www.qualialife.com/happiness-robert-waldinger-md-relationships">
+Happiness - Robert Waldinger, MD - Relationships
+</a>
+</h6>
+</div>
+</li>
+<li>
+<a class="widget-post-media" href="https://www.qualialife.com/neuroplasticity-lisa-wimberger-mindfulness">
+<img alt="Neuroplasticity - Lisa Wimberger - Mindfulness" class="lazy" data-src="https://cdn1.neurohacker.com/7t6w6hvb7a7kybx263rmh38asdj8.jpg">
+</a>
+<div class="widget-post-info">
+<h6>
+<a href="https://www.qualialife.com/neuroplasticity-lisa-wimberger-mindfulness">
+Neuroplasticity - Lisa Wimberger - Mindfulness
+</a>
+</h6>
+</div>
+</li>
+<li>
+<a class="widget-post-media" href="https://www.qualialife.com/menopause-juliana-hauser-phd-sexuality">
+<img alt="Menopause - Juliana Hauser, PhD - Sexuality" class="lazy" data-src="https://cdn1.neurohacker.com/eihymeriwpreh21crntwfqvmvc1p.jpg">
+</a>
+<div class="widget-post-info">
+<h6>
+<a href="https://www.qualialife.com/menopause-juliana-hauser-phd-sexuality">
+Menopause - Juliana Hauser, PhD - Sexuality
+</a>
+</h6>
+</div>
+</li>
+<li>
+<a class="widget-post-media" href="https://www.qualialife.com/joint-health-dr-greg-kelly-longevity">
+<img alt="Joint Health - Dr. Greg Kelly - Longevity" class="lazy" data-src="https://cdn1.neurohacker.com/cl3c0lzpyjy9tlp6wbhntgikr1rc.jpg">
+</a>
+<div class="widget-post-info">
+<h6>
+<a href="https://www.qualialife.com/joint-health-dr-greg-kelly-longevity">
+Joint Health - Dr. Greg Kelly - Longevity
+</a>
+</h6>
+</div>
+</li>
+<li>
+<a class="widget-post-media" href="https://www.qualialife.com/midlife-stress-management-cynthia-thurlow-menopause">
+<img alt="Midlife Stress Management - Cynthia Thurlow - Menopause" class="lazy" data-src="https://cdn1.neurohacker.com/w0ljukysivbgk3lyivhnj7sujsrd.jpg">
+</a>
+<div class="widget-post-info">
+<h6>
+<a href="https://www.qualialife.com/midlife-stress-management-cynthia-thurlow-menopause">
+Midlife Stress Management - Cynthia Thurlow - Menopause
+</a>
+</h6>
+</div>
+</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<footer class="tw-bg-neutral-100 tw-text-gray-800 tw-relative tw-w-full">
+<div class="tw-py-16">
+<div class="tw-container tw-mx-auto tw-px-4">
+<div class="tw-flex tw-flex-wrap md:tw-text-left tw-text-center">
+<div class="tw-w-full lg:tw-w-3/12 md:tw-w-full tw-mb-8 lg:tw-mb-0">
+<div class="tw-py-8">
+<a class="tw-inline-block tw-w-full tw-max-w-[125px] tw-mb-6" href="/">
+<img alt="Qualia Logo" height="33" src="https://cdn1.neurohacker.com/x2allvw7sjmj4wmfdt7pokm86hxu.png" width="157">
+</a>
+<p style="padding-right: 2rem !important;">
+We are focused on making groundbreaking products for health and well-being through complex systems science.
+</p>
+<h6 class="tw-mb-2">
+Contact
+</h6>
+<p>
+<a class="tw-text-sm tw-font-normal" href="https://www.google.com/maps/search/?api=1&amp;query=2011+Palomar+Airport+Road+Suite+101+Carlsbad+CA+92011" rel="noopener noreferrer" target="_blank">
+2011 Palomar Airport Road
+<br>
+Suite 101 - PMB 160
+<br>
+Carlsbad, CA 92011
+</a>
+</p>
+<ul class="tw-list-none tw-m-0 tw-p-0">
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/cdn-cgi/l/email-protection#e794929797889593a79692868b8e868b8e8182c984888a">
+<i class="fa fa-envelope tw-mr-1 5"></i>
+Email Customer Service (<span class="__cf_email__" data-cfemail="e4979194948b9690a4959185888d85888d8281ca878b89">[email&#160;protected]</span>)
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal tw-block md:tw-hidden" href="tel:+18552812328">
+<i class="fa fa-mobile tw-mr-1 5"></i>
+Call
+or Text
+(855) 281-2328
+</a>
+<span class="tw-text-sm tw-font-normal tw-hidden md:tw-block">
+<i class="fa fa-mobile tw-mr-1 5"></i>
+Call
+or Text
+(855) 281-2328
+</span>
+</li>
+</ul>
+<ul class="tw-list-none tw-m-0 tw-p-0 tw-text-base tw-mt-5 tw-py-8">
+<li class="tw-inline-block tw-mr-3">
+<a href="https://www.facebook.com/qualialife" target="_blank">
+<i class="fab fa-facebook"></i>
+</a>
+</li>
+<li class="tw-inline-block tw-mr-3">
+<a href="https://www.instagram.com/qualialife/" target="_blank">
+<i class="fab fa-instagram"></i>
+</a>
+</li>
+<li class="tw-inline-block tw-mr-3">
+<a href="https://www.youtube.com/@qualialife/CHANNEL_ID?sub_confirmation=1" target="_blank">
+<i class="fab fa-youtube"></i>
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="tw-w-full lg:tw-w-2/12 md:tw-w-4/12 sm:tw-w-4/12 tw-mb-8 lg:tw-mb-0">
+<div class="tw-py-8">
+<h6 class="tw-mb-5">
+Company
+</h6>
+<ul class="tw-list-none tw-m-0 tw-p-0">
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/about">
+About
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/partner">
+Affiliate
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/cdn-cgi/l/email-protection#c8b8ba88b9bda9a4a1a9a4a1aeade6aba7a5">
+Press Inquiries
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://privacy.qualialife.com/privacy-policy" target="_new">
+Privacy Policy
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/eu-privacy-policy">
+EU/UK Privacy Policy
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="truevault-polaris-privacy-notice tw-text-sm tw-font-normal" hidden href="https://privacy.qualialife.com/privacy-policy#california-privacy-notice" noopener="true" noreferrer="true">
+California Privacy Notice</a>
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="truevault-polaris-optout tw-text-sm tw-font-normal" hidden href="https://privacy.qualialife.com/opt-out" noopener="true" noreferrer="true">
+<img alt="California Consumer Privacy Act (CCPA) Opt-Out Icon" class="tw-align-middle tw-h-[14px] tw-inline" height="14px" src="https://polaris.truevaultcdn.com/static/assets/icons/optout-icon-blue.svg">
+Your Privacy Choices
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/terms-and-conditions">
+Terms & Conditions
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://app.trinethire.com/companies/1394-neurohacker-collective-llc/jobs" target="_new">
+Careers
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/wholesale">
+Wholesale
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="tw-w-full lg:tw-w-2/12 md:tw-w-4/12 sm:tw-w-4/12 tw-mb-8 lg:tw-mb-0">
+<div class="tw-py-8">
+<h6 class="tw-mb-5">
+Support
+</h6>
+<ul class="tw-list-none tw-m-0 tw-p-0">
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/settings">
+My Account
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/login">
+Login
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/faqs">
+FAQ
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/retailers">
+Retail Partners
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/retail_locations">
+Store Locator
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/accessibility">
+Accessibility
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/refund-policy">
+Money Back Guarantee
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/qualia-rewards">
+Qualia Rewards
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/returns">
+Returns
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="tw-w-full lg:tw-w-2/12 md:tw-w-4/12 sm:tw-w-4/12 tw-mb-8 lg:tw-mb-0">
+<div class="tw-py-8">
+<h6 class="tw-mb-5">
+Insights
+</h6>
+<ul class="tw-list-none tw-m-0 tw-p-0">
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/collective_insights_podcast">
+Podcast
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="/glossary">
+Glossary
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/blog">
+Blog
+</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="tw-w-full lg:tw-w-2/12 md:tw-w-4/12 sm:tw-w-4/12 tw-mb-8 lg:tw-mb-0">
+<div class="tw-py-8">
+<h6 class="tw-mb-5">
+Products
+</h6>
+<ul class="tw-list-none tw-m-0 tw-p-0">
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop">
+Shop All
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-mind">
+Qualia Mind
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-mind-caffeine-free">
+Qualia Mind Caffeine Free
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-mitochondria">
+Qualia Mitochondria+
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-nad">
+Qualia NAD+
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-senolytic">
+Qualia Senolytic
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-joint">
+Qualia Joint Health
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-stem-cell">
+Qualia Stem Cell
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-creatine">
+Qualia Creatine+
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-magnesium">
+Qualia Magnesium+
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-night">
+Qualia Night
+</a>
+</li>
+<li class="tw-mb-1">
+<a class="tw-text-sm tw-font-normal" href="https://www.qualialife.com/shop/qualia-probiotic">
+Qualia Probiotic+
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<hr class="tw-border-gray-200">
+<section class="tw-py-16">
+<div class="tw-container tw-mx-auto tw-px-4">
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full">
+<p class="tw-text-[9px]">
+Copyright
+2026
+<strong>
+Qualia Life Sciences, LLC
+</strong>
+ALL RIGHTS RESERVED
+</p>
+</div>
+</div>
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full">
+<p class="tw-text-xs">
+<a href="https://privacy.qualialife.com/privacy-policy" target="_new">
+Privacy Policy
+</a>
+<span class="tw-text-green-600">
+Updated
+</span>
+<a href="/eu-privacy-policy">
+EU/UK Privacy Policy
+</a>
+<a class="truevault-polaris-dns-link" hidden href="https://privacy.qualialife.com/privacy-policy#california-privacy-notice" noopener="true" noreferrer="true">
+California Privacy Notice
+</a>
+<a class="truevault-polaris-optout" hidden href="https://privacy.qualialife.com/opt-out" noopener="true" noreferrer="true">
+Your Privacy Choices
+</a>
+<a href="/terms-and-conditions">
+Terms & Conditions
+</a>
+<br>
+Secure Shopping with 100% industry Standard SSL
+</p>
+</div>
+</div>
+<div class="tw-flex tw-flex-wrap">
+<div class="tw-w-full">
+<p class="tw-text-xs">
+* These statements have not been evaluated by the Food and Drug Administration. The products and information on this website are not intended to diagnose, treat, cure or prevent any disease. The information on this site is for educational purposes only and should not be considered medical advice. Please speak with an appropriate healthcare professional when evaluating any wellness related therapy. Please read the full
+<a href="/medical-disclaimer">
+<strong>
+medical disclaimer
+</strong>
+</a>
+before taking any of the products offered on this site.
+</p>
+<p class="tw-text-xs">
+*** This review represents the personal experience and opinions of the author, and is not a guarantee, promise, or reflection of other users' results. The author may have been provided free product and compensation in exchange for this endorsement.
+</p>
+<p class="tw-text-xs">
+** Note offer automatically enrolls in a cancel-anytime monthly subscription for one Qualia per month.
+</p>
+</div>
+</div>
+</div>
+</section>
+</footer>
+<a aria-label="scroll to top" class="scroll-top">
+<i class="fa fa-angle-double-up"></i>
+</a>
+
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/nhc-cc56fa6d785ebfe971ed563ef29b4eab316b44f069bf1e5256ce447a22fed292.js"></script>
+<script>
+  $.FroalaEditor.DEFAULTS.key = '3fmxvrA-9qwyeC5ali==';
+</script>
+<!-- REFERSION TRACKING: BEGIN -->
+<script>
+! function(e, n, t, i, o, c, s, a) {
+    e.TrackingSystemObject = "r", (s = n.createElement(t)).async = 1, s.src = "https://cdn.refersion.com/refersion.js", s.onload = function() {
+
+        // Replace with your Refersion Public API Key
+        r.pubKey = "pub_570cf0b05cee2f2791be";
+
+        // Uncomment next line if you need to debug during testing
+        r.settings.dbg_mode = true;
+
+        r.settings.fp_off = true;
+
+        r.initializeXDLS().then(() => {
+            r.launchDefault().then(() => {
+
+                // Send a custom  event that can be listened to later
+                const rfsnTrackingEvent = new Event("refersion-loaded");
+                document.dispatchEvent(rfsnTrackingEvent);
+
+            })
+        })
+    }, (a = n.getElementsByTagName(t)[0]).parentNode.insertBefore(s, a)
+}(window, document, "script");
+</script>
+<!-- REFERSION TRACKING: END -->
+
+<!-- start webpush tracking code -->
+<script type='text/javascript'> var _at = {}; window._at.track = window._at.track || function(){(window._at.track.q = window._at.track.q || []).push(arguments);}; _at.domain = 'qualialife.com';_at.owner = 'a3a308ed5378';_at.idSite = '25935';_at.attributes = {};_at.webpushid = 'web.2.aimtell.com';(function() { var u='//cdn.aimtell.com/trackpush/'; var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0]; g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'trackpush.min.js'; s.parentNode.insertBefore(g,s); })();</script>
+<!-- end webpush tracking code -->
+
+
+<!-- start attentive tracking code -->
+<script async type="text/javascript" src="https://sdhnz.qualialife.com/providers/atLabel/load" onError="var fallbackScript = document.createElement('script'); fallbackScript.src='https://cdn.attn.tv/qualia/dtag.js'; document.head.appendChild(fallbackScript);"></script>
+<!-- end attentive tracking code -->
+<div @cart:hide.window="open = false" @cart:show.window="open = true; loading = true" @cart:toggle.window="if (!open) { loading = true }; open = !open" @keydown.escape.window="if (open) { open = false }" id="cart_drawer" x-data="{ open: false, loading: false, cart: { cart_offers: [], subtotal: &#39;$0.00&#39;, item_count: 0, checkout_path: &#39;&#39;, cart_path: &#39;/cart&#39; } }" x-effect="if (open) { loading = true; fetch(&#39;/cart.json&#39;).then(r =&gt; r.json()).then(data =&gt; { cart = data; loading = false; var qty = data.cart_offers.reduce((s, co) =&gt; s + co.quantity, 0); document.cookie = &#39;cart_count=&#39; + qty + &#39;; path=/&#39;; if (window.updateCartBadge) window.updateCartBadge(qty); }).catch(() =&gt; { loading = false; }) }">
+<div @click="open = false" class="tw-fixed tw-inset-0 tw-bg-black/50 tw-z-[9998]" x-cloak="true" x-show="open" x-transition:enter="tw-transition tw-ease-out tw-duration-300" x-transition:enter-end="tw-opacity-100" x-transition:enter-start="tw-opacity-0" x-transition:leave="tw-transition tw-ease-in tw-duration-200" x-transition:leave-end="tw-opacity-0" x-transition:leave-start="tw-opacity-100"></div>
+<div :style="{ transform: open ? &#39;translateX(0)&#39; : &#39;translateX(100%)&#39; }" class="tw-fixed tw-top-0 tw-right-0 tw-h-full tw-w-full tw-max-w-sm tw-bg-white tw-shadow-2xl tw-z-[9999] tw-flex tw-flex-col" style="transition: transform 0.3s ease; transform: translateX(100%);" x-cloak="true">
+<div class="tw-flex tw-items-center tw-justify-between tw-px-6 tw-py-4 tw-border-b tw-border-solid tw-border-gray-200">
+<h3 class="tw-text-lg tw-font-medium tw-mb-0">Your Cart</h3>
+<button @click="open = false" aria-label="Close cart" class="tw-bg-transparent tw-border-0 tw-cursor-pointer tw-p-1" type="button">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+</button>
+</div>
+<div class="tw-flex-1 tw-overflow-y-auto tw-px-6 tw-py-4">
+<div :class="{ &#39;tw-hidden&#39;: !loading }" class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-h-full">
+<div class="tw-w-8 tw-h-8 tw-border-solid tw-border-2 tw-border-gray-200 tw-border-t-gray-600 tw-rounded-full tw-animate-spin"></div>
+<p class="tw-text-sm tw-text-gray-400 tw-mt-4 tw-mb-0">Loading your cart</p>
+</div>
+<div :class="{ &#39;tw-hidden&#39;: loading || cart.item_count &gt; 0 }" class="tw-flex tw-flex-col tw-items-center tw-justify-center tw-h-full tw-text-center">
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+<p class="tw-text-gray-400 tw-mt-4 tw-mb-6">Your cart is empty</p>
+<a class="tw-inline-block tw-text-center tw-border-2 tw-border-solid tw-border-[#323232] tw-text-[#323232] tw-bg-transparent hover:tw-bg-[#323232] hover:tw-text-white tw-transition-colors tw-rounded tw-text-sm tw-leading-[2rem] tw-font-light tw-px-8 tw-py-1 tw-no-underline hover:tw-no-underline" href="/shop">
+Continue Shopping
+</a>
+</div>
+<div x-show="!loading &amp;&amp; cart.item_count &gt; 0">
+<template :key="item.id" x-for="item in cart.cart_offers">
+<div class="tw-flex tw-gap-3 tw-py-4 tw-border-b tw-border-solid tw-border-gray-100">
+<div class="tw-w-16 tw-h-16 tw-flex-shrink-0 tw-bg-gray-50 tw-rounded" x-show="item.avatar">
+<img :alt="item.title" :src="item.avatar" class="tw-w-full tw-h-full tw-object-contain">
+</div>
+<div class="tw-flex-1 tw-min-w-0">
+<p class="tw-text-sm tw-font-medium tw-mb-1 tw-leading-snug" x-text="item.title"></p>
+<div class="tw-text-sm tw-text-gray-500">
+<span x-text="&#39;Qty: &#39; + item.quantity"></span>
+<span class="tw-mx-1">&middot;</span>
+<span x-text="item.subtotal"></span>
+</div>
+<template x-if="item.recurring &amp;&amp; item.frequency">
+<p class="tw-text-xs tw-text-gray-400 tw-mt-1 tw-mb-0" x-text="&#39;Delivers &#39; + item.frequency"></p>
+</template>
+<template x-if="item.subscription_description">
+<p class="tw-text-xs tw-font-semibold tw-mt-1 tw-mb-0" x-text="item.subscription_description"></p>
+</template>
+</div>
+<button @click="if (confirm(&#39;Remove this item?&#39;)) { fetch(item.remove_path, { method: &#39;DELETE&#39;, headers: { &#39;X-CSRF-Token&#39;: document.querySelector(&#39;meta[name=csrf-token]&#39;).content, &#39;Accept&#39;: &#39;application/json&#39; } }).then(() =&gt; fetch(&#39;/cart.json&#39;)).then(r =&gt; r.json()).then(data =&gt; { cart = data; var qty = data.cart_offers.reduce((s, co) =&gt; s + co.quantity, 0); document.cookie = &#39;cart_count=&#39; + qty + &#39;; path=/&#39;; if (window.updateCartBadge) window.updateCartBadge(qty); }) }" class="tw-flex-shrink-0 tw-self-start tw-text-gray-300 hover:tw-text-gray-500 tw-text-lg tw-leading-none tw-p-1 tw-bg-transparent tw-border-0 tw-cursor-pointer" type="button">
+&times;
+</button>
+</div>
+</template>
+</div>
+</div>
+<div class="tw-px-6 tw-py-4 tw-border-t tw-border-solid tw-border-gray-200" x-show="!loading &amp;&amp; cart.item_count &gt; 0">
+<div class="tw-flex tw-justify-between tw-items-center tw-mb-4">
+<span class="tw-font-medium">Subtotal</span>
+<span class="tw-font-medium" x-text="cart.subtotal"></span>
+</div>
+<a :href="cart.checkout_path" class="tw-block tw-w-full tw-text-center tw-bg-[#323232] tw-text-white hover:tw-bg-black tw-transition-colors tw-rounded tw-text-sm tw-leading-[2rem] tw-font-light tw-py-2 tw-no-underline hover:tw-no-underline hover:tw-text-white tw-border-0">
+Checkout
+</a>
+<a :href="cart.cart_path" class="tw-block tw-text-center tw-text-sm tw-text-gray-500 tw-mt-3">
+View full cart page
+</a>
+</div>
+<div class="tw-px-6 tw-py-4 tw-border-t tw-border-solid tw-border-gray-200" x-show="loading || cart.item_count === 0">
+<a class="tw-text-sm tw-text-gray-500" href="/cart">View full cart page</a>
+</div>
+</div>
+</div>
+
+<div @keydown.escape.window="open = false" @modal:hide.window="if ($event.detail.id === &#39;application_login_modal&#39;) open = false" @modal:show.window="if ($event.detail.id === &#39;application_login_modal&#39;) open = true" id="application_login_modal" x-data="{ open: false }">
+<div class="tw-fixed tw-inset-0" style="z-index: 9999;" x-cloak="true" x-show="open" x-transition:enter="tw-transition tw-ease-out tw-duration-200" x-transition:enter-end="tw-opacity-100" x-transition:enter-start="tw-opacity-0" x-transition:leave="tw-transition tw-ease-in tw-duration-150" x-transition:leave-end="tw-opacity-0" x-transition:leave-start="tw-opacity-100">
+<div @click="open = false" class="tw-absolute tw-inset-0 tw-bg-black/50"></div>
+<div class="tw-flex tw-justify-center tw-px-4 tw-relative" style="padding-top: 12em;">
+<div class="tw-bg-white tw-rounded tw-shadow-lg tw-max-w-md tw-w-full">
+<div class="tw-flex tw-justify-between tw-items-center tw-p-4 tw-border-b">
+<h4 class="tw-text-lg tw-font-medium">
+Sign In
+</h4>
+<button @click="open = false" aria-label="Close" class="tw-text-2xl tw-leading-none tw-bg-transparent tw-border-0" type="button">
+&times;
+</button>
+</div>
+<form class="" id="new_user" action="/users/sign_in" accept-charset="UTF-8" data-remote="true" method="post"><input name="utf8" type="hidden" value="&#x2713;" autocomplete="off" /><div class="tw-p-4">
+<div class="messages tw-text-red-600"></div>
+<div class="tw-mb-4">
+<label for="user_login">Email:</label>
+<input placeholder="Ex. example@mail.com" class="tw-form-input tw-mb-0" aria-label="Email for login" type="email" name="user[login]" id="user_login" />
+</div>
+<div class="tw-mb-4">
+<label for="user_password">Password:</label>
+<input placeholder="password" class="tw-form-input tw-mb-1" aria-label="Enter Password" type="password" name="user[password]" id="user_password" />
+<a href="/forgot" style="">Forgot Password?</a>
+<a href="/register" style="float:right;">Register</a>
+</div>
+<div class="tw-flex tw-mb-4">
+<div class="tw-mr-auto">
+<input type="submit" name="commit" value="Continue" class="btn btn-md btn-black tw-mb-0" data-disable-with="Continue" />
+</div>
+<div class="tw-ml-auto">
+</div>
+</div>
+</div>
+</form></div>
+</div>
+</div>
+</div>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"709bed417dfe43f29fc57c0ecb96e598","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+1
+00:00:00,080 --> 00:00:01,910
+
+If you had to guess which of these two
+
+2
+00:00:01,910 --> 00:00:01,920
+If you had to guess which of these two
+ 
+
+3
+00:00:01,920 --> 00:00:04,950
+If you had to guess which of these two
+men is homosexual,
+
+4
+00:00:04,950 --> 00:00:04,960
+men is homosexual,
+ 
+
+5
+00:00:04,960 --> 00:00:07,030
+men is homosexual,
+a slight majority of you will pick this
+
+6
+00:00:07,030 --> 00:00:07,040
+a slight majority of you will pick this
+ 
+
+7
+00:00:07,040 --> 00:00:08,790
+a slight majority of you will pick this
+one. When given a pair of male faces
+
+8
+00:00:08,790 --> 00:00:08,800
+one. When given a pair of male faces
+ 
+
+9
+00:00:08,800 --> 00:00:10,870
+one. When given a pair of male faces
+where one is homosexual, people can
+
+10
+00:00:10,870 --> 00:00:10,880
+where one is homosexual, people can
+ 
+
+11
+00:00:10,880 --> 00:00:13,110
+where one is homosexual, people can
+guess who is gay with about 61%
+
+12
+00:00:13,110 --> 00:00:13,120
+guess who is gay with about 61%
+ 
+
+13
+00:00:13,120 --> 00:00:15,829
+guess who is gay with about 61%
+accuracy. And here's how. Take a look at
+
+14
+00:00:15,829 --> 00:00:15,839
+accuracy. And here's how. Take a look at
+ 
+
+15
+00:00:15,839 --> 00:00:18,150
+accuracy. And here's how. Take a look at
+these two composits of faces rated by
+
+16
+00:00:18,150 --> 00:00:18,160
+these two composits of faces rated by
+ 
+
+17
+00:00:18,160 --> 00:00:20,470
+these two composits of faces rated by
+Stanford's AI technology to be the most
+
+18
+00:00:20,470 --> 00:00:20,480
+Stanford's AI technology to be the most
+ 
+
+19
+00:00:20,480 --> 00:00:23,109
+Stanford's AI technology to be the most
+and least likely to be homosexual. Right
+
+20
+00:00:23,109 --> 00:00:23,119
+and least likely to be homosexual. Right
+ 
+
+21
+00:00:23,119 --> 00:00:25,109
+and least likely to be homosexual. Right
+away, you see subtle differences. One
+
+22
+00:00:25,109 --> 00:00:25,119
+away, you see subtle differences. One
+ 
+
+23
+00:00:25,119 --> 00:00:27,029
+away, you see subtle differences. One
+has more facial hair, higher facial
+
+24
+00:00:27,029 --> 00:00:27,039
+has more facial hair, higher facial
+ 
+
+25
+00:00:27,039 --> 00:00:29,349
+has more facial hair, higher facial
+adiposity. The other has a tilted head
+
+26
+00:00:29,349 --> 00:00:29,359
+adiposity. The other has a tilted head
+ 
+
+27
+00:00:29,359 --> 00:00:31,910
+adiposity. The other has a tilted head
+posture, a much thinner face, glasses,
+
+28
+00:00:31,910 --> 00:00:31,920
+posture, a much thinner face, glasses,
+ 
+
+29
+00:00:31,920 --> 00:00:33,750
+posture, a much thinner face, glasses,
+and so on. Homosexual people have
+
+30
+00:00:33,750 --> 00:00:33,760
+and so on. Homosexual people have
+ 
+
+31
+00:00:33,760 --> 00:00:35,350
+and so on. Homosexual people have
+different life experiences on average,
+
+32
+00:00:35,350 --> 00:00:35,360
+different life experiences on average,
+ 
+
+33
+00:00:35,360 --> 00:00:36,709
+different life experiences on average,
+so it makes sense that they'd also
+
+34
+00:00:36,709 --> 00:00:36,719
+so it makes sense that they'd also
+ 
+
+35
+00:00:36,719 --> 00:00:38,150
+so it makes sense that they'd also
+develop slightly different typical
+
+36
+00:00:38,150 --> 00:00:38,160
+develop slightly different typical
+ 
+
+37
+00:00:38,160 --> 00:00:40,470
+develop slightly different typical
+tastes and lifestyle habits, resulting
+
+38
+00:00:40,470 --> 00:00:40,480
+tastes and lifestyle habits, resulting
+ 
+
+39
+00:00:40,480 --> 00:00:42,150
+tastes and lifestyle habits, resulting
+in different average appearances.
+
+40
+00:00:42,150 --> 00:00:42,160
+in different average appearances.
+ 
+
+41
+00:00:42,160 --> 00:00:44,950
+in different average appearances.
+However, 61% accuracy isn't actually
+
+42
+00:00:44,950 --> 00:00:44,960
+However, 61% accuracy isn't actually
+ 
+
+43
+00:00:44,960 --> 00:00:47,190
+However, 61% accuracy isn't actually
+that accurate, barely better than a coin
+
+44
+00:00:47,190 --> 00:00:47,200
+that accurate, barely better than a coin
+ 
+
+45
+00:00:47,200 --> 00:00:49,430
+that accurate, barely better than a coin
+flip. And we think average is the key
+
+46
+00:00:49,430 --> 00:00:49,440
+flip. And we think average is the key
+ 
+
+47
+00:00:49,440 --> 00:00:50,950
+flip. And we think average is the key
+word here. There are plenty of gay men
+
+48
+00:00:50,950 --> 00:00:50,960
+word here. There are plenty of gay men
+ 
+
+49
+00:00:50,960 --> 00:00:52,310
+word here. There are plenty of gay men
+who don't match these facial
+
+50
+00:00:52,310 --> 00:00:52,320
+who don't match these facial
+ 
+
+51
+00:00:52,320 --> 00:00:53,990
+who don't match these facial
+generalizations. Let us know what you
+
+52
+00:00:53,990 --> 00:00:54,000
+generalizations. Let us know what you
+ 
+
+53
+00:00:54,000 --> 00:00:55,270
+generalizations. Let us know what you
+think. And if you want a personalized
+
+54
+00:00:55,270 --> 00:00:55,280
+think. And if you want a personalized
+ 
+
+55
+00:00:55,280 --> 00:00:57,430
+think. And if you want a personalized
+glo protocol then click the link and buy
+
+56
+00:00:57,430 --> 00:00:57,440
+glo protocol then click the link and buy
+ 
+
+57
+00:00:57,440 --> 00:01:00,440
+glo protocol then click the link and buy
+cruiser.com.
+

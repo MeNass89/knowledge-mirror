@@ -1,0 +1,50 @@
+{
+  "collection": "huberman-lab-full-episodes",
+  "source_url": "https://www.hubermanlab.com/all-episodes",
+  "notes": "Full guest episodes (distinct from Essentials). One subfolder per episode with transcript.txt + digest.md + README.md. Transcripts via yt-dlp --write-auto-sub (cleaned), digests are Opus-written multi-level summaries.",
+  "episode_count": 2,
+  "episodes": [
+    {
+      "source_id": "huberman-full-peptides-science-uses-safety-abud-bakri",
+      "title": "Peptides: The Science, Uses & Safety | Dr. Abud Bakri",
+      "guest": "Dr. Abud Bakri",
+      "duration": "2:48:23",
+      "youtube_url": "https://www.youtube.com/watch?v=_DfqnpSbMfE",
+      "folder": "peptides-science-uses-safety-abud-bakri",
+      "files": {
+        "transcript": "peptides-science-uses-safety-abud-bakri/transcript.txt",
+        "digest": "peptides-science-uses-safety-abud-bakri/digest.md",
+        "readme": "peptides-science-uses-safety-abud-bakri/README.md"
+      },
+      "transcript_status": "fetched",
+      "transcript_words": 36672,
+      "digest_words": 4308,
+      "ctx_source_label": "huberman-peptides-bakri-transcript",
+      "ingested_at": "2026-06-01",
+      "topics": ["GLP-1", "GIP", "glucagon", "retatrutide", "tirzepatide", "semaglutide", "BPC-157", "TB-500", "GH secretagogues", "tesamorelin", "sermorelin", "ipamorelin", "MK-677", "GHK-Cu", "Russian bio-regulators", "Epitalon", "Pinealon", "thymus peptides", "Thymosin alpha-1", "sourcing risk", "trinity stack"]
+    },
+    {
+      "source_id": "huberman-full-unlearn-negative-thought-patterns-alok-kanojia",
+      "title": "Unlearn Negative Thoughts & Behaviors Patterns | Dr. Alok Kanojia (Healthy Gamer)",
+      "guest": "Dr. Alok Kanojia (Dr. K)",
+      "duration": "3:08:43",
+      "published": "2026-03-02",
+      "youtube_url": "https://www.youtube.com/watch?v=9G2MRFs4vac",
+      "folder": "unlearn-negative-thought-patterns-alok-kanojia",
+      "files": {
+        "transcript": "unlearn-negative-thought-patterns-alok-kanojia/transcript.txt",
+        "digest": "unlearn-negative-thought-patterns-alok-kanojia/digest.md",
+        "readme": "unlearn-negative-thought-patterns-alok-kanojia/README.md"
+      },
+      "transcript_status": "fetched",
+      "transcript_source": "official English subtitles (--write-sub, not ASR), line-deduped, ~35s blocks with [HH:MM:SS] anchors + official chapters",
+      "transcript_words": 35907,
+      "digest_words": 6600,
+      "digest_review": "Codex/GPT-5.5 fidelity pass against the transcript (2026-08-19): every number and proper name verified correct; 10 quotes restored to verbatim with timestamps; 2 overclaims narrowed ('no history of psychosis', not 'no psychiatric history'; 'no AI company I've ever heard of'); 4 omitted threads added as section K.",
+      "ctx_source_label": "huberman-kanojia-unlearn-transcript",
+      "ingested_at": "2026-08-19",
+      "note": "Second Huberman x Dr K episode. The first ('How to Stop Feeling Lost, Disconnected, or Unhappy') is distilled in hobbies/health/mental-health/dr-k.md.",
+      "topics": ["unlearning vs willpower", "distress tolerance", "transdiagnostic factors", "intolerance of uncertainty", "ego", "desire roadmap", "sense organs vs internal drive", "Teflon Buddha", "criticism", "shunya", "void meditation", "default mode network", "ego death", "samskara", "sankalpa", "yoga nidra", "hypno-yogic state", "nadi shodhana", "Vashishtha Samhita", "liminal states", "AI-induced psychosis", "sycophancy", "social media rules", "bedtime procrastination", "young men", "failure to launch", "takotsubo cardiomyopathy", "pornography", "erectile dysfunction", "OnlyFans parasocial", "looksmaxxing displacement", "charisma", "signaling", "flirting", "shared emotional experience"]
+    }
+  ]
+}

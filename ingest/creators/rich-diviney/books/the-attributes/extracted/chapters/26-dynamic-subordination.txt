@@ -1,0 +1,241 @@
+# Chapter 26 — Dynamic Subordination
+
+CHAPTER TWENTY-SIX
+
+
+
+               DYNAMIC SUBORDINATION
+
+
+
+
+N OT LONG AFTER I started working with business organizations, I
+found myself standing next to a whiteboard, stumped. The executives
+in the room wanted me to draw an organizational chart of a high-
+performing team, like, say, a SEAL team.
+    I had options. The most obvious was the classic pyramid with the
+leader at the top and widening layers of subordinates below.
+Originally designed by a Scottish American engineer named David
+McCallum in 1854, it was adopted by most businesses and other
+teams as a succinct visual representation of who reports to whom
+and how information and decisions flow down from the top. The
+military, with its hierarchical chain of command, is basically a giant
+pyramid.
+    But that didn’t seem to fit a SEAL team. Special operators in a
+combat zone aren’t quite as rigid with military formalities.
+    I briefly considered the flat model, which was sort of a mild
+rebellion against McCallum’s pyramid. The pyramid was clear and
+authoritative, but it could also be cumbersome. Information and
+decisions had to move through each wicket, so if the guys at the
+bottom had a brilliant idea, it had to work its way up, level by level,
+to the peak, where a decision would be made and then passed down,
+level by level. “Flat” organizations, by contrast, reduced or even
+eliminated layers of middle management and decentralized decision-
+making. That definitely sped up the flow of information, but it was
+unmanageable for large organizations. Plus, it was often difficult to
+figure out who was in charge.
+    Then there was Robert K. Greenleaf’s “servant-leader” model,
+which turned the pyramid upside down (and which we discussed in
+Chapter Eighteen). But Greenleaf was on a more philosophical
+mission to change the way executives view their relationship with
+employees, not necessarily improve organizational function.
+    Standing in front of those executives, a blank whiteboard next to
+me and a marker in my hand, I realized that none of those models
+adequately described my experience with SEAL teams. The flat
+model wasn’t right because “decentralized” in practice often means
+“compartmentalized,” and nothing on a high-performance team is
+walled off: Every action by any member affects the group. And the
+upside-down pyramid, while very noble, placed a tremendous load
+on the leader at the bottom. Yet in any optimally performing team,
+that load is distributed for maximum efficiency.
+    I stood there for a few moments, pondering my options. Finally,
+and mostly in frustration, I drew what looked like an amoeba. A blob.
+    “There,” I said, tapping the whiteboard with my marker. “That’s
+what it looks like.”
+    My audience nodded thoughtfully.
+    “Now,” I asked, “where would the leader sit in there?”
+    “In the center,” someone said. “At the front edge,” another one
+guessed. “At the back edge,” said a third.
+    I smiled. “Correct,” I said. “All of you are correct.”
+
+                                 —
+
+IN A HIGH-PERFORMANCE TEAM, leadership shifts to wherever, and
+whomever, the leader needs to be at any given moment. Those teams
+understand that information, challenges, and obstacles can come
+from any angle at any time. And they’re effective because the
+teammate closest to the problem is able to step up and lead, while
+the rest of the group defers to that temporary leader.
+    I call this, my amoeba-shaped organizational plan, dynamic
+subordination. I figured it out in close-quarter combat training,
+where teams practice clearing rooms and buildings. As I explained in
+Chapter One, CQC is fluid and dynamic, and success depends on
+each member of the team adapting to an ever-changing environment.
+There needs to be a constant awareness of the most dangerous and
+immediate threat, and the man in the best position to know that, and
+direct a response, isn’t based on rank or seniority.
+    Let’s say a four-man team is securing a building with multiple
+rooms. The lead man enters and sweeps right, which means the
+second man sweeps left, and so on. The room is clear. But now the
+third man in is closest to the door to the next room. He has become
+the leader, and the rest of the team followers. The cycle repeats
+multiple times until the entire building is secure.
+    But what if, in that first room, there was a threat to the left? Then
+that second man, in that immediate moment, is leading the response.
+It doesn’t matter if the first man is technically the boss—what
+matters is neutralizing the threat as quickly and efficiently as
+possible.
+    Dynamic subordination isn’t limited to combat units, of course.
+Any high-performing team or organization can operate that way. In
+fact, it happens more often than you might think, especially where
+safety is paramount. The captain of a commercial airliner has
+absolute authority on his aircraft. But if a mechanic calls him back to
+the gate because he wants to double-check a maintenance issue, any
+pilot worth his wings will automatically defer to the mechanic’s
+expertise. When the flight attendants begin deplaning all those
+annoyed passengers, the captain doesn’t take the lead on that, either
+—he gets out of the way and lets professionals do their jobs. That
+process—rapid, smooth, and efficient—is dynamic subordination.
+    There are two necessary elements. One is trust among all
+members of the team, which should be obvious. Everyone must
+believe that everyone else is competent, consistent, and working in
+the interests of the group. Allowing a renegade narcissist to assume
+the leadership role, even briefly, can shatter a team.
+    The other is a diversity of attributes specific to the mission or
+environment. That’s not the same as the human-resource definition
+of diversity, but it is in alignment with it. People of different genders,
+races, ethnicities, and sexual orientations all bring different
+perspectives and experiences to the table, and those differences can
+influence which attributes develop more fully. As a general rule, the
+more diversity of attributes there is on a team, the better equipped it
+will be to deal with uncertainty and challenge.
+    There is no single list of best attributes for any given team. The
+attributes required for a SEAL team are different from those for a
+sales team, an accounting firm, or a human-resources department.
+Even teams that appear to be operating in the same general arena
+might need different attributes. A company of dramatic actors, for
+instance, would certainly insist on empathy being near the top, while
+a sketch comedy troupe might push it farther down the list. I’m
+guessing it’s easier to find the funny in a funeral if you don’t have a
+surfeit of empathy.
+
+                                   —
+
+THE FIRST STEP IN developing an optimal team that can effectively
+utilize dynamic subordination is deciding which attributes would be
+most useful.
+    Start by asking that fundamental question: What attributes does
+this team need to accomplish its objectives? Then start throwing
+down answers. There are twenty-five attributes in this book, but they
+are not an exhaustive catalog. There are others out there—creativity
+and sociability, for instance—and you’ll probably come up with more
+on your own. Don’t be shy in this initial stage; if you think it’s a
+useful attribute for your team, write it down.
+    Let’s take a look at Julie’s team, from the beginning of the book.
+Had she asked this question prior to assembling her team, she might
+have come up with a list that looked something like this:
+                            ADAPTABILITY
+                            LEGAL EXPERT
+                              DISCIPLINE
+                          OPEN-MINDEDNESS
+                            MASTER CODER
+                             LEARNABILITY
+                               HUMILITY
+                          GRAPHICS MASTER
+                               CUNNING
+                           ACCOUNTABILITY
+                          MARKETING EXPERT
+                                HUMOR
+
+    These twelve might not be the entire list that she came up with,
+but they are a healthy start.
+    Once you have your list, you’ll need to pare away the skills. It’s
+extremely easy to confuse skills with attributes. “Good listener,” for
+example, is not an attribute but rather a skill that can be taught, and
+more easily to someone with a high level of empathy. Likewise,
+“great presenter” is a skill rooted in situational awareness and self-
+efficacy, and “critical thinking” can be taught to anyone with
+reasonable levels of the mental acuity attributes. Remember, if you
+can teach it or be taught it, it’s a skill, not an attribute. The reason
+you sort this out after you make your first list is that it allows you to
+clarify what skills your team needs, which in turn will help pinpoint
+the most useful attributes. In Julie’s case, things like master coder,
+legal expert, marketing expert, and graphics master could be culled.
+Again, they are not discarded but simply moved to another list as a
+guide to some of the skills that will also be important.
+    Now carefully consider your team members. It’s unlikely that any
+one of them will have high levels of all the attributes on your list. But
+all of them should have some, and collectively they should fill the
+spectrum. And are there critical attributes that everyone needs? Are
+there some that can be covered by only one or two people? Because
+Julie’s client already is known to be mercurial, all of her team
+members ideally should have higher levels of adaptability and
+accountability. Generous amounts of attributes such as cunning and
+humor, on the other hand, could be reserved to only one or two
+people. Those are both assets to any team, but in manageable
+amounts; the last thing Julie needs is six colleagues turning their
+cunning on one another or laughing too hard to get any work done.
+    This exercise also works well for a team that you might already be
+a part of. Understanding your current team will allow you to identify
+strengths, weaknesses, and any gaps that need to be filled.
+
+                                  —
+
+ASSESSING ATTRIBUTES IN OTHERS is perhaps the trickiest part. The
+process outlined in Chapter Twenty-eight will help you get started.
+The key, though, is to shift your own focus from skills to attributes.
+That’s what we did in our SEAL selection course. We had an excellent
+training program in which skills could be clearly identified and
+measured. But attributes could be, too—once we realized that we had
+to look for them. In CQC, for example, an operator was employing
+skills such as precision shooting, target acquisition, and breaching
+entryways. But the most successful ones were also displaying, and
+developing, attributes like awareness, compartmentalization,
+decisiveness, and adaptability. In dive training, the practiced skills
+were underwater navigation and pacing yourself to swim at exactly
+one knot while the attributes teased out included patience, self-
+efficacy, and humility (nothing humbles someone like the ocean).
+    This concept, this shift in focus, can be applied to almost any
+training regimen. Enhance it by tossing in some surprise uncertainty
+from time to time. I call this “training for the periphery,” where you
+can use existing skill-training environments to develop attributes as
+well, and it’s done all the time in special operations.
+    Remember, the environment matters. You’re not going to see
+Larry’s decisiveness and adaptability when he’s sitting at a desk
+plugging sales numbers into a spreadsheet, though you might get a
+good peek at his level of conscientiousness. To help highlight certain
+attributes, you might need to create new environments for your
+team. That’s what makes a well-constructed offsite so valuable: If you
+put a group of people into a situation none of them have experienced
+before, they might reveal attributes you’ve never seen before.
+    But even those situations need to be carefully calibrated and
+analyzed. Friendly competition can be a fine team-building exercise
+—except for all of the non-competitive people on your team.
+Whatever attributes you were hoping to draw out of those folks will
+be skewed by what a pain in the ass they find the whole thing to be.
+An outing to one of those “escape rooms” might be more effective,
+but beware of the loud guy in the group who starts barking orders.
+That might appear to be leadership. But if you’re watching for
+attributes, you might see too much narcissism and self-efficacy
+manifesting as arrogance and too little open-mindedness and
+humility.
+    Be creative in developing scenarios, but keep the context relative
+to the attributes you’re looking for. Take an accounting department
+to the beach for some predawn surf torture, and several attributes, or
+a lack thereof, will be apparent—though those likely won’t be
+relevant to efficient accounting.
+    Finally, be certain to separate skills from attributes, just as you
+did with your list when you started this process. A sales team looking
+for a new associate, for example, might have an applicant present a
+sales pitch to a group. She has a day to prepare, and she nails it.
+Fantastic: She has spectacular preparation and presentation skills.
+But add an unexpected challenge. Change the product she’s pitching
+at the last minute. Switch the task from making a pitch to fielding a
+complaint. Then you’ll see her resilience, adaptability, and cunning.
+    Make no mistake: Those presentation skills are vitally important.
+Skills are the way most people measure the world, how they assess
+competence, how they determine which person belongs on which
+team and in what role. There’s nothing inherently wrong with that.
+It’s just not enough. A team built on skills will be great when
+everything goes as planned. Which is never. And that’s when
+attributes matter the most.

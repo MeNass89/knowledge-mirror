@@ -1,0 +1,505 @@
+# Chapter 3 — The Dream Team Paradox
+
+CHAPTER THREE
+
+
+
+              THE DREAM TEAM PARADOX
+
+
+
+
+J ULIE WAS EXCITED. SHE’D just made partner and been promoted to
+director of her department, and her first assignment was a project for
+one of her company’s biggest clients. It was a pressure-cooker job on
+a very tight schedule, but Julie had put together a team of top
+performers from across the company—the number one salesman, a
+brilliant IT manager, the brightest star in marketing, the best people
+from every department. At their first meeting, Julie looked around
+the table at the ten people she’d selected and felt unstoppable. This
+had to be the most capable lineup ever assembled at the company.
+She didn’t really know any of them personally but their performance
+records were out of this world. This was the dream team of dream
+teams.
+    Julie briefed each member on their piece of the job and explained
+how all those pieces would come together over the next five weeks.
+For the most part, everyone could work independently as long as
+they kept one another in the loop, even if only through cc’d emails.
+Julie would be the liaison to the client, who was fussy and
+occasionally mercurial. That shouldn’t be a problem, Julie thought.
+She had a team of pros.
+    They got to work, and for the first two weeks, everything went
+smoothly. No, better than that: Julie believed the job was going
+superbly. She was thrilled with her good fortune. Her first big
+assignment was not only going to be a smashing success but it was
+on track to be completed ahead of schedule.
+     Halfway into the third week, though, there was a hiccup. The
+client wanted changes to a couple of key components, one element
+scaled back, another reoriented. By themselves, the adjustments
+weren’t difficult, but they affected every other aspect of the project.
+Still, Julie wasn’t fazed. She had her dream team, after all. They
+could easily adjust. She figured she could call a quick meeting,
+explain the changes, and suggest that everyone start working
+together more closely. The extra time required meant the job
+wouldn’t come in ahead of schedule, but Julie knew that they could
+still make the deadline.
+     Except the meeting did not go as she expected.
+     To her genuine surprise, a few of the team members were
+extremely upset. They refused to believe that what they had
+produced was not right. They were the best in the business—they
+knew what right looked like. Perhaps, they suggested, Julie should
+tell the client that the changes were wrong.
+     “No,” Julie told them. She was shaken, off balance, but firm. “The
+customer is always right, and it’s our job to adjust.”
+     Two people scoffed at her. One waved his hand dismissively.
+Then the blaming started. The client must be unhappy because the
+marketing person was incompetent, someone said. No, legal screwed
+up, someone else said. The graphics are awful, a third person said.
+The meeting spiraled downward, voices rising, fingers pointing
+around the table.
+     The situation only got worse after that. Over the next few weeks,
+Julie found herself in constant damage-control mode—massaging
+hurt egos, demanding extra work, and acting as middleman between
+colleagues who refused to speak to each other. Even the client
+became agitated, since hiding the tension was impossible. The
+deadline came and went. It was only after dismissing a few members
+and taking on a bunch of the work herself that Julie was able to limp
+the project across the finish line.
+   She was upset, disappointed, and flabbergasted. How could this
+have happened? She had assembled the most capable team anyone
+had ever seen. How could it have gone so badly?
+
+                                  —
+
+I MET JULIE ABOUT six months later, at a conference where I’d given a
+talk about high-performing teams. She had been able to recover
+professionally, and she’d gotten over the emotions of the ordeal. But
+she still had those unanswered questions. She pulled me aside after
+my talk and asked me where she’d gone wrong.
+    The answer was simple. “When you assembled your team,” I told
+her, “you were looking at the wrong things.”
+    In her quest to collect the “best” people, Julie focused on skills.
+But as I’ve already described, skills only tell us how well someone can
+do a specific thing—sell widgets, draft documents, or come up with
+marketing slogans. And that’s not enough when you’re assembling a
+team that has to function as a unit. If you were to take the best parts
+from each automobile on the market and mash them together, would
+you have the world’s best automobile? Of course not. You wouldn’t
+even have an automobile—because the pieces wouldn’t fit together.
+“A system is never the sum of its parts,” Russell Ackoff, an
+organizational theorist and a pioneer in the field of systems thinking
+and management science, famously said. “It’s the product of their
+interaction.”
+    The same goes for teams. Ideally, a team consists of members
+with complementary and occasionally overlapping skills that work
+toward the required objective. A football team, for example, has a
+quarterback, wide receivers, running backs, linemen, and so on, each
+of whom bring specific skills to the game. As any good coach will tell
+you, though, if the players can’t interact with one another effectively,
+then none of those skills will matter. The team will lose.
+    But let’s not be too hard on Julie. To the extent that she did
+anything wrong, it was only because she did what almost everyone
+else has always done.
+    In the long history of humanity, assessing skills has been the
+most obvious and efficient way for people to see and select talent.
+Many of those skills, in turn, were critical for basic survival, which
+for much of human existence required far more effort than it does
+today. A Paleolithic tribe stalking mastodons almost certainly didn’t
+bother with nuanced personality evaluations when they put together
+a hunting party: They needed men who could run fast and hurl a
+stone-tipped spear with accuracy and force, specific skills that were
+both easy to observe and necessary for putting meat on the fire.
+    As societies evolved, new trades emerged, and as labor became
+more compartmentalized and specialized, so, too, did the necessary
+skills. Skills, remember, are by definition something that can be
+taught, and people most often acquired them through on-the-job
+training—think of a father, the village carpenter, teaching his son
+how to frame huts. The Babylonians and ancient Egyptians
+formalized that practice into apprenticeships, where master
+craftsmen passed their skills to novices. The Code of Hammurabi, in
+fact, required masters to train the next generation, thereby ensuring
+a steady pool of stonemasons and such. By the Middle Ages, a similar
+system spread across Europe, where a person, usually a child, would
+be selected for a certain trade and then study under an artisan for
+many years, typically even living with the master so as to absorb all
+of the relevant skills.
+    With the dawn of the Industrial Revolution, apprenticeships
+became too time-consuming to develop an expanding labor force.
+Factory owners, drawing on English philosopher and physician John
+Locke’s theories on training, put workers into classrooms. Built
+within the walls of the factories, they were designed to teach large
+numbers of people how to operate complicated machinery in a fast
+and efficient, especially cost-efficient, manner.
+    Regardless of how skills were transferred from teacher to student,
+they have always been the primary metric by which performance is
+defined and measured. That’s perfectly rational and, in most cases,
+entirely sufficient. Hunters needed spear-throwers and mills needed
+machinists, and whether one had a higher degree of resilience
+(Chapter Seven) or self-efficacy (Chapter Twelve) was largely
+irrelevant. Focusing on skills makes obvious sense, and so it
+continues today: If you’re hiring a salesman, you look for the person
+with the best numbers; if you need a lawyer, you look for one with a
+winning record. None of this is wrong, which is why people have
+done it that way for centuries.
+
+                                  —
+
+SO WHY DIDN’T IT work for Julie or for the countless other team
+leaders and business people I’ve spoken with?
+    It didn’t work because while skills are perfect for telling us how a
+person will behave in a predictable, known environment, even if it’s
+complicated, they can’t tell us how people will react in unpredictable
+and complex situations. And human interaction, by its nature, is
+inherently complex.
+    Complex is not the same as complicated. Consider a Formula One
+(F1) race car, a precisely engineered machine made up of more than
+twenty-five thousand different parts. All of them—the engine (which
+has six thousand parts all by itself), transmission, steering column,
+exhaust, and so on—work together toward one goal: speed. The
+intricate interplay among those thousands of pieces is a complicated
+system. But while complicated systems are not simple, they are
+predictable. They are governed by known rules. A forty-five-degree
+turn at a certain speed will reduce friction between the tires and the
+ground by a certain percentage. Performance levels and tolerances
+are calibrated to decimal points, and pit crews, coaches, and drivers
+all know the data as well as the average person knows how to find his
+way around his own home. If the complicated F1 system encounters
+situations outside of those tolerances, the results are also
+predictable: The car will break down or crash. It takes a massive
+amount of skill to drive an F1 but, again, skills can be learned,
+practiced, and mastered by almost anyone with the will and
+determination. In a predictable system or environment, no matter
+how complicated, what worked before will work again. Therefore,
+our skills can always get us through—and they can get better over
+time.
+    Now consider the human body, also precisely engineered though
+made from many millions of parts, as opposed to mere thousands.
+Unlike an F1, however, the way a body will behave in different
+environments is not fully predictable. That makes the human body a
+complex system—it will react and adapt to different environments,
+often in ways that can’t be known beforehand. While there are
+certainly known limits to the human system—if you jump into a
+volcano you will die—there are countless examples of the human
+body pushing beyond perceived boundaries in order to adjust and
+survive. Like deep-sea diver Chris Lemons, who in 2012 was under
+three hundred feet of water at the bottom of the North Sea when his
+umbilical cord—the lifeline that provides air, communication, and
+heat—was accidentally severed. Lemons had only five minutes of air
+in his reserve bottle, and it took his teammates more than thirty
+minutes to find him. Unconscious and unresponsive when he was
+dragged into the diving bell, Lemons suddenly came back after two
+breaths of mouth-to-mouth resuscitation—and was fully recovered
+within hours. Theories for his survival range from the nearly freezing
+water slowing his system to the fact that his cells were
+supersaturated with oxygen. Whatever the reason, his body behaved
+unpredictably, in this case to his great benefit. We also know that
+different human systems will react differently to the same stimulus:
+A medication that helps one patient might be ineffective in another;
+a temperature that’s insufferably cold to some people will be
+perfectly tolerable to others; caffeine will keep some people up all
+night while others can have two cups of coffee before bed and sleep
+like a baby. Finally, we know that in certain cases the human body
+can even be hacked to adapt to toxic environments. In antiquity, a
+storied method known as Antidotum Mithridatium was named after
+the ruthless king Mithridates VI. According to legend, Mithridates
+was so fearful of being assassinated by poison that he regularly
+ingested sublethal doses of various toxins. His immunities became so
+robust, the story goes, that when he later decided to commit suicide
+via poison, he was unable to. Whether we believe that or not, the
+science behind the legend is called hormesis, and it’s the same way
+that some modern vaccines work. Small doses of smallpox, flu, or
+even some allergens are introduced in order for the immune system
+to adjust and build up a tolerance. It’s a wonderful example of the
+complex human system—one that reacts and adapts.
+     The complexity of our bodies notwithstanding, humans prefer
+predictability. Our brains are wired to make sense of the world
+through repeat experience. Picture yourself sitting in a restaurant.
+You see the waiter approaching. Sight is only one of the senses taking
+in information for your brain to process—you can also hear busboys
+clearing tables and feel the seat beneath you and smell bacon on the
+grill. Your brain is routing all that incoming information to the
+hippocampus, which is basically an immense catalog of everything
+we’ve seen, heard, touched, tasted, smelled, and otherwise
+experienced before. New data is compared to the old files, a sifting
+process that happens in milliseconds. Our brain does the calculus to
+recognize the environment, then looks to apply a known skill or
+behavior. Based on all of that, you can expect the waiter to bring a
+pitcher of water and pour you a glass, for which you will thank him
+before taking a sip. The situation is familiar, and therefore generally
+predictable. You might spill your water, but your brain probably has
+a file for that, too.
+     But not every environment is familiar. All of us will face periods
+of stress and uncertainty. At times, events will momentarily override
+our ability to make sense of them and short-circuit our rational
+decision-making process.
+     Picture yourself back in that same restaurant, only this time the
+waiter is running toward you, almost maniacally. He’s not carrying a
+pitcher of water but a giant inflatable beach ball. You’ve never been
+in this situation, and there’s nothing in your hippocampus from
+which your brain can draw clues. Your stress level increases and your
+autonomic nervous system begins to heat up. Your brain is sending
+signals to the amygdala, tickling the fight-or-flight response. You
+need to figure out how to respond. In this uncertainty, your brain
+doesn’t know which skills to apply. You fall back on those traits that
+are inherent to you, and therefore automatic. You’re now running on
+attributes.
+    That’s an acute version of what happened to Julie’s dream team.
+The client asking for changes was the waiter with the beach ball.
+Julie knew exactly how her team would perform when things were
+predictable. But Julie had no idea how those same people would
+function when the plan went out the window and the job went
+sideways. She didn’t know how some of the top talent at her
+company would respond when their work was questioned, even
+mildly; she didn’t know how highly skilled colleagues would turn on
+one another at the first hint of trouble. She didn’t know any of that
+because she took no account of the inherent attributes underlying
+each person’s impressive skills.
+
+                                  —
+
+THE MILITARY HAS A saying: “Train for certainty, educate for
+uncertainty.” That implies, correctly, that training and education are
+two entirely different things. Yet they get conflated all the time, in
+much the same way that skills and attributes get jumbled together.
+Training is about learning and practicing specific skills; education is
+about broadening knowledge, developing beliefs and values, gaining
+experience. It’s not a subtle difference. Imagine how it would sound
+if someone told you, “I’m going to educate my dog today.” That
+phrase wouldn’t compute because we don’t educate dogs—we train
+them. We teach Rover to sit and stay and roll over. We are not
+looking for him to deeply understand the various environments and
+situations in which we might ask him to do those things.
+    But that is the reason people educate themselves: All of us learn
+about our environment in order to more effectively function within
+it. For the purposes of this discussion, that’s all that an education
+means. It does not require advanced degrees or even elementary
+school (which is a fairly recent invention anyway). Think of a toddler
+stuffing Play-Doh in his mouth and tugging the cat’s tail—he’s
+discovering that Play-Doh tastes terrible and the cat makes a scary
+hissing sound. He is being educated.
+    People do this instinctively. We’re naturally curious animals,
+constantly exploring the world around us. From man’s earliest days,
+education has been necessary for survival. Wander too close to a
+flame and you’d learn that fire was hot; get sick from a certain berry
+and you’d learn not to pick from that bush. Threats—animal, human,
+and environmental—lurked everywhere. Social relationships, the
+ability to get along with people in order to build groups and tribes,
+were paramount. Survival favored those who could figure these
+things out, which required qualities such as cunning, creativity,
+social intelligence, and resilience. Those are attributes, not skills, and
+those attributes are teased out and developed through education.
+    Let’s go back to that Formula One car. Even though driving that
+complicated system is predictable, racing such a powerful car at the
+peak of its capabilities takes more than just skill. Usually, a
+successful F1 driver will start with kart racing, then progress through
+Formula Ford racing, GP3, Formula Three, and GP2 before finally
+graduating to the F1. Those are higher and higher categories of
+racing in faster and more powerful cars, which means a driver is
+repeatedly throwing himself into different environments, learning
+the subtleties of different tracks and conditions and performance
+limits. That process takes approximately twelve to fifteen years, and
+during that time the best drivers will also work the pits, hang out in
+the garages, and read up on the history of the sport. Additionally,
+drivers will often find schools that teach driving in foul weather and
+on bad roads or no roads.
+    An F1 driver will never race his car in the snow, so why bother?
+Because by practicing in diverse and uncertain environments, he is
+exercising attributes—humility, situational awareness, self-efficacy—
+that he needs to race at the F1 level. The more complete his
+understanding of cars—of the mechanics, the physics, the known
+variations and potential variables—the more successfully he can
+develop his talent as a racer. This idea applies to everyone.
+Education, accumulated through diverse experiences, loads up our
+hippocampus with data to draw upon later. Just as important, it
+forces us to lean on our attributes as we seek to make sense of and
+understand new situations.
+    Following that principle, it’s very possible that a woman who
+backpacked through Asia and dug wells for villagers in Africa might
+be a more talented HR rep than a guy who worked at a major
+consulting firm for ten years. Talent, as we now know, is not just
+skill. It’s a dynamic synchronization of attributes and skills. Talent is
+developed through both training and education.
+    The problem, though, is that true education is hard, whereas
+myopic, focused training is much easier. The more that we can stay
+in a predictable environment, however complicated, the more
+comfortable we humans tend to be. We like predictability, and our
+skills improve as they become routine. Realistically, not many people
+have the opportunity to backpack through Asia for the life
+experience. And even if they did, they might not want to. The hard
+truth is that education takes more than time and effort—it often
+involves a willingness to dive into uncertainty.
+
+                                   —
+
+EVEN IF JULIE HAD known to search out attributes among the members
+of her dream team, she still would have faced a problem: How was
+she supposed to identify them in other people? Just as important—
+for Julie, for you, for all of us—how do we assess our own attributes,
+more fully develop the ones we have, or work on the ones we might
+not?
+    Admittedly, this is not an especially easy task. When life is calm
+and predictable—which most people prefer and indeed strive to
+achieve—attributes tend to be camouflaged, muddled together, and
+muted. You might notice that one person is an introvert and that
+another has a quick temper, but characteristics such as those only
+hint at underlying attributes. To more fully see them generally
+requires stress and uncertainty, and there is a direct correlation
+between the intensity of that stress and how purely attributes are
+displayed. Being lost in a foreign city with no money and unable to
+speak the language will expose far more attributes than getting
+confused in the aisles of an Ikea store.
+    The task is even more difficult because people are infinitely
+variable. Every person has a unique combination of attributes that
+will play off one another in different ways. My patience, for example,
+might positively affect my situational awareness. It might also
+negatively affect my decisiveness. Moreover, stress is subjective.
+Heights make me uncomfortable, but put me underwater at night,
+floating in the dark with unseen sea life teeming around me, and I’m
+incredibly relaxed. For someone else (most people, I imagine), that
+same environment would be wildly stressful.
+    What this all means is that when we try to assess or develop
+attributes, the environment matters. There is no universal template,
+no generic set of questions or role-playing scenarios. Creating
+conditions of extreme stress is often impractical, if not abusive, and
+possibly illegal. Julie could not have realistically or ethically
+auditioned team members by dumping them into the ocean at
+midnight. Then there’s the question of relevance. Night diving will
+bring out attributes that suggest how well one will function as a Navy
+SEAL, but it’s less clear how those same attributes would apply in,
+say, the business world. (They could be completely relevant but not
+obviously so.)
+    As you read on into the details of various attributes, you’ll find
+some examples of different environments, situations, and scenarios
+to help you generate ideas. That said, you’ll have to think about them
+in the context of your own performance—in your personal life, in
+business, with your team. Because performance, after all, is also
+subjective. Which begs the final question: How do we know what
+high performance actually looks like?
+
+                                  —
+
+ONE OF THE THINGS people most often ask me about is peak
+performance. Individuals, teams, and businesses all want to figure
+out ways to perform at their absolute best. That’s an excellent goal,
+but it’s important to remember that peak performance is just that—a
+peak, an apex from which there is nowhere to go but down. Peak
+performance is also often conditional. It typically requires a
+predictable and familiar environment, much like the Formula One
+car needs a flat, dry track. It requires training, discipline, and
+preparation. A professional football player will design his entire
+week’s schedule so that he can peak for three hours on Sunday.
+    I have always been fascinated by something different. When I was
+working with some of the most high-performing people on the
+planet, none of us defined ourselves as peak performers. We were all
+optimal performers. Optimal performance is about doing the very
+best that you can in the moment—whatever that moment might be.
+When I was lying in the frigid surf during my own SEAL Hell Week—
+an exercise called “surf torture” for a reason—there definitely was
+nothing “peak” about my performance. I was doing the best I could,
+which was to not quit. It was dirty, cold, uncertain, and dark. None of
+us shivering in the waves knew how long we would be there or what
+was coming next. None of us had trained in any specific skills to get
+us through surf torture, and I’m not sure there are any that would
+have helped. Many of the guys around us gave up. But those of us
+who didn’t were simply leaning on the attributes we had brought to
+the game.
+    For me, lying in the surf, one of the main attributes I relied on
+was perseverance. That is part of who I am at my core. Most days, it’s
+not crucial; you don’t need a substantial amount of perseverance
+when everything is going according to plan. But with a frigid ocean
+washing over me for what seemed like hours, choking on salt water,
+shivering until my joints ached? Yeah, perseverance came in pretty
+handy.
+    That is optimal performance, the ability to do the best you can in
+any environment. Sometimes the best is your peak, and sometimes
+your best is just surviving. But always underlying that performance
+are those inherent attributes.
+    The primary question, then, is how much of each attribute do you
+have? You, your team, even your organization? Which ones do you
+have but don’t know about yet? And which ones are you looking to
+develop?
+    This book can’t answer those questions for you—every person,
+every team, is unique. Rather, it’s designed to arm you with the
+ability to answer those questions for yourself.
+    The chapters that follow don’t include all of the attributes we
+identified in our selection-and-training course. Not all of them would
+be relevant to anyone else: SEALs are a unique culture with a specific
+mission and, accordingly, a very specific set of attributes. A
+comprehensive list of attributes might look different for a
+businessperson, an athlete, a surgeon, or a comedian. But the
+twenty-five in this book are an indispensable foundation for any list.
+    The ones that follow are grouped into five categories: grit, mental
+acuity, drive, leadership, and teamability. That does not mean that
+any particular attribute is relevant in only one context. For instance,
+empathy and accountability are not reserved exclusively for those in
+positions of leadership, and open-mindedness certainly is useful
+regardless of whether one is especially driven. Rather, the attributes
+are organized on the page in a way similar to how they tend to cluster
+in real life. People we think of as gritty, for example, generally have
+healthy amounts of the four attributes in that category. But, again,
+this is simply an organizing tool—it is entirely possible to have a
+sizable amount of courage yet not have a notable amount of grit.
+    Very few of us can have a high degree of all of the attributes on
+this list, or any list. That should not be the goal. In any high-
+functioning team, there is always a fluid mixture of attributes.
+Members of high-performing teams understand their strengths and
+weaknesses, and that allows them to mesh effectively; like the teeth
+of a zipper, they’re much more effective when they work together. An
+understanding of what you and your team possess will allow you to
+find the gaps—and then create processes to help you fill them.
+    Identifying all of the attributes you or your team need is a
+subjective task and you may discover there are some you need that
+aren’t mentioned. But the twenty-five in this book are a very healthy
+start for any list. They are the most common and the most applicable
+to the broadest spectrum of optimal performance. Understanding
+what they are and which ones you or your team possess will
+illuminate internal strengths and weaknesses and will provide
+answers on how you can perform even better—in any situation.
+                    THE GRIT ATTRIBUTES
+
+“You Navy SEALs probably have more grit than anyone on the
+planet.”
+     I used to hear that fairly often when I was in the military. It felt
+good, too. What badass special-warfare operator wouldn’t want to be
+gritty? What’s the alternative? To be soft? Delicate? To be lazy and
+dainty and afraid of getting dirty and working hard? SEALs aren’t
+any of those things. Hell Week alone is like a grit factory, vulcanizing
+men into hard, durable warriors. SEALs are the ultimate optimal
+performers, so to be one of them, I was sure, clearly required an
+extraordinary and inexhaustible supply of grit.
+     Now I know there’s more to it.
+     Don’t misunderstand: SEALs are definitely gritty. But so are
+many other people. And everyone has the potential to develop
+grittiness.
+     When I started trying to figure out why some guys made it
+through training and others didn’t—that is, when I started digging
+into attributes—I had to reconsider what a word like grit really
+meant. What I realized is that grit is not an attribute at all, because
+it’s not one thing. It’s the result of several attributes, blended and
+catalyzed. It’s the loaf of bread that comes out of the oven after the
+ingredients have been mixed and baked.
+     The more I dug into grit, the more obvious this became. It was
+also clear that this amalgam of attributes is indispensable. Optimal
+performers need grit, and grit is not a singular trait. It’s about
+carrying on and pushing through, sometimes only in tiny increments,
+no matter how difficult or miserable the challenge.
+     Others have examined grit in great detail. Psychologist Angela
+Duckworth, for instance, in 2016 wrote a brilliant book on the
+subject, Grit: The Power of Passion and Perseverance. In the SEAL
+environment, though, I deconstructed grit into four component
+attributes: courage, perseverance, adaptability, and resilience. No
+one can make it through BUD/S without fairly high levels of all four.
+    But life also requires all four. Everyone will face terrible
+challenges—a bad diagnosis, a layoff, an economic downturn, the
+death of a loved one, a global pandemic like COVID-19—and those
+with more grit will be better able to push through them. Yet it’s not
+only in crises that these attributes matter. Every day can bring
+frustration,    aggravation,      disruption, and   disappointment.
+Sometimes, just the grind of getting through the week will require
+you to call up a reserve of grit.
+    And you have it. You have some amount of courage, of
+perseverance, of adaptability, of resilience, which means you also
+have grit. You know you do, because you’ve relied on it before.
+    Maybe you don’t have as much as you’d like right now, but that’s
+okay. With enough effort, each of these four attributes can be
+developed. You can be as gritty as you want to be.

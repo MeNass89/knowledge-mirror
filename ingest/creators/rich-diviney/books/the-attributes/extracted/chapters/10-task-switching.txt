@@ -1,0 +1,192 @@
+# Chapter 10 — The Multitasking Myth (Task Switching)
+
+CHAPTER TEN
+
+
+
+                THE MULTITASKING MYTH
+
+   Task Switching: The ability to shift focus among tasks or
+   contexts
+
+
+M OST PEOPLE BELIEVE THEY can multitask. Most people, in fact,
+believe they’re very good at it. In one famous study from the
+University of Utah, a statistically absurd but remarkably confident 70
+percent of participants thought they were above average in their
+ability to do multiple things at once.
+    They weren’t, and you aren’t, either. When people try to do
+several things at once, almost everyone—a full 98 percent, according
+to that Utah study—gets worse at each individual task. And another
+study, at Stanford, found that people who habitually multitask
+actually do more poorly over time. In other words, the more you
+practice texting and driving, the more of a menace you are on the
+road.
+    The idea that anyone can talk on the phone, answer emails, tidy
+their workspace, and think through the kids’ after-school schedule
+all at once is enticing, but it’s also cognitively impossible. The
+conscious mind simply isn’t set up to focus on multiple things at the
+same time. Even that tiny minority in the Utah study, the 2 percent
+who didn’t get worse or even improved—David Strayer, the cognitive
+neuroscientist who led the study, calls them “supertaskers”—weren’t
+truly multitasking. They were task switching at an exceptionally
+rapid and efficient rate.
+    You almost certainly aren’t, and will never be, a supertasker.
+(They appear to have a different neural architecture than the
+population at large.) But all of us task switch. As we discussed in
+compartmentalization, the brain is constantly loading information
+into the inferior temporal cortex. That means that even when we’re
+focused on one thing, our brain is updating scripts for the next thing.
+As long as we’re not in a state of deep stress, as long as we’re calm
+and alert, we’re cognitively prepared to shift priorities. How
+effectively and quickly we do that is a measure of task switching.
+
+                                  —
+
+THERE ARE TWO WAYS that we task switch.
+    The first is when we switch focus inside the same context. When
+you are driving a car, for instance, one moment you are focused on
+pressing the accelerator, the next on checking your mirrors or using
+your turn signal, then on pressing the brake. Each of those is a task,
+and you can switch from one to the other seemingly without thinking
+because your brain is running a compartmentalization loop for you:
+rapidly taking in information, assessing relevance, prioritizing, and
+focusing—and doing it over and over. The script is being
+continuously updated within the context of driving.
+    The other way that we task switch is when we need to hop
+between contexts. This also happens repeatedly. When you get out of
+your car and are walking across the parking lot, that’s a new context.
+Enter an office building, and that’s another new context. To you, that
+might all be part of your routine commute, but to your brain each of
+those steps is a new context. The reason there’s no cognitive
+challenge involved—that is, the reason you don’t have to consciously
+think about it—is because the scripts and patterns and categories are
+familiar.
+    When you walk into a Target store, you know what to expect and
+so the hop to a new context is easy. But what if you walked into that
+Target and saw an Olympic-size swimming pool swarming with
+teenagers in the middle of a swim meet? You’d need to take a pause
+because the pattern for Target stored in your brain doesn’t match
+what you’re seeing.
+    Unexpected hops into contexts that we’re not prepared for and to
+which we can’t apply previous templates are where uncertainty
+comes from. This is you in that Chinese village after the bus drove
+away. You were in a lovely context, taking in a view and relaxing.
+Then suddenly you’re shoved into a new and utterly unfamiliar
+context, and there is nothing in your memory banks to draw on. You
+have not effectively switched tasks. You’re probably beginning to
+spiral into a deep stress, which has a negative effect on task
+switching, compartmentalization, and situational awareness (your
+lack of which got you into this jam to begin with). The stress
+response is designed to limit, if not shut down, any functions that
+don’t focus on the perceived threat. This is by evolutionary design: In
+a crisis that might be immediately lethal—getting chased by a bear,
+for instance—you want all of your physical and mental resources
+concentrated on surviving. Getting stranded in a Chinese village
+won’t kill you, but your physiological stress response isn’t calibrated
+finely enough to recognize the difference.
+    It’s quite a conundrum. In a situation where you most need
+mental clarity, it comes the least easily. That’s why your attributes,
+the innate levels of task switching and such that are wired into you,
+matter. They will take over when your conscious mind is
+overwhelmed.
+    Think back to the spring of 2020, when the novel coronavirus
+pandemic forced hundreds of millions of people to stay home. Most
+of us had to exercise our task switching in new and difficult ways. We
+needed those new scripts to be written.
+    For example, I was writing this book. Every day I went to a small
+office that I rented and my wife went to work selling real estate. Our
+boys were in school from just after breakfast until late in the
+afternoon. We spent evenings together as a family. The next
+morning, we’d start over. It was a nice routine, comfortable without
+being monotonous.
+    But then all of those contexts were mushed together. In my office,
+I could switch quickly from writing to answering questions from my
+editor to researching neuroscience. My brain is used to those things
+happening in that context. At school, the boys could easily switch
+from algebra to social studies to English. But suddenly we were doing
+all of those things at home.
+     Suddenly, there was a swimming pool in Target.
+     All of our mental-acuity attributes got a workout, but especially
+task switching. I would be editing a chapter and then switch to
+helping with advanced algebra. A business call would interrupt
+algebra, and I’d have to pull out of that to make lunch for the boys.
+I’d switch back to writing and then switch to walking the dog.
+     You might have gone through something similar, and you might
+remember feeling a little foggy, maybe tired, possibly overwhelmed.
+It’s not that any of those specific tasks is difficult—it’s that switching
+among them in unfamiliar contexts was more difficult than you
+probably realized.
+     My wife had an easier time because she’d had more practice.
+She’d been home with two young boys when I was deployed for
+months at a time, and that’s a crash course in task switching. Every
+parent who’s been home with multiple kids can probably relate: One
+child is hungry, the other needs help in the bathroom, that mess in
+the bedroom still hasn’t been picked up, and do I really have to make
+dinner again? It’s impossible to focus on any one thing for too long.
+The exhaustion from tending to small kids often comes less from the
+physical activity than from the cognitive load that only stops when
+you sleep. That’s assuming you get to sleep.
+     Task switching requires energy and, from a neurological
+standpoint, a lot of it.
+
+                                   —
+
+MOST CONTEXT SHIFTING IS not disruptive. Moving from one to
+another to yet another is a normal part of any day. All of us move
+from one discrete task to the next, cognitively speaking, hundreds of
+times a day. How easily we can do so depends, in part, on how much
+top-down control we have, or, put another way, how readily the
+forebrain takes charge. We’ll get into the way the limbic system and
+forebrain interact when we discuss empathy (Chapter Seventeen); for
+now, just know that if you are predisposed to have more top-down
+control, you will task switch more easily.
+    Regardless of where we sit on the scale, we can make intentional
+choices to switch tasks and focus. It’s just hard. One problem is that
+most of us don’t realize that we are debilitating our performance by
+deliberately shifting context more often than we should—and usually
+for no good reason. And yes, this is the part where we discuss the
+scourge of mobile phones.
+    Smartphones have no doubt enhanced our ability to
+communicate and, in some ways, the quality of our lives. But there
+are a lot of cons that come with those pros, including unnecessary
+context switching. Your phone is a massive collection of contexts.
+The Instagram posts, the Amazon shopping, the game app, the text
+threads. Your brain has scripts and patterns for all of those contexts,
+which is fine in isolation. But they rarely are isolated. You’ll be in a
+real-world context—an important conversation with a friend or a
+meeting at work—and you’ll hear that ping or buzz. Even if you think
+you’re choosing to ignore it, your brain isn’t.
+    Those alerts jar you out of your current context. And not gently,
+either. Neurologically, it’s like being teleported from a bookstore to a
+soccer field. Your brain has to expend energy refreshing its
+understanding of the new context. Sure, we are designed to be able to
+do that—task switching is an attribute, after all—but your attention
+isn’t fully engaged where it needs to be. You’ve hopped out. In fact,
+research shows that when we shift out of our current context by
+immediately attending to our little devices, it takes an average of
+twenty minutes to fully refocus on the task at hand.
+    It’s not only technology—emotion also inhibits our ability to
+effectively task switch (or compartmentalize or be situationally
+aware, too). If you are upset or excited about something that
+previously happened, your brain is still running that script, which
+makes it difficult to fully indulge the script for the present moment.
+This isn’t complicated: When you’re upset, it’s hard to focus. The
+ability to let go of past emotional states, to remain calm and alert,
+really does matter.
+    Task switching can be developed, though not as easily as
+compartmentalization or situational awareness. Getting better at it
+just requires making deliberate decisions.
+    First, figure out where you fall on the scale. Do you tend to start a
+bunch of different things but not really finish any of them? You
+might be a little high on the task-switching attribute (folks with
+ADHD are definitely on the far end of this scale). Or do you more
+often focus intensely on one project at the expense of other
+obligations? That suggests you’re a bit low.
+    In either instance, you’ll need to make conscious, intentional
+decisions to help calibrate your task switching. If you suspect you’re
+on the high end, concentrate on completing the task at hand; if
+you’re low, force yourself to disengage and move to something else.
+As with most attributes, though, don’t expect a dramatic shift one
+way or the other. The key is to be aware of and understand your
+personal level so you adjust your behavior accordingly.

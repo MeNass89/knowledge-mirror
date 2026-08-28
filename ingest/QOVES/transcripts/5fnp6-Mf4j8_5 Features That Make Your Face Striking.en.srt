@@ -1,0 +1,3745 @@
+1
+00:00:02,679 --> 00:00:04,349
+
+so take these faces for example would
+
+2
+00:00:04,349 --> 00:00:04,359
+so take these faces for example would
+ 
+
+3
+00:00:04,359 --> 00:00:06,550
+so take these faces for example would
+you remember them if you pass them in
+
+4
+00:00:06,550 --> 00:00:06,560
+you remember them if you pass them in
+ 
+
+5
+00:00:06,560 --> 00:00:08,430
+you remember them if you pass them in
+the street these faces are composits of
+
+6
+00:00:08,430 --> 00:00:08,440
+the street these faces are composits of
+ 
+
+7
+00:00:08,440 --> 00:00:10,150
+the street these faces are composits of
+people from Individual countries
+
+8
+00:00:10,150 --> 00:00:10,160
+people from Individual countries
+ 
+
+9
+00:00:10,160 --> 00:00:11,950
+people from Individual countries
+designed to create an image of the
+
+10
+00:00:11,950 --> 00:00:11,960
+designed to create an image of the
+ 
+
+11
+00:00:11,960 --> 00:00:14,030
+designed to create an image of the
+average face from each specific region
+
+12
+00:00:14,030 --> 00:00:14,040
+average face from each specific region
+ 
+
+13
+00:00:14,040 --> 00:00:15,110
+average face from each specific region
+and you probably notice that all of
+
+14
+00:00:15,110 --> 00:00:15,120
+and you probably notice that all of
+ 
+
+15
+00:00:15,120 --> 00:00:16,990
+and you probably notice that all of
+these faces are attractive but none of
+
+16
+00:00:16,990 --> 00:00:17,000
+these faces are attractive but none of
+ 
+
+17
+00:00:17,000 --> 00:00:19,590
+these faces are attractive but none of
+them are particularly memorable as we've
+
+18
+00:00:19,590 --> 00:00:19,600
+them are particularly memorable as we've
+ 
+
+19
+00:00:19,600 --> 00:00:21,269
+them are particularly memorable as we've
+discussed on the channel before humans
+
+20
+00:00:21,269 --> 00:00:21,279
+discussed on the channel before humans
+ 
+
+21
+00:00:21,279 --> 00:00:23,990
+discussed on the channel before humans
+display a preference for coin affilia or
+
+22
+00:00:23,990 --> 00:00:24,000
+display a preference for coin affilia or
+ 
+
+23
+00:00:24,000 --> 00:00:26,349
+display a preference for coin affilia or
+averaged faces meaning that those faces
+
+24
+00:00:26,349 --> 00:00:26,359
+averaged faces meaning that those faces
+ 
+
+25
+00:00:26,359 --> 00:00:28,029
+averaged faces meaning that those faces
+that are closest to the average of a
+
+26
+00:00:28,029 --> 00:00:28,039
+that are closest to the average of a
+ 
+
+27
+00:00:28,039 --> 00:00:30,230
+that are closest to the average of a
+composite from say a population like the
+
+28
+00:00:30,230 --> 00:00:30,240
+composite from say a population like the
+ 
+
+29
+00:00:30,240 --> 00:00:31,830
+composite from say a population like the
+images here are considered more
+
+30
+00:00:31,830 --> 00:00:31,840
+images here are considered more
+ 
+
+31
+00:00:31,840 --> 00:00:33,950
+images here are considered more
+attractive while a heavily average face
+
+32
+00:00:33,950 --> 00:00:33,960
+attractive while a heavily average face
+ 
+
+33
+00:00:33,960 --> 00:00:35,470
+attractive while a heavily average face
+is pleasing to the eye it's not
+
+34
+00:00:35,470 --> 00:00:35,480
+is pleasing to the eye it's not
+ 
+
+35
+00:00:35,480 --> 00:00:37,470
+is pleasing to the eye it's not
+necessarily an exceptionally beautiful
+
+36
+00:00:37,470 --> 00:00:37,480
+necessarily an exceptionally beautiful
+ 
+
+37
+00:00:37,480 --> 00:00:39,790
+necessarily an exceptionally beautiful
+or striking or memorable face and we
+
+38
+00:00:39,790 --> 00:00:39,800
+or striking or memorable face and we
+ 
+
+39
+00:00:39,800 --> 00:00:41,950
+or striking or memorable face and we
+call this the blank canvas effect where
+
+40
+00:00:41,950 --> 00:00:41,960
+call this the blank canvas effect where
+ 
+
+41
+00:00:41,960 --> 00:00:43,709
+call this the blank canvas effect where
+a blank canvas is free from
+
+42
+00:00:43,709 --> 00:00:43,719
+a blank canvas is free from
+ 
+
+43
+00:00:43,719 --> 00:00:45,630
+a blank canvas is free from
+imperfections but it's not as
+
+44
+00:00:45,630 --> 00:00:45,640
+imperfections but it's not as
+ 
+
+45
+00:00:45,640 --> 00:00:48,270
+imperfections but it's not as
+interesting as a stunning artwork in
+
+46
+00:00:48,270 --> 00:00:48,280
+interesting as a stunning artwork in
+ 
+
+47
+00:00:48,280 --> 00:00:50,270
+interesting as a stunning artwork in
+fact composits of faces judged to be the
+
+48
+00:00:50,270 --> 00:00:50,280
+fact composits of faces judged to be the
+ 
+
+49
+00:00:50,280 --> 00:00:52,229
+fact composits of faces judged to be the
+most attractive defer significantly
+
+50
+00:00:52,229 --> 00:00:52,239
+most attractive defer significantly
+ 
+
+51
+00:00:52,239 --> 00:00:54,430
+most attractive defer significantly
+compared to composits of average faces
+
+52
+00:00:54,430 --> 00:00:54,440
+compared to composits of average faces
+ 
+
+53
+00:00:54,440 --> 00:00:55,990
+compared to composits of average faces
+facial Harmony is not enough when it
+
+54
+00:00:55,990 --> 00:00:56,000
+facial Harmony is not enough when it
+ 
+
+55
+00:00:56,000 --> 00:00:57,869
+facial Harmony is not enough when it
+comes to the upper echelons of beauty
+
+56
+00:00:57,869 --> 00:00:57,879
+comes to the upper echelons of beauty
+ 
+
+57
+00:00:57,879 --> 00:00:59,630
+comes to the upper echelons of beauty
+and horal notes that the most beautiful
+
+58
+00:00:59,630 --> 00:00:59,640
+and horal notes that the most beautiful
+ 
+
+59
+00:00:59,640 --> 00:01:01,830
+and horal notes that the most beautiful
+face in addition to being both high in
+
+60
+00:01:01,830 --> 00:01:01,840
+face in addition to being both high in
+ 
+
+61
+00:01:01,840 --> 00:01:04,270
+face in addition to being both high in
+Symmetry and averageness also contain a
+
+62
+00:01:04,270 --> 00:01:04,280
+Symmetry and averageness also contain a
+ 
+
+63
+00:01:04,280 --> 00:01:06,630
+Symmetry and averageness also contain a
+few select striking features that sets
+
+64
+00:01:06,630 --> 00:01:06,640
+few select striking features that sets
+ 
+
+65
+00:01:06,640 --> 00:01:08,350
+few select striking features that sets
+them apart from the rest one example is
+
+66
+00:01:08,350 --> 00:01:08,360
+them apart from the rest one example is
+ 
+
+67
+00:01:08,360 --> 00:01:10,190
+them apart from the rest one example is
+the significantly large distance between
+
+68
+00:01:10,190 --> 00:01:10,200
+the significantly large distance between
+ 
+
+69
+00:01:10,200 --> 00:01:12,390
+the significantly large distance between
+Ana Taylor Joy's eyes which contributes
+
+70
+00:01:12,390 --> 00:01:12,400
+Ana Taylor Joy's eyes which contributes
+ 
+
+71
+00:01:12,400 --> 00:01:14,590
+Ana Taylor Joy's eyes which contributes
+to her striking ethereal and Hyper
+
+72
+00:01:14,590 --> 00:01:14,600
+to her striking ethereal and Hyper
+ 
+
+73
+00:01:14,600 --> 00:01:16,390
+to her striking ethereal and Hyper
+feminized look while this adds to her
+
+74
+00:01:16,390 --> 00:01:16,400
+feminized look while this adds to her
+ 
+
+75
+00:01:16,400 --> 00:01:18,190
+feminized look while this adds to her
+attractiveness striking features don't
+
+76
+00:01:18,190 --> 00:01:18,200
+attractiveness striking features don't
+ 
+
+77
+00:01:18,200 --> 00:01:20,270
+attractiveness striking features don't
+always have a positive impact on one's
+
+78
+00:01:20,270 --> 00:01:20,280
+always have a positive impact on one's
+ 
+
+79
+00:01:20,280 --> 00:01:21,870
+always have a positive impact on one's
+looks a characteristic could also be
+
+80
+00:01:21,870 --> 00:01:21,880
+looks a characteristic could also be
+ 
+
+81
+00:01:21,880 --> 00:01:23,550
+looks a characteristic could also be
+more memorable for the wrong reasons
+
+82
+00:01:23,550 --> 00:01:23,560
+more memorable for the wrong reasons
+ 
+
+83
+00:01:23,560 --> 00:01:25,590
+more memorable for the wrong reasons
+namely if it disrupts facial Harmony One
+
+84
+00:01:25,590 --> 00:01:25,600
+namely if it disrupts facial Harmony One
+ 
+
+85
+00:01:25,600 --> 00:01:27,510
+namely if it disrupts facial Harmony One
+such 2014 study found that even
+
+86
+00:01:27,510 --> 00:01:27,520
+such 2014 study found that even
+ 
+
+87
+00:01:27,520 --> 00:01:29,270
+such 2014 study found that even
+unattractive faces are more memorable
+
+88
+00:01:29,270 --> 00:01:29,280
+unattractive faces are more memorable
+ 
+
+89
+00:01:29,280 --> 00:01:31,109
+unattractive faces are more memorable
+than attractive faces but which specific
+
+90
+00:01:31,109 --> 00:01:31,119
+than attractive faces but which specific
+ 
+
+91
+00:01:31,119 --> 00:01:32,910
+than attractive faces but which specific
+features actually makes your face more
+
+92
+00:01:32,910 --> 00:01:32,920
+features actually makes your face more
+ 
+
+93
+00:01:32,920 --> 00:01:34,789
+features actually makes your face more
+memorable For Better or For Worse our
+
+94
+00:01:34,789 --> 00:01:34,799
+memorable For Better or For Worse our
+ 
+
+95
+00:01:34,799 --> 00:01:36,429
+memorable For Better or For Worse our
+team identified five key traits that
+
+96
+00:01:36,429 --> 00:01:36,439
+team identified five key traits that
+ 
+
+97
+00:01:36,439 --> 00:01:38,109
+team identified five key traits that
+makes your face look striking and we're
+
+98
+00:01:38,109 --> 00:01:38,119
+makes your face look striking and we're
+ 
+
+99
+00:01:38,119 --> 00:01:39,670
+makes your face look striking and we're
+going to talk about them in this video
+
+100
+00:01:39,670 --> 00:01:39,680
+going to talk about them in this video
+ 
+
+101
+00:01:39,680 --> 00:01:41,310
+going to talk about them in this video
+see if you have any of them yourself and
+
+102
+00:01:41,310 --> 00:01:41,320
+see if you have any of them yourself and
+ 
+
+103
+00:01:41,320 --> 00:01:43,069
+see if you have any of them yourself and
+try to recall how many people you've
+
+104
+00:01:43,069 --> 00:01:43,079
+try to recall how many people you've
+ 
+
+105
+00:01:43,079 --> 00:01:45,230
+try to recall how many people you've
+actually met with these traits and if
+
+106
+00:01:45,230 --> 00:01:45,240
+actually met with these traits and if
+ 
+
+107
+00:01:45,240 --> 00:01:46,590
+actually met with these traits and if
+you actually remember them or not a
+
+108
+00:01:46,590 --> 00:01:46,600
+you actually remember them or not a
+ 
+
+109
+00:01:46,600 --> 00:01:48,469
+you actually remember them or not a
+highly exaggerated can or tilt which is
+
+110
+00:01:48,469 --> 00:01:48,479
+highly exaggerated can or tilt which is
+ 
+
+111
+00:01:48,479 --> 00:01:49,950
+highly exaggerated can or tilt which is
+the degree of tilt between the two
+
+112
+00:01:49,950 --> 00:01:49,960
+the degree of tilt between the two
+ 
+
+113
+00:01:49,960 --> 00:01:52,030
+the degree of tilt between the two
+corners of the eye is a rare trait that
+
+114
+00:01:52,030 --> 00:01:52,040
+corners of the eye is a rare trait that
+ 
+
+115
+00:01:52,040 --> 00:01:53,990
+corners of the eye is a rare trait that
+can make your face appear striking even
+
+116
+00:01:53,990 --> 00:01:54,000
+can make your face appear striking even
+ 
+
+117
+00:01:54,000 --> 00:01:55,910
+can make your face appear striking even
+just slightly accentuating the medial C
+
+118
+00:01:55,910 --> 00:01:55,920
+just slightly accentuating the medial C
+ 
+
+119
+00:01:55,920 --> 00:01:58,389
+just slightly accentuating the medial C
+or tilt results in 93% higher ratings of
+
+120
+00:01:58,389 --> 00:01:58,399
+or tilt results in 93% higher ratings of
+ 
+
+121
+00:01:58,399 --> 00:02:00,069
+or tilt results in 93% higher ratings of
+attractiveness according to research by
+
+122
+00:02:00,069 --> 00:02:00,079
+attractiveness according to research by
+ 
+
+123
+00:02:00,079 --> 00:02:01,910
+attractiveness according to research by
+gu to tell while while dramatically
+
+124
+00:02:01,910 --> 00:02:01,920
+gu to tell while while dramatically
+ 
+
+125
+00:02:01,920 --> 00:02:03,630
+gu to tell while while dramatically
+exaggerated cander tilts can have a
+
+126
+00:02:03,630 --> 00:02:03,640
+exaggerated cander tilts can have a
+ 
+
+127
+00:02:03,640 --> 00:02:05,749
+exaggerated cander tilts can have a
+substantial impact on beauty the authors
+
+128
+00:02:05,749 --> 00:02:05,759
+substantial impact on beauty the authors
+ 
+
+129
+00:02:05,759 --> 00:02:07,590
+substantial impact on beauty the authors
+of this study propose that a striking up
+
+130
+00:02:07,590 --> 00:02:07,600
+of this study propose that a striking up
+ 
+
+131
+00:02:07,600 --> 00:02:09,430
+of this study propose that a striking up
+with till is responsible for celebrities
+
+132
+00:02:09,430 --> 00:02:09,440
+with till is responsible for celebrities
+ 
+
+133
+00:02:09,440 --> 00:02:11,710
+with till is responsible for celebrities
+like Jennifer Connelly and CLA Fan's
+
+134
+00:02:11,710 --> 00:02:11,720
+like Jennifer Connelly and CLA Fan's
+ 
+
+135
+00:02:11,720 --> 00:02:13,750
+like Jennifer Connelly and CLA Fan's
+exceptional Beauty whose faces otherwise
+
+136
+00:02:13,750 --> 00:02:13,760
+exceptional Beauty whose faces otherwise
+ 
+
+137
+00:02:13,760 --> 00:02:15,350
+exceptional Beauty whose faces otherwise
+fall into the harmonious average
+
+138
+00:02:15,350 --> 00:02:15,360
+fall into the harmonious average
+ 
+
+139
+00:02:15,360 --> 00:02:17,670
+fall into the harmonious average
+features category of attractiveness as a
+
+140
+00:02:17,670 --> 00:02:17,680
+features category of attractiveness as a
+ 
+
+141
+00:02:17,680 --> 00:02:19,790
+features category of attractiveness as a
+neotenous and sexually dimorphic trait
+
+142
+00:02:19,790 --> 00:02:19,800
+neotenous and sexually dimorphic trait
+ 
+
+143
+00:02:19,800 --> 00:02:22,229
+neotenous and sexually dimorphic trait
+the benefit of a more upturn Cano tilt
+
+144
+00:02:22,229 --> 00:02:22,239
+the benefit of a more upturn Cano tilt
+ 
+
+145
+00:02:22,239 --> 00:02:24,190
+the benefit of a more upturn Cano tilt
+are actually greater for women than for
+
+146
+00:02:24,190 --> 00:02:24,200
+are actually greater for women than for
+ 
+
+147
+00:02:24,200 --> 00:02:26,630
+are actually greater for women than for
+men but how dramatic does this cat eye
+
+148
+00:02:26,630 --> 00:02:26,640
+men but how dramatic does this cat eye
+ 
+
+149
+00:02:26,640 --> 00:02:28,630
+men but how dramatic does this cat eye
+effect need to be to actually count as
+
+150
+00:02:28,630 --> 00:02:28,640
+effect need to be to actually count as
+ 
+
+151
+00:02:28,640 --> 00:02:31,630
+effect need to be to actually count as
+striking in once a 2023 study they used
+
+152
+00:02:31,630 --> 00:02:31,640
+striking in once a 2023 study they used
+ 
+
+153
+00:02:31,640 --> 00:02:33,470
+striking in once a 2023 study they used
+AI to analyze the facial proportions of
+
+154
+00:02:33,470 --> 00:02:33,480
+AI to analyze the facial proportions of
+ 
+
+155
+00:02:33,480 --> 00:02:35,270
+AI to analyze the facial proportions of
+42 highly attractive Caucasian
+
+156
+00:02:35,270 --> 00:02:35,280
+42 highly attractive Caucasian
+ 
+
+157
+00:02:35,280 --> 00:02:37,110
+42 highly attractive Caucasian
+celebrities commonly featured in The
+
+158
+00:02:37,110 --> 00:02:37,120
+celebrities commonly featured in The
+ 
+
+159
+00:02:37,120 --> 00:02:38,990
+celebrities commonly featured in The
+Most Beautiful List and to determine how
+
+160
+00:02:38,990 --> 00:02:39,000
+Most Beautiful List and to determine how
+ 
+
+161
+00:02:39,000 --> 00:02:40,869
+Most Beautiful List and to determine how
+highly attractive male and female faces
+
+162
+00:02:40,869 --> 00:02:40,879
+highly attractive male and female faces
+ 
+
+163
+00:02:40,879 --> 00:02:42,509
+highly attractive male and female faces
+deviate from each other in the general
+
+164
+00:02:42,509 --> 00:02:42,519
+deviate from each other in the general
+ 
+
+165
+00:02:42,519 --> 00:02:44,229
+deviate from each other in the general
+population this study was pretty
+
+166
+00:02:44,229 --> 00:02:44,239
+population this study was pretty
+ 
+
+167
+00:02:44,239 --> 00:02:46,309
+population this study was pretty
+significant celebrities of both sexes
+
+168
+00:02:46,309 --> 00:02:46,319
+significant celebrities of both sexes
+ 
+
+169
+00:02:46,319 --> 00:02:48,070
+significant celebrities of both sexes
+measured significantly greater average
+
+170
+00:02:48,070 --> 00:02:48,080
+measured significantly greater average
+ 
+
+171
+00:02:48,080 --> 00:02:51,949
+measured significantly greater average
+tilt of 8.5 for women and 6.5 de for men
+
+172
+00:02:51,949 --> 00:02:51,959
+tilt of 8.5 for women and 6.5 de for men
+ 
+
+173
+00:02:51,959 --> 00:02:54,390
+tilt of 8.5 for women and 6.5 de for men
+compared to an average of say 4.12 in
+
+174
+00:02:54,390 --> 00:02:54,400
+compared to an average of say 4.12 in
+ 
+
+175
+00:02:54,400 --> 00:02:56,350
+compared to an average of say 4.12 in
+The Wider Caucasian population and we
+
+176
+00:02:56,350 --> 00:02:56,360
+The Wider Caucasian population and we
+ 
+
+177
+00:02:56,360 --> 00:02:58,030
+The Wider Caucasian population and we
+actually see this in every other
+
+178
+00:02:58,030 --> 00:02:58,040
+actually see this in every other
+ 
+
+179
+00:02:58,040 --> 00:02:59,910
+actually see this in every other
+population as well with the attractive
+
+180
+00:02:59,910 --> 00:02:59,920
+population as well with the attractive
+ 
+
+181
+00:02:59,920 --> 00:03:01,430
+population as well with the attractive
+variant of their population having
+
+182
+00:03:01,430 --> 00:03:01,440
+variant of their population having
+ 
+
+183
+00:03:01,440 --> 00:03:03,869
+variant of their population having
+exaggerated tilt from Rial study
+
+184
+00:03:03,869 --> 00:03:03,879
+exaggerated tilt from Rial study
+ 
+
+185
+00:03:03,879 --> 00:03:05,670
+exaggerated tilt from Rial study
+interestingly the results for these
+
+186
+00:03:05,670 --> 00:03:05,680
+interestingly the results for these
+ 
+
+187
+00:03:05,680 --> 00:03:07,910
+interestingly the results for these
+attractive Caucasian celebrity women are
+
+188
+00:03:07,910 --> 00:03:07,920
+attractive Caucasian celebrity women are
+ 
+
+189
+00:03:07,920 --> 00:03:09,869
+attractive Caucasian celebrity women are
+closer to the average cter tilt of
+
+190
+00:03:09,869 --> 00:03:09,879
+closer to the average cter tilt of
+ 
+
+191
+00:03:09,879 --> 00:03:12,070
+closer to the average cter tilt of
+attractive Korean faces measuring at
+
+192
+00:03:12,070 --> 00:03:12,080
+attractive Korean faces measuring at
+ 
+
+193
+00:03:12,080 --> 00:03:15,229
+attractive Korean faces measuring at
+8.87 in Wu's research and average Korean
+
+194
+00:03:15,229 --> 00:03:15,239
+8.87 in Wu's research and average Korean
+ 
+
+195
+00:03:15,239 --> 00:03:17,190
+8.87 in Wu's research and average Korean
+faces displayed an even higher tilt
+
+196
+00:03:17,190 --> 00:03:17,200
+faces displayed an even higher tilt
+ 
+
+197
+00:03:17,200 --> 00:03:19,750
+faces displayed an even higher tilt
+angle of 9.77 meaning that they have
+
+198
+00:03:19,750 --> 00:03:19,760
+angle of 9.77 meaning that they have
+ 
+
+199
+00:03:19,760 --> 00:03:21,949
+angle of 9.77 meaning that they have
+some of the highest most dramatic tilted
+
+200
+00:03:21,949 --> 00:03:21,959
+some of the highest most dramatic tilted
+ 
+
+201
+00:03:21,959 --> 00:03:24,190
+some of the highest most dramatic tilted
+eyes of any population suggesting a
+
+202
+00:03:24,190 --> 00:03:24,200
+eyes of any population suggesting a
+ 
+
+203
+00:03:24,200 --> 00:03:25,910
+eyes of any population suggesting a
+diminishing return to Upward turning
+
+204
+00:03:25,910 --> 00:03:25,920
+diminishing return to Upward turning
+ 
+
+205
+00:03:25,920 --> 00:03:28,030
+diminishing return to Upward turning
+eyes Beyond a certain point where more
+
+206
+00:03:28,030 --> 00:03:28,040
+eyes Beyond a certain point where more
+ 
+
+207
+00:03:28,040 --> 00:03:29,750
+eyes Beyond a certain point where more
+doesn't necessarily make it more
+
+208
+00:03:29,750 --> 00:03:29,760
+doesn't necessarily make it more
+ 
+
+209
+00:03:29,760 --> 00:03:31,589
+doesn't necessarily make it more
+attractive it just has to be more than
+
+210
+00:03:31,589 --> 00:03:31,599
+attractive it just has to be more than
+ 
+
+211
+00:03:31,599 --> 00:03:33,509
+attractive it just has to be more than
+the population average but this limit
+
+212
+00:03:33,509 --> 00:03:33,519
+the population average but this limit
+ 
+
+213
+00:03:33,519 --> 00:03:35,470
+the population average but this limit
+will obviously vary by ethnic group as
+
+214
+00:03:35,470 --> 00:03:35,480
+will obviously vary by ethnic group as
+ 
+
+215
+00:03:35,480 --> 00:03:37,190
+will obviously vary by ethnic group as
+the most attractive African faces
+
+216
+00:03:37,190 --> 00:03:37,200
+the most attractive African faces
+ 
+
+217
+00:03:37,200 --> 00:03:38,910
+the most attractive African faces
+exceeded the measurement of average
+
+218
+00:03:38,910 --> 00:03:38,920
+exceeded the measurement of average
+ 
+
+219
+00:03:38,920 --> 00:03:42,190
+exceeded the measurement of average
+Korean faces coming in at 9.98 De which
+
+220
+00:03:42,190 --> 00:03:42,200
+Korean faces coming in at 9.98 De which
+ 
+
+221
+00:03:42,200 --> 00:03:44,470
+Korean faces coming in at 9.98 De which
+is a dramatic deviation from the African
+
+222
+00:03:44,470 --> 00:03:44,480
+is a dramatic deviation from the African
+ 
+
+223
+00:03:44,480 --> 00:03:47,470
+is a dramatic deviation from the African
+average face till of 5.39 upturned eyes
+
+224
+00:03:47,470 --> 00:03:47,480
+average face till of 5.39 upturned eyes
+ 
+
+225
+00:03:47,480 --> 00:03:49,429
+average face till of 5.39 upturned eyes
+are clearly a striking trait if the till
+
+226
+00:03:49,429 --> 00:03:49,439
+are clearly a striking trait if the till
+ 
+
+227
+00:03:49,439 --> 00:03:51,309
+are clearly a striking trait if the till
+angle deviates dramatically from the
+
+228
+00:03:51,309 --> 00:03:51,319
+angle deviates dramatically from the
+ 
+
+229
+00:03:51,319 --> 00:03:53,190
+angle deviates dramatically from the
+average from that population but it's
+
+230
+00:03:53,190 --> 00:03:53,200
+average from that population but it's
+ 
+
+231
+00:03:53,200 --> 00:03:55,270
+average from that population but it's
+not a me break feature ey shape and ey
+
+232
+00:03:55,270 --> 00:03:55,280
+not a me break feature ey shape and ey
+ 
+
+233
+00:03:55,280 --> 00:03:57,190
+not a me break feature ey shape and ey
+morphology are also very important
+
+234
+00:03:57,190 --> 00:03:57,200
+morphology are also very important
+ 
+
+235
+00:03:57,200 --> 00:03:58,910
+morphology are also very important
+characteristics and plus many of these
+
+236
+00:03:58,910 --> 00:03:58,920
+characteristics and plus many of these
+ 
+
+237
+00:03:58,920 --> 00:04:00,509
+characteristics and plus many of these
+beautiful celebrities actually have
+
+238
+00:04:00,509 --> 00:04:00,519
+beautiful celebrities actually have
+ 
+
+239
+00:04:00,519 --> 00:04:02,830
+beautiful celebrities actually have
+downturned eyes including Jacob El Lordi
+
+240
+00:04:02,830 --> 00:04:02,840
+downturned eyes including Jacob El Lordi
+ 
+
+241
+00:04:02,840 --> 00:04:05,390
+downturned eyes including Jacob El Lordi
+and an haway so it's not the most
+
+242
+00:04:05,390 --> 00:04:05,400
+and an haway so it's not the most
+ 
+
+243
+00:04:05,400 --> 00:04:07,149
+and an haway so it's not the most
+important but it is one of the more
+
+244
+00:04:07,149 --> 00:04:07,159
+important but it is one of the more
+ 
+
+245
+00:04:07,159 --> 00:04:09,069
+important but it is one of the more
+important ones as we've identified in
+
+246
+00:04:09,069 --> 00:04:09,079
+important ones as we've identified in
+ 
+
+247
+00:04:09,079 --> 00:04:11,030
+important ones as we've identified in
+our previous list on what people notice
+
+248
+00:04:11,030 --> 00:04:11,040
+our previous list on what people notice
+ 
+
+249
+00:04:11,040 --> 00:04:12,789
+our previous list on what people notice
+on a face first as we've previously
+
+250
+00:04:12,789 --> 00:04:12,799
+on a face first as we've previously
+ 
+
+251
+00:04:12,799 --> 00:04:14,390
+on a face first as we've previously
+discussed on the channel there is no
+
+252
+00:04:14,390 --> 00:04:14,400
+discussed on the channel there is no
+ 
+
+253
+00:04:14,400 --> 00:04:16,229
+discussed on the channel there is no
+cross-cultural preference for any
+
+254
+00:04:16,229 --> 00:04:16,239
+cross-cultural preference for any
+ 
+
+255
+00:04:16,239 --> 00:04:18,349
+cross-cultural preference for any
+particular eye color because this highly
+
+256
+00:04:18,349 --> 00:04:18,359
+particular eye color because this highly
+ 
+
+257
+00:04:18,359 --> 00:04:20,150
+particular eye color because this highly
+depends on the geographic region we're
+
+258
+00:04:20,150 --> 00:04:20,160
+depends on the geographic region we're
+ 
+
+259
+00:04:20,160 --> 00:04:22,390
+depends on the geographic region we're
+looking at poal highlights that some
+
+260
+00:04:22,390 --> 00:04:22,400
+looking at poal highlights that some
+ 
+
+261
+00:04:22,400 --> 00:04:24,230
+looking at poal highlights that some
+cultures prefer brown eyes while others
+
+262
+00:04:24,230 --> 00:04:24,240
+cultures prefer brown eyes while others
+ 
+
+263
+00:04:24,240 --> 00:04:26,469
+cultures prefer brown eyes while others
+prefer lighter eyes and a 2010 study
+
+264
+00:04:26,469 --> 00:04:26,479
+prefer lighter eyes and a 2010 study
+ 
+
+265
+00:04:26,479 --> 00:04:27,870
+prefer lighter eyes and a 2010 study
+confirmed that altering eye color on
+
+266
+00:04:27,870 --> 00:04:27,880
+confirmed that altering eye color on
+ 
+
+267
+00:04:27,880 --> 00:04:29,710
+confirmed that altering eye color on
+photographs from a typical blue shade to
+
+268
+00:04:29,710 --> 00:04:29,720
+photographs from a typical blue shade to
+ 
+
+269
+00:04:29,720 --> 00:04:31,710
+photographs from a typical blue shade to
+a typical Brown shade actually had no
+
+270
+00:04:31,710 --> 00:04:31,720
+a typical Brown shade actually had no
+ 
+
+271
+00:04:31,720 --> 00:04:33,629
+a typical Brown shade actually had no
+impact on rated attractiveness but what
+
+272
+00:04:33,629 --> 00:04:33,639
+impact on rated attractiveness but what
+ 
+
+273
+00:04:33,639 --> 00:04:35,430
+impact on rated attractiveness but what
+did have an impact was the shape of the
+
+274
+00:04:35,430 --> 00:04:35,440
+did have an impact was the shape of the
+ 
+
+275
+00:04:35,440 --> 00:04:37,629
+did have an impact was the shape of the
+eye itself light eyes are fairly common
+
+276
+00:04:37,629 --> 00:04:37,639
+eye itself light eyes are fairly common
+ 
+
+277
+00:04:37,639 --> 00:04:39,430
+eye itself light eyes are fairly common
+and even the norm in northern Europe and
+
+278
+00:04:39,430 --> 00:04:39,440
+and even the norm in northern Europe and
+ 
+
+279
+00:04:39,440 --> 00:04:41,070
+and even the norm in northern Europe and
+as such they have a preference for brown
+
+280
+00:04:41,070 --> 00:04:41,080
+as such they have a preference for brown
+ 
+
+281
+00:04:41,080 --> 00:04:42,870
+as such they have a preference for brown
+eyes being the determining Factor that's
+
+282
+00:04:42,870 --> 00:04:42,880
+eyes being the determining Factor that's
+ 
+
+283
+00:04:42,880 --> 00:04:44,749
+eyes being the determining Factor that's
+different from the population average as
+
+284
+00:04:44,749 --> 00:04:44,759
+different from the population average as
+ 
+
+285
+00:04:44,759 --> 00:04:46,469
+different from the population average as
+such the average light eye color doesn't
+
+286
+00:04:46,469 --> 00:04:46,479
+such the average light eye color doesn't
+ 
+
+287
+00:04:46,479 --> 00:04:48,390
+such the average light eye color doesn't
+really appear striking when everybody
+
+288
+00:04:48,390 --> 00:04:48,400
+really appear striking when everybody
+ 
+
+289
+00:04:48,400 --> 00:04:49,990
+really appear striking when everybody
+else has the same eye color it takes a
+
+290
+00:04:49,990 --> 00:04:50,000
+else has the same eye color it takes a
+ 
+
+291
+00:04:50,000 --> 00:04:52,270
+else has the same eye color it takes a
+truly unique Hue of the iris to give a
+
+292
+00:04:52,270 --> 00:04:52,280
+truly unique Hue of the iris to give a
+ 
+
+293
+00:04:52,280 --> 00:04:53,909
+truly unique Hue of the iris to give a
+striking appearance to the face and we
+
+294
+00:04:53,909 --> 00:04:53,919
+striking appearance to the face and we
+ 
+
+295
+00:04:53,919 --> 00:04:55,950
+striking appearance to the face and we
+can take Angelina Jolie as an example
+
+296
+00:04:55,950 --> 00:04:55,960
+can take Angelina Jolie as an example
+ 
+
+297
+00:04:55,960 --> 00:04:57,230
+can take Angelina Jolie as an example
+her large lips along with their
+
+298
+00:04:57,230 --> 00:04:57,240
+her large lips along with their
+ 
+
+299
+00:04:57,240 --> 00:04:58,950
+her large lips along with their
+prominent cheekbones and jawline
+
+300
+00:04:58,950 --> 00:04:58,960
+prominent cheekbones and jawline
+ 
+
+301
+00:04:58,960 --> 00:05:00,909
+prominent cheekbones and jawline
+arguably contribute much to her unique
+
+302
+00:05:00,909 --> 00:05:00,919
+arguably contribute much to her unique
+ 
+
+303
+00:05:00,919 --> 00:05:03,070
+arguably contribute much to her unique
+attractiveness more so than her lighter
+
+304
+00:05:03,070 --> 00:05:03,080
+attractiveness more so than her lighter
+ 
+
+305
+00:05:03,080 --> 00:05:05,310
+attractiveness more so than her lighter
+eye color now say for example Angelina's
+
+306
+00:05:05,310 --> 00:05:05,320
+eye color now say for example Angelina's
+ 
+
+307
+00:05:05,320 --> 00:05:07,070
+eye color now say for example Angelina's
+face to someone like Killian Murphy
+
+308
+00:05:07,070 --> 00:05:07,080
+face to someone like Killian Murphy
+ 
+
+309
+00:05:07,080 --> 00:05:08,590
+face to someone like Killian Murphy
+where Killian also has a similar
+
+310
+00:05:08,590 --> 00:05:08,600
+where Killian also has a similar
+ 
+
+311
+00:05:08,600 --> 00:05:10,390
+where Killian also has a similar
+prominent bone structure and plump lips
+
+312
+00:05:10,390 --> 00:05:10,400
+prominent bone structure and plump lips
+ 
+
+313
+00:05:10,400 --> 00:05:12,070
+prominent bone structure and plump lips
+but his exceptionally light eyes stand
+
+314
+00:05:12,070 --> 00:05:12,080
+but his exceptionally light eyes stand
+ 
+
+315
+00:05:12,080 --> 00:05:14,230
+but his exceptionally light eyes stand
+out in a way that Angelina's eyes do not
+
+316
+00:05:14,230 --> 00:05:14,240
+out in a way that Angelina's eyes do not
+ 
+
+317
+00:05:14,240 --> 00:05:15,749
+out in a way that Angelina's eyes do not
+so much so that the intensity of his
+
+318
+00:05:15,749 --> 00:05:15,759
+so much so that the intensity of his
+ 
+
+319
+00:05:15,759 --> 00:05:17,950
+so much so that the intensity of his
+piercing eyes in the 2023 Oppenheimer
+
+320
+00:05:17,950 --> 00:05:17,960
+piercing eyes in the 2023 Oppenheimer
+ 
+
+321
+00:05:17,960 --> 00:05:20,430
+piercing eyes in the 2023 Oppenheimer
+movie became even a meme on Tik Tok if a
+
+322
+00:05:20,430 --> 00:05:20,440
+movie became even a meme on Tik Tok if a
+ 
+
+323
+00:05:20,440 --> 00:05:22,390
+movie became even a meme on Tik Tok if a
+caricature artist drew Angelina's face
+
+324
+00:05:22,390 --> 00:05:22,400
+caricature artist drew Angelina's face
+ 
+
+325
+00:05:22,400 --> 00:05:24,230
+caricature artist drew Angelina's face
+her eye color wouldn't fact a much into
+
+326
+00:05:24,230 --> 00:05:24,240
+her eye color wouldn't fact a much into
+ 
+
+327
+00:05:24,240 --> 00:05:26,309
+her eye color wouldn't fact a much into
+the drawing but Killian's eyes would and
+
+328
+00:05:26,309 --> 00:05:26,319
+the drawing but Killian's eyes would and
+ 
+
+329
+00:05:26,319 --> 00:05:27,390
+the drawing but Killian's eyes would and
+that's what we're trying to get at
+
+330
+00:05:27,390 --> 00:05:27,400
+that's what we're trying to get at
+ 
+
+331
+00:05:27,400 --> 00:05:28,749
+that's what we're trying to get at
+exceptionally light eyes are obviously
+
+332
+00:05:28,749 --> 00:05:28,759
+exceptionally light eyes are obviously
+ 
+
+333
+00:05:28,759 --> 00:05:30,790
+exceptionally light eyes are obviously
+more memorable but are they necessarily
+
+334
+00:05:30,790 --> 00:05:30,800
+more memorable but are they necessarily
+ 
+
+335
+00:05:30,800 --> 00:05:32,790
+more memorable but are they necessarily
+more attractive it's likely quite a
+
+336
+00:05:32,790 --> 00:05:32,800
+more attractive it's likely quite a
+ 
+
+337
+00:05:32,800 --> 00:05:34,309
+more attractive it's likely quite a
+divisive trait and the scientific
+
+338
+00:05:34,309 --> 00:05:34,319
+divisive trait and the scientific
+ 
+
+339
+00:05:34,319 --> 00:05:36,110
+divisive trait and the scientific
+literature hints at possible reasons why
+
+340
+00:05:36,110 --> 00:05:36,120
+literature hints at possible reasons why
+ 
+
+341
+00:05:36,120 --> 00:05:38,510
+literature hints at possible reasons why
+unusual eye colors from the population
+
+342
+00:05:38,510 --> 00:05:38,520
+unusual eye colors from the population
+ 
+
+343
+00:05:38,520 --> 00:05:40,070
+unusual eye colors from the population
+average could be considered more
+
+344
+00:05:40,070 --> 00:05:40,080
+average could be considered more
+ 
+
+345
+00:05:40,080 --> 00:05:41,749
+average could be considered more
+attractive it all depends on the
+
+346
+00:05:41,749 --> 00:05:41,759
+attractive it all depends on the
+ 
+
+347
+00:05:41,759 --> 00:05:43,550
+attractive it all depends on the
+geographical region negative frequency
+
+348
+00:05:43,550 --> 00:05:43,560
+geographical region negative frequency
+ 
+
+349
+00:05:43,560 --> 00:05:45,510
+geographical region negative frequency
+dependent selection refers to a tradeit
+
+350
+00:05:45,510 --> 00:05:45,520
+dependent selection refers to a tradeit
+ 
+
+351
+00:05:45,520 --> 00:05:47,670
+dependent selection refers to a tradeit
+that is more attractive the less common
+
+352
+00:05:47,670 --> 00:05:47,680
+that is more attractive the less common
+ 
+
+353
+00:05:47,680 --> 00:05:49,430
+that is more attractive the less common
+it is Brook atel cites a number of
+
+354
+00:05:49,430 --> 00:05:49,440
+it is Brook atel cites a number of
+ 
+
+355
+00:05:49,440 --> 00:05:51,270
+it is Brook atel cites a number of
+studies noting that rare adornments or
+
+356
+00:05:51,270 --> 00:05:51,280
+studies noting that rare adornments or
+ 
+
+357
+00:05:51,280 --> 00:05:53,070
+studies noting that rare adornments or
+color patterns positively impact
+
+358
+00:05:53,070 --> 00:05:53,080
+color patterns positively impact
+ 
+
+359
+00:05:53,080 --> 00:05:54,990
+color patterns positively impact
+attractiveness and Ming success in the
+
+360
+00:05:54,990 --> 00:05:55,000
+attractiveness and Ming success in the
+ 
+
+361
+00:05:55,000 --> 00:05:56,710
+attractiveness and Ming success in the
+animal kingdom potentionally because
+
+362
+00:05:56,710 --> 00:05:56,720
+animal kingdom potentionally because
+ 
+
+363
+00:05:56,720 --> 00:05:58,390
+animal kingdom potentionally because
+adding rare traits to the gene pool
+
+364
+00:05:58,390 --> 00:05:58,400
+adding rare traits to the gene pool
+ 
+
+365
+00:05:58,400 --> 00:06:00,270
+adding rare traits to the gene pool
+maintains healthy Gene gentic diversity
+
+366
+00:06:00,270 --> 00:06:00,280
+maintains healthy Gene gentic diversity
+ 
+
+367
+00:06:00,280 --> 00:06:01,990
+maintains healthy Gene gentic diversity
+in the population group so piercing
+
+368
+00:06:01,990 --> 00:06:02,000
+in the population group so piercing
+ 
+
+369
+00:06:02,000 --> 00:06:03,950
+in the population group so piercing
+light eyes could be attractive purely
+
+370
+00:06:03,950 --> 00:06:03,960
+light eyes could be attractive purely
+ 
+
+371
+00:06:03,960 --> 00:06:05,309
+light eyes could be attractive purely
+because they're rare alternatively
+
+372
+00:06:05,309 --> 00:06:05,319
+because they're rare alternatively
+ 
+
+373
+00:06:05,319 --> 00:06:07,070
+because they're rare alternatively
+research shows that a brighter Scara
+
+374
+00:06:07,070 --> 00:06:07,080
+research shows that a brighter Scara
+ 
+
+375
+00:06:07,080 --> 00:06:08,749
+research shows that a brighter Scara
+which is the white part of the eye is an
+
+376
+00:06:08,749 --> 00:06:08,759
+which is the white part of the eye is an
+ 
+
+377
+00:06:08,759 --> 00:06:10,550
+which is the white part of the eye is an
+indicator of both Youth and health and
+
+378
+00:06:10,550 --> 00:06:10,560
+indicator of both Youth and health and
+ 
+
+379
+00:06:10,560 --> 00:06:12,469
+indicator of both Youth and health and
+those with lower levels of melanin like
+
+380
+00:06:12,469 --> 00:06:12,479
+those with lower levels of melanin like
+ 
+
+381
+00:06:12,479 --> 00:06:14,189
+those with lower levels of melanin like
+those with extremely light eyes are more
+
+382
+00:06:14,189 --> 00:06:14,199
+those with extremely light eyes are more
+ 
+
+383
+00:06:14,199 --> 00:06:16,150
+those with extremely light eyes are more
+likely to have a white Scara as they're
+
+384
+00:06:16,150 --> 00:06:16,160
+likely to have a white Scara as they're
+ 
+
+385
+00:06:16,160 --> 00:06:18,469
+likely to have a white Scara as they're
+not as susceptible to Brown scar spots
+
+386
+00:06:18,469 --> 00:06:18,479
+not as susceptible to Brown scar spots
+ 
+
+387
+00:06:18,479 --> 00:06:20,469
+not as susceptible to Brown scar spots
+striking eyes are not exclusive to Blue
+
+388
+00:06:20,469 --> 00:06:20,479
+striking eyes are not exclusive to Blue
+ 
+
+389
+00:06:20,479 --> 00:06:22,830
+striking eyes are not exclusive to Blue
+Shades or Caucasian populations either
+
+390
+00:06:22,830 --> 00:06:22,840
+Shades or Caucasian populations either
+ 
+
+391
+00:06:22,840 --> 00:06:24,510
+Shades or Caucasian populations either
+in fact possibly the most noteworthy
+
+392
+00:06:24,510 --> 00:06:24,520
+in fact possibly the most noteworthy
+ 
+
+393
+00:06:24,520 --> 00:06:26,670
+in fact possibly the most noteworthy
+memorable eyes belong to shabbat Gula
+
+394
+00:06:26,670 --> 00:06:26,680
+memorable eyes belong to shabbat Gula
+ 
+
+395
+00:06:26,680 --> 00:06:28,390
+memorable eyes belong to shabbat Gula
+The Afghani girl whose National
+
+396
+00:06:28,390 --> 00:06:28,400
+The Afghani girl whose National
+ 
+
+397
+00:06:28,400 --> 00:06:30,309
+The Afghani girl whose National
+Geographic picture when viral because of
+
+398
+00:06:30,309 --> 00:06:30,319
+Geographic picture when viral because of
+ 
+
+399
+00:06:30,319 --> 00:06:32,469
+Geographic picture when viral because of
+her striking green eyes Jesse Williams
+
+400
+00:06:32,469 --> 00:06:32,479
+her striking green eyes Jesse Williams
+ 
+
+401
+00:06:32,479 --> 00:06:34,270
+her striking green eyes Jesse Williams
+is also known for his light eye color
+
+402
+00:06:34,270 --> 00:06:34,280
+is also known for his light eye color
+ 
+
+403
+00:06:34,280 --> 00:06:36,309
+is also known for his light eye color
+while Model Eva Marcel is an example of
+
+404
+00:06:36,309 --> 00:06:36,319
+while Model Eva Marcel is an example of
+ 
+
+405
+00:06:36,319 --> 00:06:38,510
+while Model Eva Marcel is an example of
+someone with unusually light brown eyes
+
+406
+00:06:38,510 --> 00:06:38,520
+someone with unusually light brown eyes
+ 
+
+407
+00:06:38,520 --> 00:06:40,029
+someone with unusually light brown eyes
+striking eyes could be particularly
+
+408
+00:06:40,029 --> 00:06:40,039
+striking eyes could be particularly
+ 
+
+409
+00:06:40,039 --> 00:06:41,670
+striking eyes could be particularly
+attractive for women with deeper skin
+
+410
+00:06:41,670 --> 00:06:41,680
+attractive for women with deeper skin
+ 
+
+411
+00:06:41,680 --> 00:06:43,350
+attractive for women with deeper skin
+tones as's a high level of contrast
+
+412
+00:06:43,350 --> 00:06:43,360
+tones as's a high level of contrast
+ 
+
+413
+00:06:43,360 --> 00:06:44,909
+tones as's a high level of contrast
+between the eyes and the skin is
+
+414
+00:06:44,909 --> 00:06:44,919
+between the eyes and the skin is
+ 
+
+415
+00:06:44,919 --> 00:06:46,350
+between the eyes and the skin is
+considered a youthful and sexually
+
+416
+00:06:46,350 --> 00:06:46,360
+considered a youthful and sexually
+ 
+
+417
+00:06:46,360 --> 00:06:48,150
+considered a youthful and sexually
+dimorphic trait what do conventional
+
+418
+00:06:48,150 --> 00:06:48,160
+dimorphic trait what do conventional
+ 
+
+419
+00:06:48,160 --> 00:06:50,270
+dimorphic trait what do conventional
+fashion models have in common besides
+
+420
+00:06:50,270 --> 00:06:50,280
+fashion models have in common besides
+ 
+
+421
+00:06:50,280 --> 00:06:51,909
+fashion models have in common besides
+height and leanness exceptional bone
+
+422
+00:06:51,909 --> 00:06:51,919
+height and leanness exceptional bone
+ 
+
+423
+00:06:51,919 --> 00:06:53,950
+height and leanness exceptional bone
+structure is also essential for modeling
+
+424
+00:06:53,950 --> 00:06:53,960
+structure is also essential for modeling
+ 
+
+425
+00:06:53,960 --> 00:06:55,070
+structure is also essential for modeling
+particularly the combination of
+
+426
+00:06:55,070 --> 00:06:55,080
+particularly the combination of
+ 
+
+427
+00:06:55,080 --> 00:06:56,710
+particularly the combination of
+prominent cheekbones with a strong
+
+428
+00:06:56,710 --> 00:06:56,720
+prominent cheekbones with a strong
+ 
+
+429
+00:06:56,720 --> 00:06:58,830
+prominent cheekbones with a strong
+robust sheline and this preference for
+
+430
+00:06:58,830 --> 00:06:58,840
+robust sheline and this preference for
+ 
+
+431
+00:06:58,840 --> 00:07:01,029
+robust sheline and this preference for
+facial robust ticity seems to be a very
+
+432
+00:07:01,029 --> 00:07:01,039
+facial robust ticity seems to be a very
+ 
+
+433
+00:07:01,039 --> 00:07:03,189
+facial robust ticity seems to be a very
+Western Centric preference Believe It or
+
+434
+00:07:03,189 --> 00:07:03,199
+Western Centric preference Believe It or
+ 
+
+435
+00:07:03,199 --> 00:07:04,710
+Western Centric preference Believe It or
+Not Your cheekbones alone could be the
+
+436
+00:07:04,710 --> 00:07:04,720
+Not Your cheekbones alone could be the
+ 
+
+437
+00:07:04,720 --> 00:07:06,309
+Not Your cheekbones alone could be the
+differentiating factor between being
+
+438
+00:07:06,309 --> 00:07:06,319
+differentiating factor between being
+ 
+
+439
+00:07:06,319 --> 00:07:08,390
+differentiating factor between being
+considered Q or having a striking
+
+440
+00:07:08,390 --> 00:07:08,400
+considered Q or having a striking
+ 
+
+441
+00:07:08,400 --> 00:07:10,270
+considered Q or having a striking
+modelesque face as we've covered in many
+
+442
+00:07:10,270 --> 00:07:10,280
+modelesque face as we've covered in many
+ 
+
+443
+00:07:10,280 --> 00:07:12,150
+modelesque face as we've covered in many
+videos on this topic in the past Jones
+
+444
+00:07:12,150 --> 00:07:12,160
+videos on this topic in the past Jones
+ 
+
+445
+00:07:12,160 --> 00:07:13,790
+videos on this topic in the past Jones
+atel showed that female models have
+
+446
+00:07:13,790 --> 00:07:13,800
+atel showed that female models have
+ 
+
+447
+00:07:13,800 --> 00:07:15,589
+atel showed that female models have
+hyper neotenous features compared to
+
+448
+00:07:15,589 --> 00:07:15,599
+hyper neotenous features compared to
+ 
+
+449
+00:07:15,599 --> 00:07:17,309
+hyper neotenous features compared to
+their peers but it's their striking bone
+
+450
+00:07:17,309 --> 00:07:17,319
+their peers but it's their striking bone
+ 
+
+451
+00:07:17,319 --> 00:07:18,790
+their peers but it's their striking bone
+structure that prevents models from
+
+452
+00:07:18,790 --> 00:07:18,800
+structure that prevents models from
+ 
+
+453
+00:07:18,800 --> 00:07:20,749
+structure that prevents models from
+falling into the cute category or the
+
+454
+00:07:20,749 --> 00:07:20,759
+falling into the cute category or the
+ 
+
+455
+00:07:20,759 --> 00:07:22,710
+falling into the cute category or the
+Girl Next Door category unsurprisingly
+
+456
+00:07:22,710 --> 00:07:22,720
+Girl Next Door category unsurprisingly
+ 
+
+457
+00:07:22,720 --> 00:07:25,309
+Girl Next Door category unsurprisingly
+orthodontic expert RJ Elder identified
+
+458
+00:07:25,309 --> 00:07:25,319
+orthodontic expert RJ Elder identified
+ 
+
+459
+00:07:25,319 --> 00:07:27,430
+orthodontic expert RJ Elder identified
+this exact type of face neotonus in the
+
+460
+00:07:27,430 --> 00:07:27,440
+this exact type of face neotonus in the
+ 
+
+461
+00:07:27,440 --> 00:07:29,550
+this exact type of face neotonus in the
+center with mature features like Pro and
+
+462
+00:07:29,550 --> 00:07:29,560
+center with mature features like Pro and
+ 
+
+463
+00:07:29,560 --> 00:07:31,469
+center with mature features like Pro and
+cheekbones at the outer edges in the
+
+464
+00:07:31,469 --> 00:07:31,479
+cheekbones at the outer edges in the
+ 
+
+465
+00:07:31,479 --> 00:07:32,909
+cheekbones at the outer edges in the
+most attractive women cheekbone
+
+466
+00:07:32,909 --> 00:07:32,919
+most attractive women cheekbone
+ 
+
+467
+00:07:32,919 --> 00:07:35,110
+most attractive women cheekbone
+prominence is a mature facial feature is
+
+468
+00:07:35,110 --> 00:07:35,120
+prominence is a mature facial feature is
+ 
+
+469
+00:07:35,120 --> 00:07:36,990
+prominence is a mature facial feature is
+of course also important for men with
+
+470
+00:07:36,990 --> 00:07:37,000
+of course also important for men with
+ 
+
+471
+00:07:37,000 --> 00:07:38,830
+of course also important for men with
+cunning him AAL identifying prominent
+
+472
+00:07:38,830 --> 00:07:38,840
+cunning him AAL identifying prominent
+ 
+
+473
+00:07:38,840 --> 00:07:40,749
+cunning him AAL identifying prominent
+cheekbones as one of the key overall
+
+474
+00:07:40,749 --> 00:07:40,759
+cheekbones as one of the key overall
+ 
+
+475
+00:07:40,759 --> 00:07:42,950
+cheekbones as one of the key overall
+determinant of male attractiveness just
+
+476
+00:07:42,950 --> 00:07:42,960
+determinant of male attractiveness just
+ 
+
+477
+00:07:42,960 --> 00:07:44,749
+determinant of male attractiveness just
+like the Cal tilt it's no surprise that
+
+478
+00:07:44,749 --> 00:07:44,759
+like the Cal tilt it's no surprise that
+ 
+
+479
+00:07:44,759 --> 00:07:45,909
+like the Cal tilt it's no surprise that
+attractive celebrities have
+
+480
+00:07:45,909 --> 00:07:45,919
+attractive celebrities have
+ 
+
+481
+00:07:45,919 --> 00:07:47,790
+attractive celebrities have
+significantly wider cheekbones for the
+
+482
+00:07:47,790 --> 00:07:47,800
+significantly wider cheekbones for the
+ 
+
+483
+00:07:47,800 --> 00:07:49,550
+significantly wider cheekbones for the
+width of the face compared to average
+
+484
+00:07:49,550 --> 00:07:49,560
+width of the face compared to average
+ 
+
+485
+00:07:49,560 --> 00:07:52,189
+width of the face compared to average
+people measuring at 14 for men and 13
+
+486
+00:07:52,189 --> 00:07:52,199
+people measuring at 14 for men and 13
+ 
+
+487
+00:07:52,199 --> 00:07:54,510
+people measuring at 14 for men and 13
+for attractive women compared to around
+
+488
+00:07:54,510 --> 00:07:54,520
+for attractive women compared to around
+ 
+
+489
+00:07:54,520 --> 00:07:56,990
+for attractive women compared to around
+nine for average men and women high and
+
+490
+00:07:56,990 --> 00:07:57,000
+nine for average men and women high and
+ 
+
+491
+00:07:57,000 --> 00:07:58,909
+nine for average men and women high and
+wide cheekbones are a modelesque feature
+
+492
+00:07:58,909 --> 00:07:58,919
+wide cheekbones are a modelesque feature
+ 
+
+493
+00:07:58,919 --> 00:08:00,589
+wide cheekbones are a modelesque feature
+that can help help your face stand out
+
+494
+00:08:00,589 --> 00:08:00,599
+that can help help your face stand out
+ 
+
+495
+00:08:00,599 --> 00:08:02,350
+that can help help your face stand out
+and this is especially true when paired
+
+496
+00:08:02,350 --> 00:08:02,360
+and this is especially true when paired
+ 
+
+497
+00:08:02,360 --> 00:08:04,070
+and this is especially true when paired
+together with a strong jawline as we've
+
+498
+00:08:04,070 --> 00:08:04,080
+together with a strong jawline as we've
+ 
+
+499
+00:08:04,080 --> 00:08:05,469
+together with a strong jawline as we've
+discussed previously on the channel the
+
+500
+00:08:05,469 --> 00:08:05,479
+discussed previously on the channel the
+ 
+
+501
+00:08:05,479 --> 00:08:07,070
+discussed previously on the channel the
+jaw is the most important facial feature
+
+502
+00:08:07,070 --> 00:08:07,080
+jaw is the most important facial feature
+ 
+
+503
+00:08:07,080 --> 00:08:08,670
+jaw is the most important facial feature
+for attractiveness but robust
+
+504
+00:08:08,670 --> 00:08:08,680
+for attractiveness but robust
+ 
+
+505
+00:08:08,680 --> 00:08:10,469
+for attractiveness but robust
+well-developed jaw lines are rare in
+
+506
+00:08:10,469 --> 00:08:10,479
+well-developed jaw lines are rare in
+ 
+
+507
+00:08:10,479 --> 00:08:12,390
+well-developed jaw lines are rare in
+most modern population this is largely
+
+508
+00:08:12,390 --> 00:08:12,400
+most modern population this is largely
+ 
+
+509
+00:08:12,400 --> 00:08:14,629
+most modern population this is largely
+because soft modern diets prevent proper
+
+510
+00:08:14,629 --> 00:08:14,639
+because soft modern diets prevent proper
+ 
+
+511
+00:08:14,639 --> 00:08:16,790
+because soft modern diets prevent proper
+facial development early on in life with
+
+512
+00:08:16,790 --> 00:08:16,800
+facial development early on in life with
+ 
+
+513
+00:08:16,800 --> 00:08:18,589
+facial development early on in life with
+a large proportion of the modern
+
+514
+00:08:18,589 --> 00:08:18,599
+a large proportion of the modern
+ 
+
+515
+00:08:18,599 --> 00:08:20,830
+a large proportion of the modern
+population actually having some level of
+
+516
+00:08:20,830 --> 00:08:20,840
+population actually having some level of
+ 
+
+517
+00:08:20,840 --> 00:08:22,950
+population actually having some level of
+Mal occlusion or improper facial
+
+518
+00:08:22,950 --> 00:08:22,960
+Mal occlusion or improper facial
+ 
+
+519
+00:08:22,960 --> 00:08:25,029
+Mal occlusion or improper facial
+development in fact only about 30% of us
+
+520
+00:08:25,029 --> 00:08:25,039
+development in fact only about 30% of us
+ 
+
+521
+00:08:25,039 --> 00:08:26,749
+development in fact only about 30% of us
+have perfect occlusion which
+
+522
+00:08:26,749 --> 00:08:26,759
+have perfect occlusion which
+ 
+
+523
+00:08:26,759 --> 00:08:28,430
+have perfect occlusion which
+significantly impacts our Dent facial
+
+524
+00:08:28,430 --> 00:08:28,440
+significantly impacts our Dent facial
+ 
+
+525
+00:08:28,440 --> 00:08:30,510
+significantly impacts our Dent facial
+development and it's easy to see why
+
+526
+00:08:30,510 --> 00:08:30,520
+development and it's easy to see why
+ 
+
+527
+00:08:30,520 --> 00:08:32,469
+development and it's easy to see why
+really strong facial development is
+
+528
+00:08:32,469 --> 00:08:32,479
+really strong facial development is
+ 
+
+529
+00:08:32,479 --> 00:08:33,990
+really strong facial development is
+actually quite rare if you have a
+
+530
+00:08:33,990 --> 00:08:34,000
+actually quite rare if you have a
+ 
+
+531
+00:08:34,000 --> 00:08:35,909
+actually quite rare if you have a
+well-developed jaw line you will stand
+
+532
+00:08:35,909 --> 00:08:35,919
+well-developed jaw line you will stand
+ 
+
+533
+00:08:35,919 --> 00:08:38,589
+well-developed jaw line you will stand
+out in 2023 even if je lines like yours
+
+534
+00:08:38,589 --> 00:08:38,599
+out in 2023 even if je lines like yours
+ 
+
+535
+00:08:38,599 --> 00:08:41,389
+out in 2023 even if je lines like yours
+were the norm for our ancestors just 100
+
+536
+00:08:41,389 --> 00:08:41,399
+were the norm for our ancestors just 100
+ 
+
+537
+00:08:41,399 --> 00:08:43,110
+were the norm for our ancestors just 100
+years ago the Striking features covered
+
+538
+00:08:43,110 --> 00:08:43,120
+years ago the Striking features covered
+ 
+
+539
+00:08:43,120 --> 00:08:44,630
+years ago the Striking features covered
+up until now tend to increase your
+
+540
+00:08:44,630 --> 00:08:44,640
+up until now tend to increase your
+ 
+
+541
+00:08:44,640 --> 00:08:46,630
+up until now tend to increase your
+attractiveness but the next might have
+
+542
+00:08:46,630 --> 00:08:46,640
+attractiveness but the next might have
+ 
+
+543
+00:08:46,640 --> 00:08:48,630
+attractiveness but the next might have
+the opposite effect at least in Western
+
+544
+00:08:48,630 --> 00:08:48,640
+the opposite effect at least in Western
+ 
+
+545
+00:08:48,640 --> 00:08:51,190
+the opposite effect at least in Western
+cultures but it is certainly undeniably
+
+546
+00:08:51,190 --> 00:08:51,200
+cultures but it is certainly undeniably
+ 
+
+547
+00:08:51,200 --> 00:08:53,230
+cultures but it is certainly undeniably
+very striking a gap between the two
+
+548
+00:08:53,230 --> 00:08:53,240
+very striking a gap between the two
+ 
+
+549
+00:08:53,240 --> 00:08:55,470
+very striking a gap between the two
+front teeth known as a diastema in the
+
+550
+00:08:55,470 --> 00:08:55,480
+front teeth known as a diastema in the
+ 
+
+551
+00:08:55,480 --> 00:08:57,790
+front teeth known as a diastema in the
+literature is a divisive yet certainly
+
+552
+00:08:57,790 --> 00:08:57,800
+literature is a divisive yet certainly
+ 
+
+553
+00:08:57,800 --> 00:09:00,590
+literature is a divisive yet certainly
+striking facial trait rodrig atal 2009
+
+554
+00:09:00,590 --> 00:09:00,600
+striking facial trait rodrig atal 2009
+ 
+
+555
+00:09:00,600 --> 00:09:02,710
+striking facial trait rodrig atal 2009
+examined the influence of teeth exposure
+
+556
+00:09:02,710 --> 00:09:02,720
+examined the influence of teeth exposure
+ 
+
+557
+00:09:02,720 --> 00:09:04,590
+examined the influence of teeth exposure
+on smiling attractiveness and found all
+
+558
+00:09:04,590 --> 00:09:04,600
+on smiling attractiveness and found all
+ 
+
+559
+00:09:04,600 --> 00:09:06,470
+on smiling attractiveness and found all
+five smile types received positive
+
+560
+00:09:06,470 --> 00:09:06,480
+five smile types received positive
+ 
+
+561
+00:09:06,480 --> 00:09:08,750
+five smile types received positive
+ratings except just one the smile with a
+
+562
+00:09:08,750 --> 00:09:08,760
+ratings except just one the smile with a
+ 
+
+563
+00:09:08,760 --> 00:09:10,790
+ratings except just one the smile with a
+1 mm wide tooth gap between the front
+
+564
+00:09:10,790 --> 00:09:10,800
+1 mm wide tooth gap between the front
+ 
+
+565
+00:09:10,800 --> 00:09:12,750
+1 mm wide tooth gap between the front
+teeth perhaps large tooth gaps are not
+
+566
+00:09:12,750 --> 00:09:12,760
+teeth perhaps large tooth gaps are not
+ 
+
+567
+00:09:12,760 --> 00:09:14,630
+teeth perhaps large tooth gaps are not
+so appealing to the average person but
+
+568
+00:09:14,630 --> 00:09:14,640
+so appealing to the average person but
+ 
+
+569
+00:09:14,640 --> 00:09:16,110
+so appealing to the average person but
+it is a popular feature in the modeling
+
+570
+00:09:16,110 --> 00:09:16,120
+it is a popular feature in the modeling
+ 
+
+571
+00:09:16,120 --> 00:09:17,750
+it is a popular feature in the modeling
+industry British model Georgia May
+
+572
+00:09:17,750 --> 00:09:17,760
+industry British model Georgia May
+ 
+
+573
+00:09:17,760 --> 00:09:19,430
+industry British model Georgia May
+Jagger's tooth Gap is her most
+
+574
+00:09:19,430 --> 00:09:19,440
+Jagger's tooth Gap is her most
+ 
+
+575
+00:09:19,440 --> 00:09:21,430
+Jagger's tooth Gap is her most
+distinctive trait and America's Next Top
+
+576
+00:09:21,430 --> 00:09:21,440
+distinctive trait and America's Next Top
+ 
+
+577
+00:09:21,440 --> 00:09:24,030
+distinctive trait and America's Next Top
+Model contestant Chelsea Hurley even had
+
+578
+00:09:24,030 --> 00:09:24,040
+Model contestant Chelsea Hurley even had
+ 
+
+579
+00:09:24,040 --> 00:09:26,030
+Model contestant Chelsea Hurley even had
+her tooth Gap widen on Tyra Bank's
+
+580
+00:09:26,030 --> 00:09:26,040
+her tooth Gap widen on Tyra Bank's
+ 
+
+581
+00:09:26,040 --> 00:09:28,310
+her tooth Gap widen on Tyra Bank's
+orders during cycle 15 of the show as
+
+582
+00:09:28,310 --> 00:09:28,320
+orders during cycle 15 of the show as
+ 
+
+583
+00:09:28,320 --> 00:09:30,110
+orders during cycle 15 of the show as
+we've noted on the channel the Victoria
+
+584
+00:09:30,110 --> 00:09:30,120
+we've noted on the channel the Victoria
+ 
+
+585
+00:09:30,120 --> 00:09:32,389
+we've noted on the channel the Victoria
+Secret angels of the early 2010s all had
+
+586
+00:09:32,389 --> 00:09:32,399
+Secret angels of the early 2010s all had
+ 
+
+587
+00:09:32,399 --> 00:09:34,389
+Secret angels of the early 2010s all had
+a similar look and Jessica heart's tooth
+
+588
+00:09:34,389 --> 00:09:34,399
+a similar look and Jessica heart's tooth
+ 
+
+589
+00:09:34,399 --> 00:09:36,150
+a similar look and Jessica heart's tooth
+capap helped her stand out especially
+
+590
+00:09:36,150 --> 00:09:36,160
+capap helped her stand out especially
+ 
+
+591
+00:09:36,160 --> 00:09:38,190
+capap helped her stand out especially
+from a look alike Ain Heatherton and
+
+592
+00:09:38,190 --> 00:09:38,200
+from a look alike Ain Heatherton and
+ 
+
+593
+00:09:38,200 --> 00:09:40,190
+from a look alike Ain Heatherton and
+Lily Donaldson who all walk the same
+
+594
+00:09:40,190 --> 00:09:40,200
+Lily Donaldson who all walk the same
+ 
+
+595
+00:09:40,200 --> 00:09:42,790
+Lily Donaldson who all walk the same
+2012 annual Victoria Secret fashion show
+
+596
+00:09:42,790 --> 00:09:42,800
+2012 annual Victoria Secret fashion show
+ 
+
+597
+00:09:42,800 --> 00:09:44,310
+2012 annual Victoria Secret fashion show
+together outside of the Western World
+
+598
+00:09:44,310 --> 00:09:44,320
+together outside of the Western World
+ 
+
+599
+00:09:44,320 --> 00:09:46,509
+together outside of the Western World
+opinions on tooth gaps quite strongly
+
+600
+00:09:46,509 --> 00:09:46,519
+opinions on tooth gaps quite strongly
+ 
+
+601
+00:09:46,519 --> 00:09:48,430
+opinions on tooth gaps quite strongly
+vary the 2023 Malaysian sample
+
+602
+00:09:48,430 --> 00:09:48,440
+vary the 2023 Malaysian sample
+ 
+
+603
+00:09:48,440 --> 00:09:50,470
+vary the 2023 Malaysian sample
+considered some tooth gaps attractive
+
+604
+00:09:50,470 --> 00:09:50,480
+considered some tooth gaps attractive
+ 
+
+605
+00:09:50,480 --> 00:09:52,710
+considered some tooth gaps attractive
+but opinions varied by demographic
+
+606
+00:09:52,710 --> 00:09:52,720
+but opinions varied by demographic
+ 
+
+607
+00:09:52,720 --> 00:09:55,269
+but opinions varied by demographic
+overall a tooth capap of5 mm was
+
+608
+00:09:55,269 --> 00:09:55,279
+overall a tooth capap of5 mm was
+ 
+
+609
+00:09:55,279 --> 00:09:57,110
+overall a tooth capap of5 mm was
+considered aesthetically pleasing while
+
+610
+00:09:57,110 --> 00:09:57,120
+considered aesthetically pleasing while
+ 
+
+611
+00:09:57,120 --> 00:09:59,430
+considered aesthetically pleasing while
+gaps of 4 mm looked unattractive and
+
+612
+00:09:59,430 --> 00:09:59,440
+gaps of 4 mm looked unattractive and
+ 
+
+613
+00:09:59,440 --> 00:10:01,310
+gaps of 4 mm looked unattractive and
+were deemed to require treatment the
+
+614
+00:10:01,310 --> 00:10:01,320
+were deemed to require treatment the
+ 
+
+615
+00:10:01,320 --> 00:10:03,509
+were deemed to require treatment the
+majority of Nigerian women in a 2015
+
+616
+00:10:03,509 --> 00:10:03,519
+majority of Nigerian women in a 2015
+ 
+
+617
+00:10:03,519 --> 00:10:05,670
+majority of Nigerian women in a 2015
+selected sample considered tooth caps
+
+618
+00:10:05,670 --> 00:10:05,680
+selected sample considered tooth caps
+ 
+
+619
+00:10:05,680 --> 00:10:07,430
+selected sample considered tooth caps
+beautiful and desired an artificially
+
+620
+00:10:07,430 --> 00:10:07,440
+beautiful and desired an artificially
+ 
+
+621
+00:10:07,440 --> 00:10:09,269
+beautiful and desired an artificially
+created tooth Gap from themselves and on
+
+622
+00:10:09,269 --> 00:10:09,279
+created tooth Gap from themselves and on
+ 
+
+623
+00:10:09,279 --> 00:10:10,870
+created tooth Gap from themselves and on
+the other hand Al shami and colleague
+
+624
+00:10:10,870 --> 00:10:10,880
+the other hand Al shami and colleague
+ 
+
+625
+00:10:10,880 --> 00:10:12,430
+the other hand Al shami and colleague
+showed that a sample of jordanians
+
+626
+00:10:12,430 --> 00:10:12,440
+showed that a sample of jordanians
+ 
+
+627
+00:10:12,440 --> 00:10:14,630
+showed that a sample of jordanians
+consider tooth gaps unattractive and
+
+628
+00:10:14,630 --> 00:10:14,640
+consider tooth gaps unattractive and
+ 
+
+629
+00:10:14,640 --> 00:10:16,790
+consider tooth gaps unattractive and
+deem them worthy of closure most of the
+
+630
+00:10:16,790 --> 00:10:16,800
+deem them worthy of closure most of the
+ 
+
+631
+00:10:16,800 --> 00:10:18,590
+deem them worthy of closure most of the
+other striking features on this list are
+
+632
+00:10:18,590 --> 00:10:18,600
+other striking features on this list are
+ 
+
+633
+00:10:18,600 --> 00:10:20,230
+other striking features on this list are
+genetically determined but here's one
+
+634
+00:10:20,230 --> 00:10:20,240
+genetically determined but here's one
+ 
+
+635
+00:10:20,240 --> 00:10:21,790
+genetically determined but here's one
+you might have a strong influence on
+
+636
+00:10:21,790 --> 00:10:21,800
+you might have a strong influence on
+ 
+
+637
+00:10:21,800 --> 00:10:23,190
+you might have a strong influence on
+over yourself your hair could be
+
+638
+00:10:23,190 --> 00:10:23,200
+over yourself your hair could be
+ 
+
+639
+00:10:23,200 --> 00:10:25,030
+over yourself your hair could be
+striking for many different reasons it
+
+640
+00:10:25,030 --> 00:10:25,040
+striking for many different reasons it
+ 
+
+641
+00:10:25,040 --> 00:10:27,190
+striking for many different reasons it
+has a unique texture a thickness a rare
+
+642
+00:10:27,190 --> 00:10:27,200
+has a unique texture a thickness a rare
+ 
+
+643
+00:10:27,200 --> 00:10:29,710
+has a unique texture a thickness a rare
+color either natural or unnatural or an
+
+644
+00:10:29,710 --> 00:10:29,720
+color either natural or unnatural or an
+ 
+
+645
+00:10:29,720 --> 00:10:31,350
+color either natural or unnatural or an
+unusual length but perhaps the most
+
+646
+00:10:31,350 --> 00:10:31,360
+unusual length but perhaps the most
+ 
+
+647
+00:10:31,360 --> 00:10:33,310
+unusual length but perhaps the most
+striking hairstyle choice for women is
+
+648
+00:10:33,310 --> 00:10:33,320
+striking hairstyle choice for women is
+ 
+
+649
+00:10:33,320 --> 00:10:35,269
+striking hairstyle choice for women is
+the absence of hair itself the choice to
+
+650
+00:10:35,269 --> 00:10:35,279
+the absence of hair itself the choice to
+ 
+
+651
+00:10:35,279 --> 00:10:37,069
+the absence of hair itself the choice to
+go bold is a little extreme but a
+
+652
+00:10:37,069 --> 00:10:37,079
+go bold is a little extreme but a
+ 
+
+653
+00:10:37,079 --> 00:10:38,550
+go bold is a little extreme but a
+minority of young women do choose to
+
+654
+00:10:38,550 --> 00:10:38,560
+minority of young women do choose to
+ 
+
+655
+00:10:38,560 --> 00:10:40,190
+minority of young women do choose to
+wear their hair quite short and this can
+
+656
+00:10:40,190 --> 00:10:40,200
+wear their hair quite short and this can
+ 
+
+657
+00:10:40,200 --> 00:10:41,870
+wear their hair quite short and this can
+help them stand out depending on their
+
+658
+00:10:41,870 --> 00:10:41,880
+help them stand out depending on their
+ 
+
+659
+00:10:41,880 --> 00:10:43,710
+help them stand out depending on their
+facial archetype perhaps best
+
+660
+00:10:43,710 --> 00:10:43,720
+facial archetype perhaps best
+ 
+
+661
+00:10:43,720 --> 00:10:45,590
+facial archetype perhaps best
+illustrated by Audrey heurn who was
+
+662
+00:10:45,590 --> 00:10:45,600
+illustrated by Audrey heurn who was
+ 
+
+663
+00:10:45,600 --> 00:10:47,590
+illustrated by Audrey heurn who was
+known for the contrast between her Ultra
+
+664
+00:10:47,590 --> 00:10:47,600
+known for the contrast between her Ultra
+ 
+
+665
+00:10:47,600 --> 00:10:49,829
+known for the contrast between her Ultra
+feminine middle face features and her
+
+666
+00:10:49,829 --> 00:10:49,839
+feminine middle face features and her
+ 
+
+667
+00:10:49,839 --> 00:10:51,710
+feminine middle face features and her
+pixie haircut created the gamine
+
+668
+00:10:51,710 --> 00:10:51,720
+pixie haircut created the gamine
+ 
+
+669
+00:10:51,720 --> 00:10:54,069
+pixie haircut created the gamine
+archetype in a similar way Jason Mamoa
+
+670
+00:10:54,069 --> 00:10:54,079
+archetype in a similar way Jason Mamoa
+ 
+
+671
+00:10:54,079 --> 00:10:55,790
+archetype in a similar way Jason Mamoa
+can easily pull off long hair which is
+
+672
+00:10:55,790 --> 00:10:55,800
+can easily pull off long hair which is
+ 
+
+673
+00:10:55,800 --> 00:10:57,790
+can easily pull off long hair which is
+considered more feminine in our society
+
+674
+00:10:57,790 --> 00:10:57,800
+considered more feminine in our society
+ 
+
+675
+00:10:57,800 --> 00:10:59,310
+considered more feminine in our society
+thanks to his otherwise High hper
+
+676
+00:10:59,310 --> 00:10:59,320
+thanks to his otherwise High hper
+ 
+
+677
+00:10:59,320 --> 00:11:00,949
+thanks to his otherwise High hper
+masculine appearance we know that a
+
+678
+00:11:00,949 --> 00:11:00,959
+masculine appearance we know that a
+ 
+
+679
+00:11:00,959 --> 00:11:03,230
+masculine appearance we know that a
+shorter haircut is striking for women
+
+680
+00:11:03,230 --> 00:11:03,240
+shorter haircut is striking for women
+ 
+
+681
+00:11:03,240 --> 00:11:04,949
+shorter haircut is striking for women
+but does it actually impact your
+
+682
+00:11:04,949 --> 00:11:04,959
+but does it actually impact your
+ 
+
+683
+00:11:04,959 --> 00:11:07,190
+but does it actually impact your
+physical attractiveness mesal confirmed
+
+684
+00:11:07,190 --> 00:11:07,200
+physical attractiveness mesal confirmed
+ 
+
+685
+00:11:07,200 --> 00:11:09,110
+physical attractiveness mesal confirmed
+that men rated medium and longer lengths
+
+686
+00:11:09,110 --> 00:11:09,120
+that men rated medium and longer lengths
+ 
+
+687
+00:11:09,120 --> 00:11:11,069
+that men rated medium and longer lengths
+of hair as significantly more attractive
+
+688
+00:11:11,069 --> 00:11:11,079
+of hair as significantly more attractive
+ 
+
+689
+00:11:11,079 --> 00:11:12,670
+of hair as significantly more attractive
+and healthier short hair decreased
+
+690
+00:11:12,670 --> 00:11:12,680
+and healthier short hair decreased
+ 
+
+691
+00:11:12,680 --> 00:11:14,310
+and healthier short hair decreased
+attractiveness for women with both
+
+692
+00:11:14,310 --> 00:11:14,320
+attractiveness for women with both
+ 
+
+693
+00:11:14,320 --> 00:11:16,310
+attractiveness for women with both
+feminine or masculine faces but
+
+694
+00:11:16,310 --> 00:11:16,320
+feminine or masculine faces but
+ 
+
+695
+00:11:16,320 --> 00:11:17,990
+feminine or masculine faces but
+attractive women with short hair was
+
+696
+00:11:17,990 --> 00:11:18,000
+attractive women with short hair was
+ 
+
+697
+00:11:18,000 --> 00:11:19,430
+attractive women with short hair was
+still considered better looking than
+
+698
+00:11:19,430 --> 00:11:19,440
+still considered better looking than
+ 
+
+699
+00:11:19,440 --> 00:11:21,629
+still considered better looking than
+women with less attractive faces and
+
+700
+00:11:21,629 --> 00:11:21,639
+women with less attractive faces and
+ 
+
+701
+00:11:21,639 --> 00:11:23,430
+women with less attractive faces and
+longer hair even though a shorter cut
+
+702
+00:11:23,430 --> 00:11:23,440
+longer hair even though a shorter cut
+ 
+
+703
+00:11:23,440 --> 00:11:25,470
+longer hair even though a shorter cut
+can decrease perceptions of beauty pixie
+
+704
+00:11:25,470 --> 00:11:25,480
+can decrease perceptions of beauty pixie
+ 
+
+705
+00:11:25,480 --> 00:11:27,150
+can decrease perceptions of beauty pixie
+cuts are quite common in the modeling
+
+706
+00:11:27,150 --> 00:11:27,160
+cuts are quite common in the modeling
+ 
+
+707
+00:11:27,160 --> 00:11:29,190
+cuts are quite common in the modeling
+industry to create a more striking look
+
+708
+00:11:29,190 --> 00:11:29,200
+industry to create a more striking look
+ 
+
+709
+00:11:29,200 --> 00:11:30,829
+industry to create a more striking look
+short haircuts as part of a makeover
+
+710
+00:11:30,829 --> 00:11:30,839
+short haircuts as part of a makeover
+ 
+
+711
+00:11:30,839 --> 00:11:32,870
+short haircuts as part of a makeover
+were popular on America's desktop model
+
+712
+00:11:32,870 --> 00:11:32,880
+were popular on America's desktop model
+ 
+
+713
+00:11:32,880 --> 00:11:34,990
+were popular on America's desktop model
+including for Cassandra jeene a passion
+
+714
+00:11:34,990 --> 00:11:35,000
+including for Cassandra jeene a passion
+ 
+
+715
+00:11:35,000 --> 00:11:37,110
+including for Cassandra jeene a passion
+Queen from cycle 5 whose face was
+
+716
+00:11:37,110 --> 00:11:37,120
+Queen from cycle 5 whose face was
+ 
+
+717
+00:11:37,120 --> 00:11:39,069
+Queen from cycle 5 whose face was
+classically beautiful with few truly
+
+718
+00:11:39,069 --> 00:11:39,079
+classically beautiful with few truly
+ 
+
+719
+00:11:39,079 --> 00:11:40,710
+classically beautiful with few truly
+striking traits described as safe and
+
+720
+00:11:40,710 --> 00:11:40,720
+striking traits described as safe and
+ 
+
+721
+00:11:40,720 --> 00:11:42,870
+striking traits described as safe and
+Bland Tyra Banks gave her a pixie cut
+
+722
+00:11:42,870 --> 00:11:42,880
+Bland Tyra Banks gave her a pixie cut
+ 
+
+723
+00:11:42,880 --> 00:11:44,910
+Bland Tyra Banks gave her a pixie cut
+for an edgier appearance you can see why
+
+724
+00:11:44,910 --> 00:11:44,920
+for an edgier appearance you can see why
+ 
+
+725
+00:11:44,920 --> 00:11:46,389
+for an edgier appearance you can see why
+this is a benefit for those that want to
+
+726
+00:11:46,389 --> 00:11:46,399
+this is a benefit for those that want to
+ 
+
+727
+00:11:46,399 --> 00:11:48,110
+this is a benefit for those that want to
+stand out as always if you'd like to
+
+728
+00:11:48,110 --> 00:11:48,120
+stand out as always if you'd like to
+ 
+
+729
+00:11:48,120 --> 00:11:49,550
+stand out as always if you'd like to
+learn more about your face whether you
+
+730
+00:11:49,550 --> 00:11:49,560
+learn more about your face whether you
+ 
+
+731
+00:11:49,560 --> 00:11:50,990
+learn more about your face whether you
+can pull off short hair if you'd like
+
+732
+00:11:50,990 --> 00:11:51,000
+can pull off short hair if you'd like
+ 
+
+733
+00:11:51,000 --> 00:11:53,190
+can pull off short hair if you'd like
+our opinions on a matter of your face
+
+734
+00:11:53,190 --> 00:11:53,200
+our opinions on a matter of your face
+ 
+
+735
+00:11:53,200 --> 00:11:54,590
+our opinions on a matter of your face
+you'd like to get your face analyzed by
+
+736
+00:11:54,590 --> 00:11:54,600
+you'd like to get your face analyzed by
+ 
+
+737
+00:11:54,600 --> 00:11:56,110
+you'd like to get your face analyzed by
+a team of doctors and dentists you can
+
+738
+00:11:56,110 --> 00:11:56,120
+a team of doctors and dentists you can
+ 
+
+739
+00:11:56,120 --> 00:11:57,550
+a team of doctors and dentists you can
+head over to the C's website and
+
+740
+00:11:57,550 --> 00:11:57,560
+head over to the C's website and
+ 
+
+741
+00:11:57,560 --> 00:11:59,790
+head over to the C's website and
+commission yourself a aesthetic report
+
+742
+00:11:59,790 --> 00:11:59,800
+commission yourself a aesthetic report
+ 
+
+743
+00:11:59,800 --> 00:12:02,230
+commission yourself a aesthetic report
+which is an analysis from our team in a
+
+744
+00:12:02,230 --> 00:12:02,240
+which is an analysis from our team in a
+ 
+
+745
+00:12:02,240 --> 00:12:04,470
+which is an analysis from our team in a
+rigid structured way for feedback or
+
+746
+00:12:04,470 --> 00:12:04,480
+rigid structured way for feedback or
+ 
+
+747
+00:12:04,480 --> 00:12:06,470
+rigid structured way for feedback or
+second opinions and as always I'll catch
+
+748
+00:12:06,470 --> 00:12:06,480
+second opinions and as always I'll catch
+ 
+
+749
+00:12:06,480 --> 00:12:09,959
+second opinions and as always I'll catch
+you all in the next one
+

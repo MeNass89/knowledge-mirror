@@ -1,0 +1,3665 @@
+1
+00:00:00,320 --> 00:00:02,710
+
+the skull is made up of 22 bones with
+
+2
+00:00:02,710 --> 00:00:02,720
+the skull is made up of 22 bones with
+ 
+
+3
+00:00:02,720 --> 00:00:04,390
+the skull is made up of 22 bones with
+every unique face having its own
+
+4
+00:00:04,390 --> 00:00:04,400
+every unique face having its own
+ 
+
+5
+00:00:04,400 --> 00:00:05,269
+every unique face having its own
+variation
+
+6
+00:00:05,269 --> 00:00:05,279
+variation
+ 
+
+7
+00:00:05,279 --> 00:00:06,789
+variation
+due to the environment that it was
+
+8
+00:00:06,789 --> 00:00:06,799
+due to the environment that it was
+ 
+
+9
+00:00:06,799 --> 00:00:09,030
+due to the environment that it was
+raised up in and every person having
+
+10
+00:00:09,030 --> 00:00:09,040
+raised up in and every person having
+ 
+
+11
+00:00:09,040 --> 00:00:10,310
+raised up in and every person having
+distinctive soft tissue
+
+12
+00:00:10,310 --> 00:00:10,320
+distinctive soft tissue
+ 
+
+13
+00:00:10,320 --> 00:00:12,870
+distinctive soft tissue
+facial features so how do forensic
+
+14
+00:00:12,870 --> 00:00:12,880
+facial features so how do forensic
+ 
+
+15
+00:00:12,880 --> 00:00:14,310
+facial features so how do forensic
+scientists piece together the
+
+16
+00:00:14,310 --> 00:00:14,320
+scientists piece together the
+ 
+
+17
+00:00:14,320 --> 00:00:17,109
+scientists piece together the
+complicated puzzle of skeletal remains
+
+18
+00:00:17,109 --> 00:00:17,119
+complicated puzzle of skeletal remains
+ 
+
+19
+00:00:17,119 --> 00:00:19,830
+complicated puzzle of skeletal remains
+to develop an intricate 3d model of what
+
+20
+00:00:19,830 --> 00:00:19,840
+to develop an intricate 3d model of what
+ 
+
+21
+00:00:19,840 --> 00:00:21,750
+to develop an intricate 3d model of what
+the face looked like
+
+22
+00:00:21,750 --> 00:00:21,760
+the face looked like
+ 
+
+23
+00:00:21,760 --> 00:00:23,670
+the face looked like
+the importance of facial aesthetics is
+
+24
+00:00:23,670 --> 00:00:23,680
+the importance of facial aesthetics is
+ 
+
+25
+00:00:23,680 --> 00:00:25,910
+the importance of facial aesthetics is
+found in a variety of disciplines
+
+26
+00:00:25,910 --> 00:00:25,920
+found in a variety of disciplines
+ 
+
+27
+00:00:25,920 --> 00:00:28,550
+found in a variety of disciplines
+proving it to be a multifaceted science
+
+28
+00:00:28,550 --> 00:00:28,560
+proving it to be a multifaceted science
+ 
+
+29
+00:00:28,560 --> 00:00:29,990
+proving it to be a multifaceted science
+that is valued throughout both
+
+30
+00:00:29,990 --> 00:00:30,000
+that is valued throughout both
+ 
+
+31
+00:00:30,000 --> 00:00:32,630
+that is valued throughout both
+eastern and western culture you may see
+
+32
+00:00:32,630 --> 00:00:32,640
+eastern and western culture you may see
+ 
+
+33
+00:00:32,640 --> 00:00:34,549
+eastern and western culture you may see
+the fruits of facial aesthetic research
+
+34
+00:00:34,549 --> 00:00:34,559
+the fruits of facial aesthetic research
+ 
+
+35
+00:00:34,559 --> 00:00:36,709
+the fruits of facial aesthetic research
+in physical anthropology who look at the
+
+36
+00:00:36,709 --> 00:00:36,719
+in physical anthropology who look at the
+ 
+
+37
+00:00:36,719 --> 00:00:39,110
+in physical anthropology who look at the
+cultural nuances and differences
+
+38
+00:00:39,110 --> 00:00:39,120
+cultural nuances and differences
+ 
+
+39
+00:00:39,120 --> 00:00:41,030
+cultural nuances and differences
+between facial constructions across
+
+40
+00:00:41,030 --> 00:00:41,040
+between facial constructions across
+ 
+
+41
+00:00:41,040 --> 00:00:42,709
+between facial constructions across
+different populations
+
+42
+00:00:42,709 --> 00:00:42,719
+different populations
+ 
+
+43
+00:00:42,719 --> 00:00:44,790
+different populations
+you may see it with plastic surgeons who
+
+44
+00:00:44,790 --> 00:00:44,800
+you may see it with plastic surgeons who
+ 
+
+45
+00:00:44,800 --> 00:00:46,470
+you may see it with plastic surgeons who
+operationalize facial aesthetics
+
+46
+00:00:46,470 --> 00:00:46,480
+operationalize facial aesthetics
+ 
+
+47
+00:00:46,480 --> 00:00:47,190
+operationalize facial aesthetics
+research
+
+48
+00:00:47,190 --> 00:00:47,200
+research
+ 
+
+49
+00:00:47,200 --> 00:00:49,430
+research
+to redefine the facial features of their
+
+50
+00:00:49,430 --> 00:00:49,440
+to redefine the facial features of their
+ 
+
+51
+00:00:49,440 --> 00:00:50,389
+to redefine the facial features of their
+patients
+
+52
+00:00:50,389 --> 00:00:50,399
+patients
+ 
+
+53
+00:00:50,399 --> 00:00:52,150
+patients
+you will also see facial aesthetics
+
+54
+00:00:52,150 --> 00:00:52,160
+you will also see facial aesthetics
+ 
+
+55
+00:00:52,160 --> 00:00:53,830
+you will also see facial aesthetics
+research with psychologists
+
+56
+00:00:53,830 --> 00:00:53,840
+research with psychologists
+ 
+
+57
+00:00:53,840 --> 00:00:56,549
+research with psychologists
+who assess and continually conceptualize
+
+58
+00:00:56,549 --> 00:00:56,559
+who assess and continually conceptualize
+ 
+
+59
+00:00:56,559 --> 00:00:58,709
+who assess and continually conceptualize
+the link between cognitive psychology
+
+60
+00:00:58,709 --> 00:00:58,719
+the link between cognitive psychology
+ 
+
+61
+00:00:58,719 --> 00:01:00,310
+the link between cognitive psychology
+and perception with facial
+
+62
+00:01:00,310 --> 00:01:00,320
+and perception with facial
+ 
+
+63
+00:01:00,320 --> 00:01:02,069
+and perception with facial
+attractiveness on top of that
+
+64
+00:01:02,069 --> 00:01:02,079
+attractiveness on top of that
+ 
+
+65
+00:01:02,079 --> 00:01:04,390
+attractiveness on top of that
+engineers and data scientists use facial
+
+66
+00:01:04,390 --> 00:01:04,400
+engineers and data scientists use facial
+ 
+
+67
+00:01:04,400 --> 00:01:05,910
+engineers and data scientists use facial
+aesthetics research to develop
+
+68
+00:01:05,910 --> 00:01:05,920
+aesthetics research to develop
+ 
+
+69
+00:01:05,920 --> 00:01:07,350
+aesthetics research to develop
+artificial intelligence
+
+70
+00:01:07,350 --> 00:01:07,360
+artificial intelligence
+ 
+
+71
+00:01:07,360 --> 00:01:09,510
+artificial intelligence
+that can calculate and assess aesthetic
+
+72
+00:01:09,510 --> 00:01:09,520
+that can calculate and assess aesthetic
+ 
+
+73
+00:01:09,520 --> 00:01:10,469
+that can calculate and assess aesthetic
+ideals
+
+74
+00:01:10,469 --> 00:01:10,479
+ideals
+ 
+
+75
+00:01:10,479 --> 00:01:13,109
+ideals
+and most importantly for today forensic
+
+76
+00:01:13,109 --> 00:01:13,119
+and most importantly for today forensic
+ 
+
+77
+00:01:13,119 --> 00:01:14,710
+and most importantly for today forensic
+scientists use facial aesthetics
+
+78
+00:01:14,710 --> 00:01:14,720
+scientists use facial aesthetics
+ 
+
+79
+00:01:14,720 --> 00:01:15,270
+scientists use facial aesthetics
+research
+
+80
+00:01:15,270 --> 00:01:15,280
+research
+ 
+
+81
+00:01:15,280 --> 00:01:17,910
+research
+for facial reconstruction allowing them
+
+82
+00:01:17,910 --> 00:01:17,920
+for facial reconstruction allowing them
+ 
+
+83
+00:01:17,920 --> 00:01:19,670
+for facial reconstruction allowing them
+to identify diseased people
+
+84
+00:01:19,670 --> 00:01:19,680
+to identify diseased people
+ 
+
+85
+00:01:19,680 --> 00:01:22,630
+to identify diseased people
+whose skeletons have once deteriorated
+
+86
+00:01:22,630 --> 00:01:22,640
+whose skeletons have once deteriorated
+ 
+
+87
+00:01:22,640 --> 00:01:24,149
+whose skeletons have once deteriorated
+archaeologists also use facial
+
+88
+00:01:24,149 --> 00:01:24,159
+archaeologists also use facial
+ 
+
+89
+00:01:24,159 --> 00:01:25,590
+archaeologists also use facial
+reconstruction technology
+
+90
+00:01:25,590 --> 00:01:25,600
+reconstruction technology
+ 
+
+91
+00:01:25,600 --> 00:01:27,109
+reconstruction technology
+developed through facial aesthetics
+
+92
+00:01:27,109 --> 00:01:27,119
+developed through facial aesthetics
+ 
+
+93
+00:01:27,119 --> 00:01:29,590
+developed through facial aesthetics
+research allowing them to create 3d
+
+94
+00:01:29,590 --> 00:01:29,600
+research allowing them to create 3d
+ 
+
+95
+00:01:29,600 --> 00:01:30,390
+research allowing them to create 3d
+portraits of
+
+96
+00:01:30,390 --> 00:01:30,400
+portraits of
+ 
+
+97
+00:01:30,400 --> 00:01:32,310
+portraits of
+people from the past like ancient
+
+98
+00:01:32,310 --> 00:01:32,320
+people from the past like ancient
+ 
+
+99
+00:01:32,320 --> 00:01:34,789
+people from the past like ancient
+egyptian mummies or even musicians like
+
+100
+00:01:34,789 --> 00:01:34,799
+egyptian mummies or even musicians like
+ 
+
+101
+00:01:34,799 --> 00:01:35,590
+egyptian mummies or even musicians like
+bach
+
+102
+00:01:35,590 --> 00:01:35,600
+bach
+ 
+
+103
+00:01:35,600 --> 00:01:37,030
+bach
+today we're going to look at how
+
+104
+00:01:37,030 --> 00:01:37,040
+today we're going to look at how
+ 
+
+105
+00:01:37,040 --> 00:01:39,190
+today we're going to look at how
+archaeologists and forensic scientists
+
+106
+00:01:39,190 --> 00:01:39,200
+archaeologists and forensic scientists
+ 
+
+107
+00:01:39,200 --> 00:01:41,670
+archaeologists and forensic scientists
+balance a scientific rigor supported by
+
+108
+00:01:41,670 --> 00:01:41,680
+balance a scientific rigor supported by
+ 
+
+109
+00:01:41,680 --> 00:01:44,230
+balance a scientific rigor supported by
+the extensive field of facial aesthetics
+
+110
+00:01:44,230 --> 00:01:44,240
+the extensive field of facial aesthetics
+ 
+
+111
+00:01:44,240 --> 00:01:46,710
+the extensive field of facial aesthetics
+and artistic interpretation to develop
+
+112
+00:01:46,710 --> 00:01:46,720
+and artistic interpretation to develop
+ 
+
+113
+00:01:46,720 --> 00:01:47,990
+and artistic interpretation to develop
+the most precise and
+
+114
+00:01:47,990 --> 00:01:48,000
+the most precise and
+ 
+
+115
+00:01:48,000 --> 00:01:50,310
+the most precise and
+accurate reconstructions of faces of the
+
+116
+00:01:50,310 --> 00:01:50,320
+accurate reconstructions of faces of the
+ 
+
+117
+00:01:50,320 --> 00:01:51,990
+accurate reconstructions of faces of the
+deceased
+
+118
+00:01:51,990 --> 00:01:52,000
+deceased
+ 
+
+119
+00:01:52,000 --> 00:01:54,710
+deceased
+forensic facial anthropology and science
+
+120
+00:01:54,710 --> 00:01:54,720
+forensic facial anthropology and science
+ 
+
+121
+00:01:54,720 --> 00:01:56,709
+forensic facial anthropology and science
+is the interpretation of human remains
+
+122
+00:01:56,709 --> 00:01:56,719
+is the interpretation of human remains
+ 
+
+123
+00:01:56,719 --> 00:01:58,630
+is the interpretation of human remains
+to attempt to depict the faces of the
+
+124
+00:01:58,630 --> 00:01:58,640
+to attempt to depict the faces of the
+ 
+
+125
+00:01:58,640 --> 00:01:59,749
+to attempt to depict the faces of the
+individual
+
+126
+00:01:59,749 --> 00:01:59,759
+individual
+ 
+
+127
+00:01:59,759 --> 00:02:02,069
+individual
+in recent years this field has come into
+
+128
+00:02:02,069 --> 00:02:02,079
+in recent years this field has come into
+ 
+
+129
+00:02:02,079 --> 00:02:04,069
+in recent years this field has come into
+light after the major natural disasters
+
+130
+00:02:04,069 --> 00:02:04,079
+light after the major natural disasters
+ 
+
+131
+00:02:04,079 --> 00:02:06,789
+light after the major natural disasters
+of the boxing day tsunami in indonesia
+
+132
+00:02:06,789 --> 00:02:06,799
+of the boxing day tsunami in indonesia
+ 
+
+133
+00:02:06,799 --> 00:02:09,109
+of the boxing day tsunami in indonesia
+and hurricane katrina in america just a
+
+134
+00:02:09,109 --> 00:02:09,119
+and hurricane katrina in america just a
+ 
+
+135
+00:02:09,119 --> 00:02:10,150
+and hurricane katrina in america just a
+year later
+
+136
+00:02:10,150 --> 00:02:10,160
+year later
+ 
+
+137
+00:02:10,160 --> 00:02:11,990
+year later
+with so many lives lost and bodies
+
+138
+00:02:11,990 --> 00:02:12,000
+with so many lives lost and bodies
+ 
+
+139
+00:02:12,000 --> 00:02:14,470
+with so many lives lost and bodies
+decomposed years of facial construction
+
+140
+00:02:14,470 --> 00:02:14,480
+decomposed years of facial construction
+ 
+
+141
+00:02:14,480 --> 00:02:16,150
+decomposed years of facial construction
+surgery came into play
+
+142
+00:02:16,150 --> 00:02:16,160
+surgery came into play
+ 
+
+143
+00:02:16,160 --> 00:02:18,869
+surgery came into play
+to literally piece together humans as
+
+144
+00:02:18,869 --> 00:02:18,879
+to literally piece together humans as
+ 
+
+145
+00:02:18,879 --> 00:02:20,229
+to literally piece together humans as
+macabre as that sounds
+
+146
+00:02:20,229 --> 00:02:20,239
+macabre as that sounds
+ 
+
+147
+00:02:20,239 --> 00:02:21,830
+macabre as that sounds
+when you look at the human face the
+
+148
+00:02:21,830 --> 00:02:21,840
+when you look at the human face the
+ 
+
+149
+00:02:21,840 --> 00:02:24,229
+when you look at the human face the
+unique elements of every single person
+
+150
+00:02:24,229 --> 00:02:24,239
+unique elements of every single person
+ 
+
+151
+00:02:24,239 --> 00:02:26,550
+unique elements of every single person
+can be daunting every human has their
+
+152
+00:02:26,550 --> 00:02:26,560
+can be daunting every human has their
+ 
+
+153
+00:02:26,560 --> 00:02:27,830
+can be daunting every human has their
+own unique skin color
+
+154
+00:02:27,830 --> 00:02:27,840
+own unique skin color
+ 
+
+155
+00:02:27,840 --> 00:02:30,070
+own unique skin color
+hair style eye color no shape eye shape
+
+156
+00:02:30,070 --> 00:02:30,080
+hair style eye color no shape eye shape
+ 
+
+157
+00:02:30,080 --> 00:02:32,229
+hair style eye color no shape eye shape
+cheekbone formation jawline ratio
+
+158
+00:02:32,229 --> 00:02:32,239
+cheekbone formation jawline ratio
+ 
+
+159
+00:02:32,239 --> 00:02:34,949
+cheekbone formation jawline ratio
+and so on what is important to forensic
+
+160
+00:02:34,949 --> 00:02:34,959
+and so on what is important to forensic
+ 
+
+161
+00:02:34,959 --> 00:02:36,710
+and so on what is important to forensic
+scientists and archaeologists
+
+162
+00:02:36,710 --> 00:02:36,720
+scientists and archaeologists
+ 
+
+163
+00:02:36,720 --> 00:02:38,470
+scientists and archaeologists
+is how these facial features join
+
+164
+00:02:38,470 --> 00:02:38,480
+is how these facial features join
+ 
+
+165
+00:02:38,480 --> 00:02:40,710
+is how these facial features join
+together and then complement each other
+
+166
+00:02:40,710 --> 00:02:40,720
+together and then complement each other
+ 
+
+167
+00:02:40,720 --> 00:02:42,630
+together and then complement each other
+which allows them to use morphological
+
+168
+00:02:42,630 --> 00:02:42,640
+which allows them to use morphological
+ 
+
+169
+00:02:42,640 --> 00:02:44,949
+which allows them to use morphological
+qualities of the human skull for example
+
+170
+00:02:44,949 --> 00:02:44,959
+qualities of the human skull for example
+ 
+
+171
+00:02:44,959 --> 00:02:45,270
+qualities of the human skull for example
+to
+
+172
+00:02:45,270 --> 00:02:45,280
+to
+ 
+
+173
+00:02:45,280 --> 00:02:47,190
+to
+piece together the puzzle of the human
+
+174
+00:02:47,190 --> 00:02:47,200
+piece together the puzzle of the human
+ 
+
+175
+00:02:47,200 --> 00:02:49,670
+piece together the puzzle of the human
+face as stated by a seminal
+
+176
+00:02:49,670 --> 00:02:49,680
+face as stated by a seminal
+ 
+
+177
+00:02:49,680 --> 00:02:52,150
+face as stated by a seminal
+2016 anatomical paper by caroline
+
+178
+00:02:52,150 --> 00:02:52,160
+2016 anatomical paper by caroline
+ 
+
+179
+00:02:52,160 --> 00:02:53,190
+2016 anatomical paper by caroline
+wilkinson
+
+180
+00:02:53,190 --> 00:02:53,200
+wilkinson
+ 
+
+181
+00:02:53,200 --> 00:02:54,630
+wilkinson
+the mainstream method for facial
+
+182
+00:02:54,630 --> 00:02:54,640
+the mainstream method for facial
+ 
+
+183
+00:02:54,640 --> 00:02:56,630
+the mainstream method for facial
+reconstruction is through a 3d
+
+184
+00:02:56,630 --> 00:02:56,640
+reconstruction is through a 3d
+ 
+
+185
+00:02:56,640 --> 00:02:58,070
+reconstruction is through a 3d
+computerized technique
+
+186
+00:02:58,070 --> 00:02:58,080
+computerized technique
+ 
+
+187
+00:02:58,080 --> 00:03:00,149
+computerized technique
+that places facial sculptures over skull
+
+188
+00:03:00,149 --> 00:03:00,159
+that places facial sculptures over skull
+ 
+
+189
+00:03:00,159 --> 00:03:02,550
+that places facial sculptures over skull
+replicas creating a facial appearance
+
+190
+00:03:02,550 --> 00:03:02,560
+replicas creating a facial appearance
+ 
+
+191
+00:03:02,560 --> 00:03:02,949
+replicas creating a facial appearance
+that
+
+192
+00:03:02,949 --> 00:03:02,959
+that
+ 
+
+193
+00:03:02,959 --> 00:03:05,589
+that
+appears somewhat living as can be seen
+
+194
+00:03:05,589 --> 00:03:05,599
+appears somewhat living as can be seen
+ 
+
+195
+00:03:05,599 --> 00:03:06,149
+appears somewhat living as can be seen
+here
+
+196
+00:03:06,149 --> 00:03:06,159
+here
+ 
+
+197
+00:03:06,159 --> 00:03:08,790
+here
+the 3d computerized model shown below by
+
+198
+00:03:08,790 --> 00:03:08,800
+the 3d computerized model shown below by
+ 
+
+199
+00:03:08,800 --> 00:03:09,350
+the 3d computerized model shown below by
+c
+
+200
+00:03:09,350 --> 00:03:09,360
+c
+ 
+
+201
+00:03:09,360 --> 00:03:11,589
+c
+is a step above the 2d sketches of
+
+202
+00:03:11,589 --> 00:03:11,599
+is a step above the 2d sketches of
+ 
+
+203
+00:03:11,599 --> 00:03:12,710
+is a step above the 2d sketches of
+earlier generations
+
+204
+00:03:12,710 --> 00:03:12,720
+earlier generations
+ 
+
+205
+00:03:12,720 --> 00:03:14,949
+earlier generations
+represented by a and above the
+
+206
+00:03:14,949 --> 00:03:14,959
+represented by a and above the
+ 
+
+207
+00:03:14,959 --> 00:03:17,990
+represented by a and above the
+clay-based 3d models represented by b
+
+208
+00:03:17,990 --> 00:03:18,000
+clay-based 3d models represented by b
+ 
+
+209
+00:03:18,000 --> 00:03:19,750
+clay-based 3d models represented by b
+conveniently the reconstruction
+
+210
+00:03:19,750 --> 00:03:19,760
+conveniently the reconstruction
+ 
+
+211
+00:03:19,760 --> 00:03:22,390
+conveniently the reconstruction
+technique here involves three elements
+
+212
+00:03:22,390 --> 00:03:22,400
+technique here involves three elements
+ 
+
+213
+00:03:22,400 --> 00:03:24,630
+technique here involves three elements
+namely anatomical modeling so how the
+
+214
+00:03:24,630 --> 00:03:24,640
+namely anatomical modeling so how the
+ 
+
+215
+00:03:24,640 --> 00:03:26,630
+namely anatomical modeling so how the
+hard dental facial structure looked
+
+216
+00:03:26,630 --> 00:03:26,640
+hard dental facial structure looked
+ 
+
+217
+00:03:26,640 --> 00:03:28,789
+hard dental facial structure looked
+morphology determination how the soft
+
+218
+00:03:28,789 --> 00:03:28,799
+morphology determination how the soft
+ 
+
+219
+00:03:28,799 --> 00:03:29,750
+morphology determination how the soft
+features looked
+
+220
+00:03:29,750 --> 00:03:29,760
+features looked
+ 
+
+221
+00:03:29,760 --> 00:03:32,149
+features looked
+and the depiction of the resulting face
+
+222
+00:03:32,149 --> 00:03:32,159
+and the depiction of the resulting face
+ 
+
+223
+00:03:32,159 --> 00:03:33,750
+and the depiction of the resulting face
+let's run over each of these steps and
+
+224
+00:03:33,750 --> 00:03:33,760
+let's run over each of these steps and
+ 
+
+225
+00:03:33,760 --> 00:03:35,350
+let's run over each of these steps and
+the link to the mainstream facial
+
+226
+00:03:35,350 --> 00:03:35,360
+the link to the mainstream facial
+ 
+
+227
+00:03:35,360 --> 00:03:36,470
+the link to the mainstream facial
+aesthetics research
+
+228
+00:03:36,470 --> 00:03:36,480
+aesthetics research
+ 
+
+229
+00:03:36,480 --> 00:03:39,910
+aesthetics research
+that is the center fold of q studio
+
+230
+00:03:39,910 --> 00:03:39,920
+that is the center fold of q studio
+ 
+
+231
+00:03:39,920 --> 00:03:42,070
+that is the center fold of q studio
+remember if not always to like this
+
+232
+00:03:42,070 --> 00:03:42,080
+remember if not always to like this
+ 
+
+233
+00:03:42,080 --> 00:03:43,670
+remember if not always to like this
+video and subscribe to the cube's
+
+234
+00:03:43,670 --> 00:03:43,680
+video and subscribe to the cube's
+ 
+
+235
+00:03:43,680 --> 00:03:44,470
+video and subscribe to the cube's
+channel
+
+236
+00:03:44,470 --> 00:03:44,480
+channel
+ 
+
+237
+00:03:44,480 --> 00:03:45,990
+channel
+i'm going to give you a 5 second break
+
+238
+00:03:45,990 --> 00:03:46,000
+i'm going to give you a 5 second break
+ 
+
+239
+00:03:46,000 --> 00:03:49,030
+i'm going to give you a 5 second break
+before i fry your brain with content
+
+240
+00:03:49,030 --> 00:03:49,040
+before i fry your brain with content
+ 
+
+241
+00:03:49,040 --> 00:03:51,670
+before i fry your brain with content
+firstly there's anatomical modelling now
+
+242
+00:03:51,670 --> 00:03:51,680
+firstly there's anatomical modelling now
+ 
+
+243
+00:03:51,680 --> 00:03:53,429
+firstly there's anatomical modelling now
+with only minor variations between
+
+244
+00:03:53,429 --> 00:03:53,439
+with only minor variations between
+ 
+
+245
+00:03:53,439 --> 00:03:54,149
+with only minor variations between
+humans
+
+246
+00:03:54,149 --> 00:03:54,159
+humans
+ 
+
+247
+00:03:54,159 --> 00:03:56,630
+humans
+bases have a similar number of muscles
+
+248
+00:03:56,630 --> 00:03:56,640
+bases have a similar number of muscles
+ 
+
+249
+00:03:56,640 --> 00:03:58,149
+bases have a similar number of muscles
+each with the same attachments and
+
+250
+00:03:58,149 --> 00:03:58,159
+each with the same attachments and
+ 
+
+251
+00:03:58,159 --> 00:03:58,949
+each with the same attachments and
+origins
+
+252
+00:03:58,949 --> 00:03:58,959
+origins
+ 
+
+253
+00:03:58,959 --> 00:04:00,630
+origins
+and this similarity is what allows
+
+254
+00:04:00,630 --> 00:04:00,640
+and this similarity is what allows
+ 
+
+255
+00:04:00,640 --> 00:04:03,509
+and this similarity is what allows
+anatomy to be an evidence-based science
+
+256
+00:04:03,509 --> 00:04:03,519
+anatomy to be an evidence-based science
+ 
+
+257
+00:04:03,519 --> 00:04:05,750
+anatomy to be an evidence-based science
+however in relation to the skull the
+
+258
+00:04:05,750 --> 00:04:05,760
+however in relation to the skull the
+ 
+
+259
+00:04:05,760 --> 00:04:07,429
+however in relation to the skull the
+size and shape of these individual
+
+260
+00:04:07,429 --> 00:04:07,439
+size and shape of these individual
+ 
+
+261
+00:04:07,439 --> 00:04:09,830
+size and shape of these individual
+muscles may vary between individuals
+
+262
+00:04:09,830 --> 00:04:09,840
+muscles may vary between individuals
+ 
+
+263
+00:04:09,840 --> 00:04:11,670
+muscles may vary between individuals
+and the size and shape of these
+
+264
+00:04:11,670 --> 00:04:11,680
+and the size and shape of these
+ 
+
+265
+00:04:11,680 --> 00:04:13,509
+and the size and shape of these
+individual muscles have a direct
+
+266
+00:04:13,509 --> 00:04:13,519
+individual muscles have a direct
+ 
+
+267
+00:04:13,519 --> 00:04:14,070
+individual muscles have a direct
+influence
+
+268
+00:04:14,070 --> 00:04:14,080
+influence
+ 
+
+269
+00:04:14,080 --> 00:04:16,710
+influence
+on craniofacial morphology or the size
+
+270
+00:04:16,710 --> 00:04:16,720
+on craniofacial morphology or the size
+ 
+
+271
+00:04:16,720 --> 00:04:19,189
+on craniofacial morphology or the size
+and shape of the skull and face
+
+272
+00:04:19,189 --> 00:04:19,199
+and shape of the skull and face
+ 
+
+273
+00:04:19,199 --> 00:04:21,110
+and shape of the skull and face
+the role of forensic scientists is to
+
+274
+00:04:21,110 --> 00:04:21,120
+the role of forensic scientists is to
+ 
+
+275
+00:04:21,120 --> 00:04:23,430
+the role of forensic scientists is to
+infer qualities about both the skull
+
+276
+00:04:23,430 --> 00:04:23,440
+infer qualities about both the skull
+ 
+
+277
+00:04:23,440 --> 00:04:25,110
+infer qualities about both the skull
+and the muscles surrounding the skull
+
+278
+00:04:25,110 --> 00:04:25,120
+and the muscles surrounding the skull
+ 
+
+279
+00:04:25,120 --> 00:04:26,950
+and the muscles surrounding the skull
+based on whatever little information
+
+280
+00:04:26,950 --> 00:04:26,960
+based on whatever little information
+ 
+
+281
+00:04:26,960 --> 00:04:27,990
+based on whatever little information
+that they have
+
+282
+00:04:27,990 --> 00:04:28,000
+that they have
+ 
+
+283
+00:04:28,000 --> 00:04:29,990
+that they have
+as the muscles attached to the skull are
+
+284
+00:04:29,990 --> 00:04:30,000
+as the muscles attached to the skull are
+ 
+
+285
+00:04:30,000 --> 00:04:32,070
+as the muscles attached to the skull are
+intrinsically linked to the bones of the
+
+286
+00:04:32,070 --> 00:04:32,080
+intrinsically linked to the bones of the
+ 
+
+287
+00:04:32,080 --> 00:04:32,790
+intrinsically linked to the bones of the
+skull
+
+288
+00:04:32,790 --> 00:04:32,800
+skull
+ 
+
+289
+00:04:32,800 --> 00:04:34,550
+skull
+having information about one element of
+
+290
+00:04:34,550 --> 00:04:34,560
+having information about one element of
+ 
+
+291
+00:04:34,560 --> 00:04:36,710
+having information about one element of
+the face can lead us to understand its
+
+292
+00:04:36,710 --> 00:04:36,720
+the face can lead us to understand its
+ 
+
+293
+00:04:36,720 --> 00:04:37,909
+the face can lead us to understand its
+complementary element
+
+294
+00:04:37,909 --> 00:04:37,919
+complementary element
+ 
+
+295
+00:04:37,919 --> 00:04:39,990
+complementary element
+and so on until we've discovered the
+
+296
+00:04:39,990 --> 00:04:40,000
+and so on until we've discovered the
+ 
+
+297
+00:04:40,000 --> 00:04:41,030
+and so on until we've discovered the
+entire phase
+
+298
+00:04:41,030 --> 00:04:41,040
+entire phase
+ 
+
+299
+00:04:41,040 --> 00:04:43,189
+entire phase
+for example when the cheekbones are wide
+
+300
+00:04:43,189 --> 00:04:43,199
+for example when the cheekbones are wide
+ 
+
+301
+00:04:43,199 --> 00:04:45,510
+for example when the cheekbones are wide
+and heavy the basis of the cheek muscle
+
+302
+00:04:45,510 --> 00:04:45,520
+and heavy the basis of the cheek muscle
+ 
+
+303
+00:04:45,520 --> 00:04:47,830
+and heavy the basis of the cheek muscle
+whose scientific name is the zygomaticus
+
+304
+00:04:47,830 --> 00:04:47,840
+whose scientific name is the zygomaticus
+ 
+
+305
+00:04:47,840 --> 00:04:49,749
+whose scientific name is the zygomaticus
+major and minor muscles
+
+306
+00:04:49,749 --> 00:04:49,759
+major and minor muscles
+ 
+
+307
+00:04:49,759 --> 00:04:51,909
+major and minor muscles
+will be placed further back in the face
+
+308
+00:04:51,909 --> 00:04:51,919
+will be placed further back in the face
+ 
+
+309
+00:04:51,919 --> 00:04:53,830
+will be placed further back in the face
+and when they are narrow and slender
+
+310
+00:04:53,830 --> 00:04:53,840
+and when they are narrow and slender
+ 
+
+311
+00:04:53,840 --> 00:04:55,749
+and when they are narrow and slender
+they'll be based closer to the front of
+
+312
+00:04:55,749 --> 00:04:55,759
+they'll be based closer to the front of
+ 
+
+313
+00:04:55,759 --> 00:04:57,110
+they'll be based closer to the front of
+the face now
+
+314
+00:04:57,110 --> 00:04:57,120
+the face now
+ 
+
+315
+00:04:57,120 --> 00:04:58,950
+the face now
+back to the earlier balancing act of
+
+316
+00:04:58,950 --> 00:04:58,960
+back to the earlier balancing act of
+ 
+
+317
+00:04:58,960 --> 00:05:00,870
+back to the earlier balancing act of
+juggling scientific research with
+
+318
+00:05:00,870 --> 00:05:00,880
+juggling scientific research with
+ 
+
+319
+00:05:00,880 --> 00:05:02,710
+juggling scientific research with
+artistic interpretation
+
+320
+00:05:02,710 --> 00:05:02,720
+artistic interpretation
+ 
+
+321
+00:05:02,720 --> 00:05:04,390
+artistic interpretation
+it is clearly stated in the research
+
+322
+00:05:04,390 --> 00:05:04,400
+it is clearly stated in the research
+ 
+
+323
+00:05:04,400 --> 00:05:06,310
+it is clearly stated in the research
+that anatomical guidelines need to be
+
+324
+00:05:06,310 --> 00:05:06,320
+that anatomical guidelines need to be
+ 
+
+325
+00:05:06,320 --> 00:05:07,430
+that anatomical guidelines need to be
+followed to create
+
+326
+00:05:07,430 --> 00:05:07,440
+followed to create
+ 
+
+327
+00:05:07,440 --> 00:05:09,670
+followed to create
+reliable and repeatable reconstructions
+
+328
+00:05:09,670 --> 00:05:09,680
+reliable and repeatable reconstructions
+ 
+
+329
+00:05:09,680 --> 00:05:10,710
+reliable and repeatable reconstructions
+of a face
+
+330
+00:05:10,710 --> 00:05:10,720
+of a face
+ 
+
+331
+00:05:10,720 --> 00:05:13,350
+of a face
+as such there is no room in step one of
+
+332
+00:05:13,350 --> 00:05:13,360
+as such there is no room in step one of
+ 
+
+333
+00:05:13,360 --> 00:05:14,710
+as such there is no room in step one of
+facial reconstruction
+
+334
+00:05:14,710 --> 00:05:14,720
+facial reconstruction
+ 
+
+335
+00:05:14,720 --> 00:05:17,909
+facial reconstruction
+for artistic interpretation
+
+336
+00:05:17,909 --> 00:05:17,919
+for artistic interpretation
+ 
+
+337
+00:05:17,919 --> 00:05:20,070
+for artistic interpretation
+alright so step two morphology
+
+338
+00:05:20,070 --> 00:05:20,080
+alright so step two morphology
+ 
+
+339
+00:05:20,080 --> 00:05:21,110
+alright so step two morphology
+determination
+
+340
+00:05:21,110 --> 00:05:21,120
+determination
+ 
+
+341
+00:05:21,120 --> 00:05:23,430
+determination
+or how the soft tissue sits on the hard
+
+342
+00:05:23,430 --> 00:05:23,440
+or how the soft tissue sits on the hard
+ 
+
+343
+00:05:23,440 --> 00:05:24,150
+or how the soft tissue sits on the hard
+tissue
+
+344
+00:05:24,150 --> 00:05:24,160
+tissue
+ 
+
+345
+00:05:24,160 --> 00:05:25,990
+tissue
+this holds a similar evidence-based
+
+346
+00:05:25,990 --> 00:05:26,000
+this holds a similar evidence-based
+ 
+
+347
+00:05:26,000 --> 00:05:28,310
+this holds a similar evidence-based
+structure with little room for artistry
+
+348
+00:05:28,310 --> 00:05:28,320
+structure with little room for artistry
+ 
+
+349
+00:05:28,320 --> 00:05:30,150
+structure with little room for artistry
+as the rules for forensic facial
+
+350
+00:05:30,150 --> 00:05:30,160
+as the rules for forensic facial
+ 
+
+351
+00:05:30,160 --> 00:05:31,990
+as the rules for forensic facial
+reconstruction are so developed
+
+352
+00:05:31,990 --> 00:05:32,000
+reconstruction are so developed
+ 
+
+353
+00:05:32,000 --> 00:05:34,230
+reconstruction are so developed
+and tight-knit there is simply no need
+
+354
+00:05:34,230 --> 00:05:34,240
+and tight-knit there is simply no need
+ 
+
+355
+00:05:34,240 --> 00:05:35,749
+and tight-knit there is simply no need
+to put a subjective touch
+
+356
+00:05:35,749 --> 00:05:35,759
+to put a subjective touch
+ 
+
+357
+00:05:35,759 --> 00:05:37,430
+to put a subjective touch
+to the appearance of the reconstructed
+
+358
+00:05:37,430 --> 00:05:37,440
+to the appearance of the reconstructed
+ 
+
+359
+00:05:37,440 --> 00:05:39,029
+to the appearance of the reconstructed
+skull at this point
+
+360
+00:05:39,029 --> 00:05:39,039
+skull at this point
+ 
+
+361
+00:05:39,039 --> 00:05:40,870
+skull at this point
+in this step the bony details of the
+
+362
+00:05:40,870 --> 00:05:40,880
+in this step the bony details of the
+ 
+
+363
+00:05:40,880 --> 00:05:42,150
+in this step the bony details of the
+skull are assessed
+
+364
+00:05:42,150 --> 00:05:42,160
+skull are assessed
+ 
+
+365
+00:05:42,160 --> 00:05:44,310
+skull are assessed
+and this bony detail is compared to the
+
+366
+00:05:44,310 --> 00:05:44,320
+and this bony detail is compared to the
+ 
+
+367
+00:05:44,320 --> 00:05:46,629
+and this bony detail is compared to the
+standards of anatomical principles
+
+368
+00:05:46,629 --> 00:05:46,639
+standards of anatomical principles
+ 
+
+369
+00:05:46,639 --> 00:05:49,029
+standards of anatomical principles
+and hence the skull is pieced together
+
+370
+00:05:49,029 --> 00:05:49,039
+and hence the skull is pieced together
+ 
+
+371
+00:05:49,039 --> 00:05:49,909
+and hence the skull is pieced together
+for example
+
+372
+00:05:49,909 --> 00:05:49,919
+for example
+ 
+
+373
+00:05:49,919 --> 00:05:51,670
+for example
+when looking towards piecing together
+
+374
+00:05:51,670 --> 00:05:51,680
+when looking towards piecing together
+ 
+
+375
+00:05:51,680 --> 00:05:53,189
+when looking towards piecing together
+the eye region of the skull
+
+376
+00:05:53,189 --> 00:05:53,199
+the eye region of the skull
+ 
+
+377
+00:05:53,199 --> 00:05:55,189
+the eye region of the skull
+the inner and outer kanthai or the
+
+378
+00:05:55,189 --> 00:05:55,199
+the inner and outer kanthai or the
+ 
+
+379
+00:05:55,199 --> 00:05:56,870
+the inner and outer kanthai or the
+medial and lateral kanthai
+
+380
+00:05:56,870 --> 00:05:56,880
+medial and lateral kanthai
+ 
+
+381
+00:05:56,880 --> 00:05:58,870
+medial and lateral kanthai
+seen here as the bones attached to the
+
+382
+00:05:58,870 --> 00:05:58,880
+seen here as the bones attached to the
+ 
+
+383
+00:05:58,880 --> 00:06:00,150
+seen here as the bones attached to the
+corner of the eye
+
+384
+00:06:00,150 --> 00:06:00,160
+corner of the eye
+ 
+
+385
+00:06:00,160 --> 00:06:02,230
+corner of the eye
+are looked at in detail with reference
+
+386
+00:06:02,230 --> 00:06:02,240
+are looked at in detail with reference
+ 
+
+387
+00:06:02,240 --> 00:06:04,710
+are looked at in detail with reference
+to extensive dissection studies
+
+388
+00:06:04,710 --> 00:06:04,720
+to extensive dissection studies
+ 
+
+389
+00:06:04,720 --> 00:06:06,469
+to extensive dissection studies
+factors like the curves of the eyelid
+
+390
+00:06:06,469 --> 00:06:06,479
+factors like the curves of the eyelid
+ 
+
+391
+00:06:06,479 --> 00:06:08,629
+factors like the curves of the eyelid
+margins the symmetry of the two bones
+
+392
+00:06:08,629 --> 00:06:08,639
+margins the symmetry of the two bones
+ 
+
+393
+00:06:08,639 --> 00:06:10,790
+margins the symmetry of the two bones
+the angles of the two kanthae and their
+
+394
+00:06:10,790 --> 00:06:10,800
+the angles of the two kanthae and their
+ 
+
+395
+00:06:10,800 --> 00:06:12,629
+the angles of the two kanthae and their
+relative position to the skull
+
+396
+00:06:12,629 --> 00:06:12,639
+relative position to the skull
+ 
+
+397
+00:06:12,639 --> 00:06:15,590
+relative position to the skull
+are all considered this process is as
+
+398
+00:06:15,590 --> 00:06:15,600
+are all considered this process is as
+ 
+
+399
+00:06:15,600 --> 00:06:17,510
+are all considered this process is as
+detailed as it can be for the eye
+
+400
+00:06:17,510 --> 00:06:17,520
+detailed as it can be for the eye
+ 
+
+401
+00:06:17,520 --> 00:06:19,270
+detailed as it can be for the eye
+and it's repeated for the nose with
+
+402
+00:06:19,270 --> 00:06:19,280
+and it's repeated for the nose with
+ 
+
+403
+00:06:19,280 --> 00:06:20,790
+and it's repeated for the nose with
+considerable detail as
+
+404
+00:06:20,790 --> 00:06:20,800
+considerable detail as
+ 
+
+405
+00:06:20,800 --> 00:06:23,430
+considerable detail as
+shown here looking at septic deviation
+
+406
+00:06:23,430 --> 00:06:23,440
+shown here looking at septic deviation
+ 
+
+407
+00:06:23,440 --> 00:06:24,710
+shown here looking at septic deviation
+nasal spine nerves
+
+408
+00:06:24,710 --> 00:06:24,720
+nasal spine nerves
+ 
+
+409
+00:06:24,720 --> 00:06:27,350
+nasal spine nerves
+the bone aperture and nasal base angle
+
+410
+00:06:27,350 --> 00:06:27,360
+the bone aperture and nasal base angle
+ 
+
+411
+00:06:27,360 --> 00:06:29,029
+the bone aperture and nasal base angle
+we've covered a lot of this already on
+
+412
+00:06:29,029 --> 00:06:29,039
+we've covered a lot of this already on
+ 
+
+413
+00:06:29,039 --> 00:06:31,110
+we've covered a lot of this already on
+the channel such as nasal base angles
+
+414
+00:06:31,110 --> 00:06:31,120
+the channel such as nasal base angles
+ 
+
+415
+00:06:31,120 --> 00:06:33,350
+the channel such as nasal base angles
+so you can go to that respective video
+
+416
+00:06:33,350 --> 00:06:33,360
+so you can go to that respective video
+ 
+
+417
+00:06:33,360 --> 00:06:34,950
+so you can go to that respective video
+so the morphology determination
+
+418
+00:06:34,950 --> 00:06:34,960
+so the morphology determination
+ 
+
+419
+00:06:34,960 --> 00:06:35,670
+so the morphology determination
+continues
+
+420
+00:06:35,670 --> 00:06:35,680
+continues
+ 
+
+421
+00:06:35,680 --> 00:06:37,029
+continues
+and it's completed for different
+
+422
+00:06:37,029 --> 00:06:37,039
+and it's completed for different
+ 
+
+423
+00:06:37,039 --> 00:06:38,950
+and it's completed for different
+elements with reference to lip shape
+
+424
+00:06:38,950 --> 00:06:38,960
+elements with reference to lip shape
+ 
+
+425
+00:06:38,960 --> 00:06:42,070
+elements with reference to lip shape
+mouth teeth jaw and everything else
+
+426
+00:06:42,070 --> 00:06:42,080
+mouth teeth jaw and everything else
+ 
+
+427
+00:06:42,080 --> 00:06:43,909
+mouth teeth jaw and everything else
+by this point the relationship of the
+
+428
+00:06:43,909 --> 00:06:43,919
+by this point the relationship of the
+ 
+
+429
+00:06:43,919 --> 00:06:45,670
+by this point the relationship of the
+skull to facial muscles is
+
+430
+00:06:45,670 --> 00:06:45,680
+skull to facial muscles is
+ 
+
+431
+00:06:45,680 --> 00:06:48,150
+skull to facial muscles is
+used to create a craniofacial structure
+
+432
+00:06:48,150 --> 00:06:48,160
+used to create a craniofacial structure
+ 
+
+433
+00:06:48,160 --> 00:06:50,150
+used to create a craniofacial structure
+as referenced in stage 1
+
+434
+00:06:50,150 --> 00:06:50,160
+as referenced in stage 1
+ 
+
+435
+00:06:50,160 --> 00:06:52,469
+as referenced in stage 1
+and then in stage 2 the positioning and
+
+436
+00:06:52,469 --> 00:06:52,479
+and then in stage 2 the positioning and
+ 
+
+437
+00:06:52,479 --> 00:06:53,830
+and then in stage 2 the positioning and
+sizing of that skull
+
+438
+00:06:53,830 --> 00:06:53,840
+sizing of that skull
+ 
+
+439
+00:06:53,840 --> 00:06:55,990
+sizing of that skull
+is detailed out through the relation of
+
+440
+00:06:55,990 --> 00:06:56,000
+is detailed out through the relation of
+ 
+
+441
+00:06:56,000 --> 00:06:58,390
+is detailed out through the relation of
+the bony details of the skull fragments
+
+442
+00:06:58,390 --> 00:06:58,400
+the bony details of the skull fragments
+ 
+
+443
+00:06:58,400 --> 00:07:00,469
+the bony details of the skull fragments
+and the priorly defined standards of
+
+444
+00:07:00,469 --> 00:07:00,479
+and the priorly defined standards of
+ 
+
+445
+00:07:00,479 --> 00:07:01,589
+and the priorly defined standards of
+anatomy
+
+446
+00:07:01,589 --> 00:07:01,599
+anatomy
+ 
+
+447
+00:07:01,599 --> 00:07:03,430
+anatomy
+to complete step two there is an
+
+448
+00:07:03,430 --> 00:07:03,440
+to complete step two there is an
+ 
+
+449
+00:07:03,440 --> 00:07:05,350
+to complete step two there is an
+addition of a skin layer
+
+450
+00:07:05,350 --> 00:07:05,360
+addition of a skin layer
+ 
+
+451
+00:07:05,360 --> 00:07:07,270
+addition of a skin layer
+placed in relation to the skeletal and
+
+452
+00:07:07,270 --> 00:07:07,280
+placed in relation to the skeletal and
+ 
+
+453
+00:07:07,280 --> 00:07:08,390
+placed in relation to the skeletal and
+muscular model
+
+454
+00:07:08,390 --> 00:07:08,400
+muscular model
+ 
+
+455
+00:07:08,400 --> 00:07:10,309
+muscular model
+using evidence to consider the tissue
+
+456
+00:07:10,309 --> 00:07:10,319
+using evidence to consider the tissue
+ 
+
+457
+00:07:10,319 --> 00:07:12,309
+using evidence to consider the tissue
+depth of the skin the sagginess of the
+
+458
+00:07:12,309 --> 00:07:12,319
+depth of the skin the sagginess of the
+ 
+
+459
+00:07:12,319 --> 00:07:12,870
+depth of the skin the sagginess of the
+skin
+
+460
+00:07:12,870 --> 00:07:12,880
+skin
+ 
+
+461
+00:07:12,880 --> 00:07:14,469
+skin
+and these are typically linked to
+
+462
+00:07:14,469 --> 00:07:14,479
+and these are typically linked to
+ 
+
+463
+00:07:14,479 --> 00:07:16,390
+and these are typically linked to
+whatever age you think that person would
+
+464
+00:07:16,390 --> 00:07:16,400
+whatever age you think that person would
+ 
+
+465
+00:07:16,400 --> 00:07:17,029
+whatever age you think that person would
+be
+
+466
+00:07:17,029 --> 00:07:17,039
+be
+ 
+
+467
+00:07:17,039 --> 00:07:19,589
+be
+deliberation is also used alongside
+
+468
+00:07:19,589 --> 00:07:19,599
+deliberation is also used alongside
+ 
+
+469
+00:07:19,599 --> 00:07:22,070
+deliberation is also used alongside
+comparisons to international data sets
+
+470
+00:07:22,070 --> 00:07:22,080
+comparisons to international data sets
+ 
+
+471
+00:07:22,080 --> 00:07:24,710
+comparisons to international data sets
+to incorporate the sex ethnic group and
+
+472
+00:07:24,710 --> 00:07:24,720
+to incorporate the sex ethnic group and
+ 
+
+473
+00:07:24,720 --> 00:07:26,390
+to incorporate the sex ethnic group and
+age of that individual that's being
+
+474
+00:07:26,390 --> 00:07:26,400
+age of that individual that's being
+ 
+
+475
+00:07:26,400 --> 00:07:27,909
+age of that individual that's being
+modeled
+
+476
+00:07:27,909 --> 00:07:27,919
+modeled
+ 
+
+477
+00:07:27,919 --> 00:07:29,830
+modeled
+the final step of forensic facial
+
+478
+00:07:29,830 --> 00:07:29,840
+the final step of forensic facial
+ 
+
+479
+00:07:29,840 --> 00:07:31,189
+the final step of forensic facial
+reconstruction is to
+
+480
+00:07:31,189 --> 00:07:31,199
+reconstruction is to
+ 
+
+481
+00:07:31,199 --> 00:07:33,270
+reconstruction is to
+extrapolate the scientific findings so
+
+482
+00:07:33,270 --> 00:07:33,280
+extrapolate the scientific findings so
+ 
+
+483
+00:07:33,280 --> 00:07:34,469
+extrapolate the scientific findings so
+that the general public
+
+484
+00:07:34,469 --> 00:07:34,479
+that the general public
+ 
+
+485
+00:07:34,479 --> 00:07:36,950
+that the general public
+can benefit from the research this third
+
+486
+00:07:36,950 --> 00:07:36,960
+can benefit from the research this third
+ 
+
+487
+00:07:36,960 --> 00:07:38,710
+can benefit from the research this third
+step is where you find the greatest
+
+488
+00:07:38,710 --> 00:07:38,720
+step is where you find the greatest
+ 
+
+489
+00:07:38,720 --> 00:07:41,510
+step is where you find the greatest
+subjectivity and artistic license to
+
+490
+00:07:41,510 --> 00:07:41,520
+subjectivity and artistic license to
+ 
+
+491
+00:07:41,520 --> 00:07:43,189
+subjectivity and artistic license to
+interpret the reconstruction as you'd
+
+492
+00:07:43,189 --> 00:07:43,199
+interpret the reconstruction as you'd
+ 
+
+493
+00:07:43,199 --> 00:07:43,749
+interpret the reconstruction as you'd
+like
+
+494
+00:07:43,749 --> 00:07:43,759
+like
+ 
+
+495
+00:07:43,759 --> 00:07:45,909
+like
+forensic experts normally with only
+
+496
+00:07:45,909 --> 00:07:45,919
+forensic experts normally with only
+ 
+
+497
+00:07:45,919 --> 00:07:47,830
+forensic experts normally with only
+limited evidence to base their facial
+
+498
+00:07:47,830 --> 00:07:47,840
+limited evidence to base their facial
+ 
+
+499
+00:07:47,840 --> 00:07:49,029
+limited evidence to base their facial
+reconstruction off
+
+500
+00:07:49,029 --> 00:07:49,039
+reconstruction off
+ 
+
+501
+00:07:49,039 --> 00:07:51,029
+reconstruction off
+typically find themselves struggling to
+
+502
+00:07:51,029 --> 00:07:51,039
+typically find themselves struggling to
+ 
+
+503
+00:07:51,039 --> 00:07:52,629
+typically find themselves struggling to
+objectively style their hair
+
+504
+00:07:52,629 --> 00:07:52,639
+objectively style their hair
+ 
+
+505
+00:07:52,639 --> 00:07:54,390
+objectively style their hair
+skin detail and facial hair of the
+
+506
+00:07:54,390 --> 00:07:54,400
+skin detail and facial hair of the
+ 
+
+507
+00:07:54,400 --> 00:07:56,629
+skin detail and facial hair of the
+skulls other factors that influence a
+
+508
+00:07:56,629 --> 00:07:56,639
+skulls other factors that influence a
+ 
+
+509
+00:07:56,639 --> 00:07:57,589
+skulls other factors that influence a
+recognition
+
+510
+00:07:57,589 --> 00:07:57,599
+recognition
+ 
+
+511
+00:07:57,599 --> 00:07:59,830
+recognition
+include whether or not they wore glasses
+
+512
+00:07:59,830 --> 00:07:59,840
+include whether or not they wore glasses
+ 
+
+513
+00:07:59,840 --> 00:08:01,430
+include whether or not they wore glasses
+but unfortunately the
+
+514
+00:08:01,430 --> 00:08:01,440
+but unfortunately the
+ 
+
+515
+00:08:01,440 --> 00:08:03,270
+but unfortunately the
+bony details of the skull can't tell you
+
+516
+00:08:03,270 --> 00:08:03,280
+bony details of the skull can't tell you
+ 
+
+517
+00:08:03,280 --> 00:08:04,950
+bony details of the skull can't tell you
+that or anything else
+
+518
+00:08:04,950 --> 00:08:04,960
+that or anything else
+ 
+
+519
+00:08:04,960 --> 00:08:06,710
+that or anything else
+as research from wright and sladen
+
+520
+00:08:06,710 --> 00:08:06,720
+as research from wright and sladen
+ 
+
+521
+00:08:06,720 --> 00:08:08,629
+as research from wright and sladen
+explains these changeable features
+
+522
+00:08:08,629 --> 00:08:08,639
+explains these changeable features
+ 
+
+523
+00:08:08,639 --> 00:08:10,390
+explains these changeable features
+such as hairstyle skin care and the
+
+524
+00:08:10,390 --> 00:08:10,400
+such as hairstyle skin care and the
+ 
+
+525
+00:08:10,400 --> 00:08:12,550
+such as hairstyle skin care and the
+wearing of glasses can considerably
+
+526
+00:08:12,550 --> 00:08:12,560
+wearing of glasses can considerably
+ 
+
+527
+00:08:12,560 --> 00:08:14,309
+wearing of glasses can considerably
+affect the recognition level of these
+
+528
+00:08:14,309 --> 00:08:14,319
+affect the recognition level of these
+ 
+
+529
+00:08:14,319 --> 00:08:15,270
+affect the recognition level of these
+faces
+
+530
+00:08:15,270 --> 00:08:15,280
+faces
+ 
+
+531
+00:08:15,280 --> 00:08:17,350
+faces
+one extremely important implication of
+
+532
+00:08:17,350 --> 00:08:17,360
+one extremely important implication of
+ 
+
+533
+00:08:17,360 --> 00:08:20,150
+one extremely important implication of
+this is recognizing reconstructed models
+
+534
+00:08:20,150 --> 00:08:20,160
+this is recognizing reconstructed models
+ 
+
+535
+00:08:20,160 --> 00:08:22,550
+this is recognizing reconstructed models
+after natural disasters as friends and
+
+536
+00:08:22,550 --> 00:08:22,560
+after natural disasters as friends and
+ 
+
+537
+00:08:22,560 --> 00:08:23,510
+after natural disasters as friends and
+family may have
+
+538
+00:08:23,510 --> 00:08:23,520
+family may have
+ 
+
+539
+00:08:23,520 --> 00:08:25,830
+family may have
+trouble identifying loved ones if an
+
+540
+00:08:25,830 --> 00:08:25,840
+trouble identifying loved ones if an
+ 
+
+541
+00:08:25,840 --> 00:08:27,670
+trouble identifying loved ones if an
+individual's subjective characteristics
+
+542
+00:08:27,670 --> 00:08:27,680
+individual's subjective characteristics
+ 
+
+543
+00:08:27,680 --> 00:08:30,710
+individual's subjective characteristics
+have been wrongly interpreted as such
+
+544
+00:08:30,710 --> 00:08:30,720
+have been wrongly interpreted as such
+ 
+
+545
+00:08:30,720 --> 00:08:32,230
+have been wrongly interpreted as such
+even though this third step gives
+
+546
+00:08:32,230 --> 00:08:32,240
+even though this third step gives
+ 
+
+547
+00:08:32,240 --> 00:08:34,469
+even though this third step gives
+forensic scientists an artistic license
+
+548
+00:08:34,469 --> 00:08:34,479
+forensic scientists an artistic license
+ 
+
+549
+00:08:34,479 --> 00:08:34,870
+forensic scientists an artistic license
+for
+
+550
+00:08:34,870 --> 00:08:34,880
+for
+ 
+
+551
+00:08:34,880 --> 00:08:37,509
+for
+interpretation it is still strongly in
+
+552
+00:08:37,509 --> 00:08:37,519
+interpretation it is still strongly in
+ 
+
+553
+00:08:37,519 --> 00:08:38,070
+interpretation it is still strongly in
+their best
+
+554
+00:08:38,070 --> 00:08:38,080
+their best
+ 
+
+555
+00:08:38,080 --> 00:08:40,709
+their best
+interest to be as accurate as possible
+
+556
+00:08:40,709 --> 00:08:40,719
+interest to be as accurate as possible
+ 
+
+557
+00:08:40,719 --> 00:08:42,389
+interest to be as accurate as possible
+regardless of the implications of
+
+558
+00:08:42,389 --> 00:08:42,399
+regardless of the implications of
+ 
+
+559
+00:08:42,399 --> 00:08:44,070
+regardless of the implications of
+artistic interpretation
+
+560
+00:08:44,070 --> 00:08:44,080
+artistic interpretation
+ 
+
+561
+00:08:44,080 --> 00:08:46,310
+artistic interpretation
+some really common examples of depicting
+
+562
+00:08:46,310 --> 00:08:46,320
+some really common examples of depicting
+ 
+
+563
+00:08:46,320 --> 00:08:47,910
+some really common examples of depicting
+the facial reconstruction for
+
+564
+00:08:47,910 --> 00:08:47,920
+the facial reconstruction for
+ 
+
+565
+00:08:47,920 --> 00:08:49,750
+the facial reconstruction for
+public presentation include the
+
+566
+00:08:49,750 --> 00:08:49,760
+public presentation include the
+ 
+
+567
+00:08:49,760 --> 00:08:51,670
+public presentation include the
+representation of preserved bodies
+
+568
+00:08:51,670 --> 00:08:51,680
+representation of preserved bodies
+ 
+
+569
+00:08:51,680 --> 00:08:53,829
+representation of preserved bodies
+like that of mummified egyptians the
+
+570
+00:08:53,829 --> 00:08:53,839
+like that of mummified egyptians the
+ 
+
+571
+00:08:53,839 --> 00:08:55,670
+like that of mummified egyptians the
+depictions of what disease and trauma
+
+572
+00:08:55,670 --> 00:08:55,680
+depictions of what disease and trauma
+ 
+
+573
+00:08:55,680 --> 00:08:57,430
+depictions of what disease and trauma
+must have been like for individuals in
+
+574
+00:08:57,430 --> 00:08:57,440
+must have been like for individuals in
+ 
+
+575
+00:08:57,440 --> 00:08:58,630
+must have been like for individuals in
+earlier centuries
+
+576
+00:08:58,630 --> 00:08:58,640
+earlier centuries
+ 
+
+577
+00:08:58,640 --> 00:09:00,710
+earlier centuries
+and were also famous figures like
+
+578
+00:09:00,710 --> 00:09:00,720
+and were also famous figures like
+ 
+
+579
+00:09:00,720 --> 00:09:03,030
+and were also famous figures like
+classical composer johann bach
+
+580
+00:09:03,030 --> 00:09:03,040
+classical composer johann bach
+ 
+
+581
+00:09:03,040 --> 00:09:04,790
+classical composer johann bach
+this third interpretation of forensic
+
+582
+00:09:04,790 --> 00:09:04,800
+this third interpretation of forensic
+ 
+
+583
+00:09:04,800 --> 00:09:06,949
+this third interpretation of forensic
+facial reconstruction is considerably
+
+584
+00:09:06,949 --> 00:09:06,959
+facial reconstruction is considerably
+ 
+
+585
+00:09:06,959 --> 00:09:07,670
+facial reconstruction is considerably
+interesting
+
+586
+00:09:07,670 --> 00:09:07,680
+interesting
+ 
+
+587
+00:09:07,680 --> 00:09:09,110
+interesting
+when you consider that portrait
+
+588
+00:09:09,110 --> 00:09:09,120
+when you consider that portrait
+ 
+
+589
+00:09:09,120 --> 00:09:11,430
+when you consider that portrait
+paintings were routinely completed of
+
+590
+00:09:11,430 --> 00:09:11,440
+paintings were routinely completed of
+ 
+
+591
+00:09:11,440 --> 00:09:13,670
+paintings were routinely completed of
+famous musicians painters and other
+
+592
+00:09:13,670 --> 00:09:13,680
+famous musicians painters and other
+ 
+
+593
+00:09:13,680 --> 00:09:15,190
+famous musicians painters and other
+important cultural icons
+
+594
+00:09:15,190 --> 00:09:15,200
+important cultural icons
+ 
+
+595
+00:09:15,200 --> 00:09:17,110
+important cultural icons
+and these paintings can give reference
+
+596
+00:09:17,110 --> 00:09:17,120
+and these paintings can give reference
+ 
+
+597
+00:09:17,120 --> 00:09:19,590
+and these paintings can give reference
+material about skin texture skin color
+
+598
+00:09:19,590 --> 00:09:19,600
+material about skin texture skin color
+ 
+
+599
+00:09:19,600 --> 00:09:20,630
+material about skin texture skin color
+and the degree of
+
+600
+00:09:20,630 --> 00:09:20,640
+and the degree of
+ 
+
+601
+00:09:20,640 --> 00:09:22,870
+and the degree of
+facial fat to facial reconstruction
+
+602
+00:09:22,870 --> 00:09:22,880
+facial fat to facial reconstruction
+ 
+
+603
+00:09:22,880 --> 00:09:24,310
+facial fat to facial reconstruction
+experts as such
+
+604
+00:09:24,310 --> 00:09:24,320
+experts as such
+ 
+
+605
+00:09:24,320 --> 00:09:26,310
+experts as such
+the facial recognition technology for
+
+606
+00:09:26,310 --> 00:09:26,320
+the facial recognition technology for
+ 
+
+607
+00:09:26,320 --> 00:09:27,990
+the facial recognition technology for
+famous people in these early
+
+608
+00:09:27,990 --> 00:09:28,000
+famous people in these early
+ 
+
+609
+00:09:28,000 --> 00:09:30,630
+famous people in these early
+centuries is much more enhanced than
+
+610
+00:09:30,630 --> 00:09:30,640
+centuries is much more enhanced than
+ 
+
+611
+00:09:30,640 --> 00:09:31,190
+centuries is much more enhanced than
+those of
+
+612
+00:09:31,190 --> 00:09:31,200
+those of
+ 
+
+613
+00:09:31,200 --> 00:09:33,509
+those of
+common folk as forensic experts have
+
+614
+00:09:33,509 --> 00:09:33,519
+common folk as forensic experts have
+ 
+
+615
+00:09:33,519 --> 00:09:35,030
+common folk as forensic experts have
+that added level of
+
+616
+00:09:35,030 --> 00:09:35,040
+that added level of
+ 
+
+617
+00:09:35,040 --> 00:09:37,829
+that added level of
+hair and skin detail that is so crucial
+
+618
+00:09:37,829 --> 00:09:37,839
+hair and skin detail that is so crucial
+ 
+
+619
+00:09:37,839 --> 00:09:40,630
+hair and skin detail that is so crucial
+to the recognition of an individual
+
+620
+00:09:40,630 --> 00:09:40,640
+to the recognition of an individual
+ 
+
+621
+00:09:40,640 --> 00:09:42,949
+to the recognition of an individual
+overall facial aesthetics research helps
+
+622
+00:09:42,949 --> 00:09:42,959
+overall facial aesthetics research helps
+ 
+
+623
+00:09:42,959 --> 00:09:44,550
+overall facial aesthetics research helps
+inform forensic scientists
+
+624
+00:09:44,550 --> 00:09:44,560
+inform forensic scientists
+ 
+
+625
+00:09:44,560 --> 00:09:47,190
+inform forensic scientists
+on how to model the skull facial muscles
+
+626
+00:09:47,190 --> 00:09:47,200
+on how to model the skull facial muscles
+ 
+
+627
+00:09:47,200 --> 00:09:48,710
+on how to model the skull facial muscles
+to develop complex
+
+628
+00:09:48,710 --> 00:09:48,720
+to develop complex
+ 
+
+629
+00:09:48,720 --> 00:09:51,829
+to develop complex
+and accurate 3d models of these faces
+
+630
+00:09:51,829 --> 00:09:51,839
+and accurate 3d models of these faces
+ 
+
+631
+00:09:51,839 --> 00:09:53,750
+and accurate 3d models of these faces
+by using aesthetics research scientists
+
+632
+00:09:53,750 --> 00:09:53,760
+by using aesthetics research scientists
+ 
+
+633
+00:09:53,760 --> 00:09:55,509
+by using aesthetics research scientists
+can develop computerized craniofacial
+
+634
+00:09:55,509 --> 00:09:55,519
+can develop computerized craniofacial
+ 
+
+635
+00:09:55,519 --> 00:09:56,310
+can develop computerized craniofacial
+models
+
+636
+00:09:56,310 --> 00:09:56,320
+models
+ 
+
+637
+00:09:56,320 --> 00:09:58,550
+models
+these models then become very important
+
+638
+00:09:58,550 --> 00:09:58,560
+these models then become very important
+ 
+
+639
+00:09:58,560 --> 00:09:59,509
+these models then become very important
+in history
+
+640
+00:09:59,509 --> 00:09:59,519
+in history
+ 
+
+641
+00:09:59,519 --> 00:10:01,110
+in history
+when we attempt to look back at the
+
+642
+00:10:01,110 --> 00:10:01,120
+when we attempt to look back at the
+ 
+
+643
+00:10:01,120 --> 00:10:03,110
+when we attempt to look back at the
+people of centuries before
+
+644
+00:10:03,110 --> 00:10:03,120
+people of centuries before
+ 
+
+645
+00:10:03,120 --> 00:10:05,110
+people of centuries before
+it's also very important in evolution
+
+646
+00:10:05,110 --> 00:10:05,120
+it's also very important in evolution
+ 
+
+647
+00:10:05,120 --> 00:10:06,790
+it's also very important in evolution
+studies as we attempt to map
+
+648
+00:10:06,790 --> 00:10:06,800
+studies as we attempt to map
+ 
+
+649
+00:10:06,800 --> 00:10:08,630
+studies as we attempt to map
+out what our ancestors look like and
+
+650
+00:10:08,630 --> 00:10:08,640
+out what our ancestors look like and
+ 
+
+651
+00:10:08,640 --> 00:10:10,790
+out what our ancestors look like and
+where we came from but perhaps most
+
+652
+00:10:10,790 --> 00:10:10,800
+where we came from but perhaps most
+ 
+
+653
+00:10:10,800 --> 00:10:11,590
+where we came from but perhaps most
+importantly
+
+654
+00:10:11,590 --> 00:10:11,600
+importantly
+ 
+
+655
+00:10:11,600 --> 00:10:13,910
+importantly
+forensic facial reconstruction helps
+
+656
+00:10:13,910 --> 00:10:13,920
+forensic facial reconstruction helps
+ 
+
+657
+00:10:13,920 --> 00:10:14,630
+forensic facial reconstruction helps
+loved ones
+
+658
+00:10:14,630 --> 00:10:14,640
+loved ones
+ 
+
+659
+00:10:14,640 --> 00:10:16,949
+loved ones
+identify the deceased and this is why
+
+660
+00:10:16,949 --> 00:10:16,959
+identify the deceased and this is why
+ 
+
+661
+00:10:16,959 --> 00:10:18,949
+identify the deceased and this is why
+it's crucial that facial reconstruction
+
+662
+00:10:18,949 --> 00:10:18,959
+it's crucial that facial reconstruction
+ 
+
+663
+00:10:18,959 --> 00:10:21,269
+it's crucial that facial reconstruction
+is as accurate as possible the three
+
+664
+00:10:21,269 --> 00:10:21,279
+is as accurate as possible the three
+ 
+
+665
+00:10:21,279 --> 00:10:23,030
+is as accurate as possible the three
+main steps of reconstruction
+
+666
+00:10:23,030 --> 00:10:23,040
+main steps of reconstruction
+ 
+
+667
+00:10:23,040 --> 00:10:25,030
+main steps of reconstruction
+are anatomical modeling morphology
+
+668
+00:10:25,030 --> 00:10:25,040
+are anatomical modeling morphology
+ 
+
+669
+00:10:25,040 --> 00:10:26,069
+are anatomical modeling morphology
+determination
+
+670
+00:10:26,069 --> 00:10:26,079
+determination
+ 
+
+671
+00:10:26,079 --> 00:10:28,069
+determination
+and depiction of models for viewing by
+
+672
+00:10:28,069 --> 00:10:28,079
+and depiction of models for viewing by
+ 
+
+673
+00:10:28,079 --> 00:10:30,470
+and depiction of models for viewing by
+the public artistic interpretation
+
+674
+00:10:30,470 --> 00:10:30,480
+the public artistic interpretation
+ 
+
+675
+00:10:30,480 --> 00:10:32,630
+the public artistic interpretation
+is used heavily in this third step
+
+676
+00:10:32,630 --> 00:10:32,640
+is used heavily in this third step
+ 
+
+677
+00:10:32,640 --> 00:10:34,550
+is used heavily in this third step
+however it is in forensic scientists
+
+678
+00:10:34,550 --> 00:10:34,560
+however it is in forensic scientists
+ 
+
+679
+00:10:34,560 --> 00:10:35,430
+however it is in forensic scientists
+best interests
+
+680
+00:10:35,430 --> 00:10:35,440
+best interests
+ 
+
+681
+00:10:35,440 --> 00:10:37,670
+best interests
+to keep this interpretation as accurate
+
+682
+00:10:37,670 --> 00:10:37,680
+to keep this interpretation as accurate
+ 
+
+683
+00:10:37,680 --> 00:10:38,710
+to keep this interpretation as accurate
+as possible
+
+684
+00:10:38,710 --> 00:10:38,720
+as possible
+ 
+
+685
+00:10:38,720 --> 00:10:41,430
+as possible
+so to leave you with some parting advice
+
+686
+00:10:41,430 --> 00:10:41,440
+so to leave you with some parting advice
+ 
+
+687
+00:10:41,440 --> 00:10:41,750
+so to leave you with some parting advice
+if
+
+688
+00:10:41,750 --> 00:10:41,760
+if
+ 
+
+689
+00:10:41,760 --> 00:10:43,190
+if
+your face would ever need to be
+
+690
+00:10:43,190 --> 00:10:43,200
+your face would ever need to be
+ 
+
+691
+00:10:43,200 --> 00:10:45,030
+your face would ever need to be
+reconstructed in the future
+
+692
+00:10:45,030 --> 00:10:45,040
+reconstructed in the future
+ 
+
+693
+00:10:45,040 --> 00:10:46,710
+reconstructed in the future
+then make sure you have lots of photos
+
+694
+00:10:46,710 --> 00:10:46,720
+then make sure you have lots of photos
+ 
+
+695
+00:10:46,720 --> 00:10:49,670
+then make sure you have lots of photos
+of you lying around
+
+696
+00:10:49,670 --> 00:10:49,680
+of you lying around
+ 
+
+697
+00:10:49,680 --> 00:10:51,350
+of you lying around
+if you would like to get your face
+
+698
+00:10:51,350 --> 00:10:51,360
+if you would like to get your face
+ 
+
+699
+00:10:51,360 --> 00:10:53,750
+if you would like to get your face
+assessed with 7000 words of technical
+
+700
+00:10:53,750 --> 00:10:53,760
+assessed with 7000 words of technical
+ 
+
+701
+00:10:53,760 --> 00:10:54,470
+assessed with 7000 words of technical
+feedback
+
+702
+00:10:54,470 --> 00:10:54,480
+feedback
+ 
+
+703
+00:10:54,480 --> 00:10:55,990
+feedback
+then i suggest that you get an
+
+704
+00:10:55,990 --> 00:10:56,000
+then i suggest that you get an
+ 
+
+705
+00:10:56,000 --> 00:10:57,590
+then i suggest that you get an
+aesthetics report over at the coo's
+
+706
+00:10:57,590 --> 00:10:57,600
+aesthetics report over at the coo's
+ 
+
+707
+00:10:57,600 --> 00:10:58,150
+aesthetics report over at the coo's
+website
+
+708
+00:10:58,150 --> 00:10:58,160
+website
+ 
+
+709
+00:10:58,160 --> 00:11:00,230
+website
+our team of doctors and dentists can
+
+710
+00:11:00,230 --> 00:11:00,240
+our team of doctors and dentists can
+ 
+
+711
+00:11:00,240 --> 00:11:02,150
+our team of doctors and dentists can
+help you identify where your strong
+
+712
+00:11:02,150 --> 00:11:02,160
+help you identify where your strong
+ 
+
+713
+00:11:02,160 --> 00:11:04,230
+help you identify where your strong
+and weak features are and how you can
+
+714
+00:11:04,230 --> 00:11:04,240
+and weak features are and how you can
+ 
+
+715
+00:11:04,240 --> 00:11:06,069
+and weak features are and how you can
+correct these to improve your facial
+
+716
+00:11:06,069 --> 00:11:06,079
+correct these to improve your facial
+ 
+
+717
+00:11:06,079 --> 00:11:06,949
+correct these to improve your facial
+aesthetic
+
+718
+00:11:06,949 --> 00:11:06,959
+aesthetic
+ 
+
+719
+00:11:06,959 --> 00:11:08,710
+aesthetic
+also i recommend that you follow us on
+
+720
+00:11:08,710 --> 00:11:08,720
+also i recommend that you follow us on
+ 
+
+721
+00:11:08,720 --> 00:11:10,949
+also i recommend that you follow us on
+instagram at cube studio where we put
+
+722
+00:11:10,949 --> 00:11:10,959
+instagram at cube studio where we put
+ 
+
+723
+00:11:10,959 --> 00:11:12,630
+instagram at cube studio where we put
+out so much free content on
+
+724
+00:11:12,630 --> 00:11:12,640
+out so much free content on
+ 
+
+725
+00:11:12,640 --> 00:11:15,030
+out so much free content on
+celebrities morphs facial anatomical
+
+726
+00:11:15,030 --> 00:11:15,040
+celebrities morphs facial anatomical
+ 
+
+727
+00:11:15,040 --> 00:11:15,910
+celebrities morphs facial anatomical
+research
+
+728
+00:11:15,910 --> 00:11:15,920
+research
+ 
+
+729
+00:11:15,920 --> 00:11:17,990
+research
+just anything we can't fit into a video
+
+730
+00:11:17,990 --> 00:11:18,000
+just anything we can't fit into a video
+ 
+
+731
+00:11:18,000 --> 00:11:32,710
+just anything we can't fit into a video
+goes there so check it out
+
+732
+00:11:32,710 --> 00:11:32,720
+
+ 
+
+733
+00:11:32,720 --> 00:11:34,800
+
+you
+

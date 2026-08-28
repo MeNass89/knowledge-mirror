@@ -1,0 +1,177 @@
+tik-tok formerly known as musically has
+become an incredibly popular form of
+social media for its relatability and
+authenticity like all great things it
+has its fair share of controversy and
+opaqueness
+Reddit CEO Steve Huffman and Facebook's
+Sheryl Sandberg both have the doubts
+about how the app stores and uses user
+data with the US government even opening
+a national security investigation into
+it part of the sphere stems from how
+shrouded by dance the parent company of
+Tik Tok is with their methods with the
+amount of money exposure and fame tied
+to making it big on this app it's more
+important than ever to really understand
+how virality algorithms actually work I
+recently came across a brilliant video
+on my feed by the user Benthamite
+looking into tik toks supposed beauty
+algorithm in his clip he proposes that
+tick-tock rates videos for potential
+success based on the attractiveness of
+those in it he also suggests a paper by
+gee at all on developing an algorithm to
+assess human Beauty algorithms to assess
+human Beauty are nothing new there are
+multiple from different Chinese
+universities all using the same data set
+and building upon each other to produce
+more refined algorithms for years now
+machine learning algorithms have been
+able to be trained by humans to
+differentiate between attractive and
+unattractive if something humans can do
+incredibly easily because it takes up a
+relatively large and primal portion of
+our brain called the fusiform face area
+we're so good at it that we rate faces
+in inanimate objects as well ok
+pareidolia for a machine however
+pictures of faces are just pixels facial
+recognition was achieved in the early
+2000s and typically use histogram of
+oriented gradients with the processor
+detects sharp gradients in pixel color
+as a facial outline or feature
+this creates a bounding box that
+eliminates the useless background and
+saves on memory usage enough such
+telephone can
+even do it in real time so how does this
+relate back to tick-tock
+with the basic understanding of how
+computers see faces let's look at how
+scientists or more correctly
+anthropometrics the researchers who
+measure differences across ethnicities
+see faces in the exact same way actually
+it's easy to see how identifying certain
+landmarks of the face such as a nose
+width or forehead inclination you can
+assess how far an individual's
+measurements deviate from the averages
+expected for their race as explained in
+virtually every video on this channel
+averageness or coin ophelia is one of
+the four fundamental traits for an
+attractive face in fact using these
+landmarks forensic anatomist can
+actually predict the ethnicity of
+deceased remains which I'll cover in a
+future video by allowing the algorithm
+to measure and then evaluate the degree
+of fit with these ideal averages it can
+provide a beauty school a human can then
+evaluate if this result is accurate or
+not and how accurate the bounding box
+was at selecting the face and then the
+Machine can then choose its parameters
+and try it again this is the basis of
+facial machine learning with by dance
+being based in a country with abundant
+labor and now plentiful user data it's
+no surprise that their proprietary
+algorithm would be very accurate at
+picking winners we expect tick-tocks
+algorithm to work in a very similar way
+you give it a 2d input it takes the
+geometric features of the face compares
+them to anthropometric ideals it can
+also sample skin texture at points that
+most people have blemishes or
+irregularities in and then provides a
+combined score of the two aggregates
+however instead of using a human radar
+to train the machine it uses a deep
+learning neural network where you
+identify a few top-level features of
+what makes a pretty face and then let
+the computer associate similar aspects
+it thinks might matter as it works its
+way down
+and so Benthamite from tick-tock has
+actually uploaded a similar algorithm
+which he found online and put it up on
+tick-tock beautiful calm using
+computer-generated images from this
+person does not exist calm it gave a
+tight range of scores from 2.5 to 3.5
+out of 5 which is to be expected because
+that's where the bell curve of
+attractiveness lies for most people only
+one in a hundred or so images would
+actually get a four or five and I'd
+agree with the ratings and say that
+they're pretty accurate in Benthamite
+video he argued that the study is based
+on white and Asian faces which is also
+true and fails to account for darker
+skin tones this is likely because of the
+skin sampling portion of the score where
+darker skin has a greater range of
+contrast which the algorithm penalizes
+also more obviously the system just
+isn't trained with African
+anthropometric values so it's comparing
+them to Caucasian and Asian ones after
+reaching out to him he confirmed that it
+used the neural network proposed in the
+paper
+which uses a number of different feature
+maps taken from attractive faces and
+compares how your face might be
+different to it what surprised me most
+about the algorithm is the ability to
+measure skin smoothness and health in a
+previous video I covered the scientific
+importance of healthy skin and gia
+towels algorithm does a pretty good job
+of identifying you for instance
+this lady has deep nasolabial folds and
+uneven skin tone near her paranasal
+which rated considerably lower than this
+girl with very even tone and virtually
+no age-related lines moving back to
+tick-tock it's not clear how or how
+strongly this beauty score effects video
+popularity I'd guess that much like
+YouTube's algorithm when you upload a
+video the machine learning process looks
+at a number of parameters such as watch
+time views likes and comments in a very
+short time frame such as within the
+first one to two hours videos with a
+greater momentary click-through rate and
+engagement are obviously catching eyes
+and worth promoting to the training page
+or in tick-tocks case the 4u page
+both systems try to optimize viewership
+and promote high quality content because
+view is equals money it's likely that
+this beauty score acts as one of those
+parameters on top of the rest of watch
+time views etc and could help explain
+why everyone on the for you page appears
+to be disproportionately pretty also
+these creators get greater views by
+virtue of simply being eye candy which
+the tic-tock machine learning algorithm
+overtime would associate as being high
+quality content when so much of the
+platform is based on the creator's
+personality being attractive does help
+them get their foot in the door faster
+

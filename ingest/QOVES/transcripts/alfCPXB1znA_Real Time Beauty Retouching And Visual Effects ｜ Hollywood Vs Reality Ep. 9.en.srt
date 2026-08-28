@@ -1,0 +1,956 @@
+1
+00:00:00,030 --> 00:00:04,440
+welcome to Hollywood versus reality
+
+2
+00:00:01,829 --> 00:00:06,000
+episode 9 this week we're doing things a
+
+3
+00:00:04,440 --> 00:00:08,160
+little differently and instead of
+
+4
+00:00:06,000 --> 00:00:10,170
+looking at how photos are edited on
+
+5
+00:00:08,160 --> 00:00:12,240
+Instagram we're looking at the behind
+
+6
+00:00:10,170 --> 00:00:14,670
+the scenes of real time beauty editing
+
+7
+00:00:12,240 --> 00:00:16,859
+software this is a big topic so this
+
+8
+00:00:14,670 --> 00:00:20,220
+episode I'm focusing on Hollywood skin
+
+9
+00:00:16,859 --> 00:00:22,529
+retouching aka beauty work before we
+
+10
+00:00:20,220 --> 00:00:24,480
+begin a disclaimer as always that I'm
+
+11
+00:00:22,529 --> 00:00:26,279
+not targeting or trying to harm anyone's
+
+12
+00:00:24,480 --> 00:00:29,340
+brand and the video is simply meant to
+
+13
+00:00:26,279 --> 00:00:31,679
+be informative so an Instagram versus
+
+14
+00:00:29,340 --> 00:00:33,840
+reality episode 5 I gave a little teaser
+
+15
+00:00:31,679 --> 00:00:36,540
+as to how faces could be edited in
+
+16
+00:00:33,840 --> 00:00:38,309
+videos and you all wanted more a lot of
+
+17
+00:00:36,540 --> 00:00:40,440
+the time the biggest giveaway to an
+
+18
+00:00:38,309 --> 00:00:42,780
+influence is Photoshop edit on Instagram
+
+19
+00:00:40,440 --> 00:00:45,270
+other live stories or videos which are
+
+20
+00:00:42,780 --> 00:00:48,210
+much harder to edit consistently that is
+
+21
+00:00:45,270 --> 00:00:49,950
+until now well not really now but the
+
+22
+00:00:48,210 --> 00:00:52,440
+technology to live video edit has been
+
+23
+00:00:49,950 --> 00:00:54,059
+around since 2002 with one of the very
+
+24
+00:00:52,440 --> 00:00:56,660
+first visual effect companies
+
+25
+00:00:54,059 --> 00:00:59,789
+Lola visual effects setting up shop in
+
+26
+00:00:56,660 --> 00:01:02,520
+2004 these guys specialized in a niche
+
+27
+00:00:59,789 --> 00:01:04,680
+type of VFX called beauty work aka
+
+28
+00:01:02,520 --> 00:01:07,080
+anti-aging and they're just one of the
+
+29
+00:01:04,680 --> 00:01:09,299
+many consultants in Hollywood the need
+
+30
+00:01:07,080 --> 00:01:11,490
+to retouch comes as a direct result of
+
+31
+00:01:09,299 --> 00:01:13,920
+high-definition cameras where the days
+
+32
+00:01:11,490 --> 00:01:15,900
+of years passed actors such as Marlene
+
+33
+00:01:13,920 --> 00:01:18,630
+Dietrich could get away with the DIY
+
+34
+00:01:15,900 --> 00:01:21,540
+facelift of using tape and pins to pull
+
+35
+00:01:18,630 --> 00:01:23,400
+her skin backwards the lower definition
+
+36
+00:01:21,540 --> 00:01:26,369
+cameras wouldn't pick up the flaws or
+
+37
+00:01:23,400 --> 00:01:29,130
+the tape that make us human as face
+
+38
+00:01:26,369 --> 00:01:31,020
+tracking technology emerged one common
+
+39
+00:01:29,130 --> 00:01:33,509
+type of edit is putting an actresses
+
+40
+00:01:31,020 --> 00:01:35,490
+face on a more muscular body double like
+
+41
+00:01:33,509 --> 00:01:37,790
+say after a long weekend of partying and
+
+42
+00:01:35,490 --> 00:01:41,040
+looking bloated for the morning shoot
+
+43
+00:01:37,790 --> 00:01:44,220
+The Curious Case of Benjamin Button came
+
+44
+00:01:41,040 --> 00:01:46,259
+out in 2008 and for the five of you who
+
+45
+00:01:44,220 --> 00:01:48,810
+haven't seen it yet it's about a man who
+
+46
+00:01:46,259 --> 00:01:51,149
+was born at 80 and ages backwards to
+
+47
+00:01:48,810 --> 00:01:53,369
+make Brad Pitt look 80 required serious
+
+48
+00:01:51,149 --> 00:01:55,920
+computational horsepower which was an
+
+49
+00:01:53,369 --> 00:01:58,560
+available year in 2004 when they did
+
+50
+00:01:55,920 --> 00:02:00,750
+their first initial test to achieve this
+
+51
+00:01:58,560 --> 00:02:02,969
+however they took Brad Pitt's normal
+
+52
+00:02:00,750 --> 00:02:05,909
+face and created a market of it at
+
+53
+00:02:02,969 --> 00:02:06,840
+different ages from 80 downwards from
+
+54
+00:02:05,909 --> 00:02:08,849
+there they
+
+55
+00:02:06,840 --> 00:02:11,069
+used 28 cameras and what's called a
+
+56
+00:02:08,849 --> 00:02:12,959
+mervich on tool capture rig and got his
+
+57
+00:02:11,069 --> 00:02:15,420
+facial animations which were then lifted
+
+58
+00:02:12,959 --> 00:02:17,400
+onto a variety of smaller slimmer actors
+
+59
+00:02:15,420 --> 00:02:19,860
+for the first 52 minutes of the film
+
+60
+00:02:17,400 --> 00:02:21,390
+then Brad takes over with makeup wearing
+
+61
+00:02:19,860 --> 00:02:24,239
+less and less as he gets younger
+
+62
+00:02:21,390 --> 00:02:26,730
+throughout the film I brought up this
+
+63
+00:02:24,239 --> 00:02:28,860
+example because a the director David
+
+64
+00:02:26,730 --> 00:02:31,349
+Fincher didn't shy away from difficult
+
+65
+00:02:28,860 --> 00:02:31,950
+cgi shots like Benjamin being naked in
+
+66
+00:02:31,349 --> 00:02:35,790
+the bathtub
+
+67
+00:02:31,950 --> 00:02:38,940
+with each shot costing from 500 to 2,500
+
+68
+00:02:35,790 --> 00:02:40,890
+and with the total of 300 or so shots it
+
+69
+00:02:38,940 --> 00:02:44,040
+was a very big part of the budget even
+
+70
+00:02:40,890 --> 00:02:46,709
+back then and be this movie came out in
+
+71
+00:02:44,040 --> 00:02:49,610
+2008 that's more than a decade ago and
+
+72
+00:02:46,709 --> 00:02:52,260
+the CGI was more than possible even then
+
+73
+00:02:49,610 --> 00:02:54,420
+what the visual effects crew lacked in
+
+74
+00:02:52,260 --> 00:02:57,060
+computational power they made up for in
+
+75
+00:02:54,420 --> 00:02:58,739
+meticulous hand-drawn CGI the only
+
+76
+00:02:57,060 --> 00:03:00,239
+difference now is that the technology
+
+77
+00:02:58,739 --> 00:03:02,190
+has drastically improved and the
+
+78
+00:03:00,239 --> 00:03:04,470
+computer can fill in more of the fine
+
+79
+00:03:02,190 --> 00:03:07,079
+details itself without needing a
+
+80
+00:03:04,470 --> 00:03:08,760
+world-class compositor you see once
+
+81
+00:03:07,079 --> 00:03:11,130
+you've placed another man's face onto a
+
+82
+00:03:08,760 --> 00:03:12,750
+body double a compositing artist has to
+
+83
+00:03:11,130 --> 00:03:14,370
+make sure that skin turns color
+
+84
+00:03:12,750 --> 00:03:16,500
+highlights and shadows all match
+
+85
+00:03:14,370 --> 00:03:19,290
+something that can take up to three days
+
+86
+00:03:16,500 --> 00:03:22,139
+for a two or three second clip from
+
+87
+00:03:19,290 --> 00:03:24,780
+start to render the fact is the majority
+
+88
+00:03:22,139 --> 00:03:26,870
+if not all of the a-listers of Hollywood
+
+89
+00:03:24,780 --> 00:03:30,000
+have Beauty work done in post-production
+
+90
+00:03:26,870 --> 00:03:31,889
+usually by the producers request it's
+
+91
+00:03:30,000 --> 00:03:34,560
+only recently that producers have become
+
+92
+00:03:31,889 --> 00:03:36,900
+emboldened by the power of high-end VFX
+
+93
+00:03:34,560 --> 00:03:40,380
+software going so far as to change an
+
+94
+00:03:36,900 --> 00:03:42,150
+entire face or take 25 years off but in
+
+95
+00:03:40,380 --> 00:03:44,340
+the past decade a lot of the beauty
+
+96
+00:03:42,150 --> 00:03:46,340
+retouching was incredibly subtle like
+
+97
+00:03:44,340 --> 00:03:49,380
+reducing a wrinkle here or a fold there
+
+98
+00:03:46,340 --> 00:03:51,269
+the work was so secretive that only the
+
+99
+00:03:49,380 --> 00:03:53,400
+Brad Pitt's of the world knew about it
+
+100
+00:03:51,269 --> 00:03:55,859
+and only the highest level executives
+
+101
+00:03:53,400 --> 00:03:56,489
+would pay off on it but nowadays you can
+
+102
+00:03:55,859 --> 00:03:58,709
+do it too
+
+103
+00:03:56,489 --> 00:04:01,169
+to the tune of 5,000 a year for the
+
+104
+00:03:58,709 --> 00:04:04,230
+entry level software meet the flame
+
+105
+00:04:01,169 --> 00:04:06,209
+suite developed by Autodesk around 1995
+
+106
+00:04:04,230 --> 00:04:09,000
+you can pretty much edit your videos
+
+107
+00:04:06,209 --> 00:04:10,680
+anywhere you wanted to at launch this
+
+108
+00:04:09,000 --> 00:04:12,450
+software costs four hundred and fifty
+
+109
+00:04:10,680 --> 00:04:14,849
+thousand dollars and came with its own
+
+110
+00:04:12,450 --> 00:04:16,829
+workstation that could run in so you can
+
+111
+00:04:14,849 --> 00:04:19,709
+tell it's about as exclusive as it gets
+
+112
+00:04:16,829 --> 00:04:19,980
+it has more and less expensive versions
+
+113
+00:04:19,709 --> 00:04:22,020
+for
+
+114
+00:04:19,980 --> 00:04:23,910
+for markets but flame is the gold
+
+115
+00:04:22,020 --> 00:04:26,490
+standard in compositing software for
+
+116
+00:04:23,910 --> 00:04:28,740
+visual effects with most notable usage
+
+117
+00:04:26,490 --> 00:04:30,150
+being in face tracking avatar but we're
+
+118
+00:04:28,740 --> 00:04:33,180
+not concerned about that we're after
+
+119
+00:04:30,150 --> 00:04:34,710
+beauty retouching here imagine photo
+
+120
+00:04:33,180 --> 00:04:36,780
+retouching in Photoshop
+
+121
+00:04:34,710 --> 00:04:39,210
+that's one frame of a much larger puzzle
+
+122
+00:04:36,780 --> 00:04:40,920
+the edits you make to a photo the
+
+123
+00:04:39,210 --> 00:04:42,840
+blemishes you remove and the wrinkles
+
+124
+00:04:40,920 --> 00:04:44,910
+you smoothen are recorded by the
+
+125
+00:04:42,840 --> 00:04:47,760
+computer and apply to every similar
+
+126
+00:04:44,910 --> 00:04:49,830
+frame in a moving video this process of
+
+127
+00:04:47,760 --> 00:04:51,870
+artificial intelligence greatly speeds
+
+128
+00:04:49,830 --> 00:04:54,840
+up the process something the Benjamin
+
+129
+00:04:51,870 --> 00:04:56,430
+Button crew didn't have in 2008 it's not
+
+130
+00:04:54,840 --> 00:04:58,980
+the type of software you'd see on twitch
+
+131
+00:04:56,430 --> 00:05:00,840
+livestream fail compilations but it's a
+
+132
+00:04:58,980 --> 00:05:02,700
+type of hired retouching that's so
+
+133
+00:05:00,840 --> 00:05:04,320
+subtle and so secretive you wouldn't
+
+134
+00:05:02,700 --> 00:05:06,960
+even believe it existed without the
+
+135
+00:05:04,320 --> 00:05:09,150
+behind the scenes footage the simplest
+
+136
+00:05:06,960 --> 00:05:11,460
+most relatable way to explain how beauty
+
+137
+00:05:09,150 --> 00:05:13,200
+visual effects works and flame itself
+
+138
+00:05:11,460 --> 00:05:15,300
+works is by looking at your snapchat
+
+139
+00:05:13,200 --> 00:05:17,700
+filters I remember when it first came
+
+140
+00:05:15,300 --> 00:05:19,380
+out face tracking was clunky and often
+
+141
+00:05:17,700 --> 00:05:21,420
+lost you if you turn your face too much
+
+142
+00:05:19,380 --> 00:05:23,730
+but now it's an entirely different beast
+
+143
+00:05:21,420 --> 00:05:25,650
+now imagine you're on set wearing a
+
+144
+00:05:23,730 --> 00:05:27,540
+tracking mask to create a full 3d
+
+145
+00:05:25,650 --> 00:05:30,540
+sculpture of your face how much more
+
+146
+00:05:27,540 --> 00:05:32,970
+accurate would that be the filters you
+
+147
+00:05:30,540 --> 00:05:34,830
+put on your face in snapchat videos work
+
+148
+00:05:32,970 --> 00:05:37,050
+on the same principle the flame software
+
+149
+00:05:34,830 --> 00:05:38,220
+User's it creates a map of specific
+
+150
+00:05:37,050 --> 00:05:39,720
+features on your face
+
+151
+00:05:38,220 --> 00:05:41,760
+the more points the heart of the
+
+152
+00:05:39,720 --> 00:05:43,740
+computer works the only difference is
+
+153
+00:05:41,760 --> 00:05:45,840
+you can edit specific features of the
+
+154
+00:05:43,740 --> 00:05:48,420
+face model like removing a blemish on
+
+155
+00:05:45,840 --> 00:05:50,370
+point XYZ which moves relative to the
+
+156
+00:05:48,420 --> 00:05:52,200
+other points which themselves move
+
+157
+00:05:50,370 --> 00:05:54,960
+relative to your face so it's being
+
+158
+00:05:52,200 --> 00:05:57,000
+masked out in real-time I could liquefy
+
+159
+00:05:54,960 --> 00:05:59,820
+and remove the entirety of the face by
+
+160
+00:05:57,000 --> 00:06:01,890
+moving a few points on my 3d map what's
+
+161
+00:05:59,820 --> 00:06:03,780
+even crazier with software that costs
+
+162
+00:06:01,890 --> 00:06:05,700
+more than a house a algorithmically
+
+163
+00:06:03,780 --> 00:06:07,530
+adjusts itself with little videos
+
+164
+00:06:05,700 --> 00:06:09,690
+lighting color tone and even grain
+
+165
+00:06:07,530 --> 00:06:11,790
+something a compositor would have to do
+
+166
+00:06:09,690 --> 00:06:15,540
+by hand previously to me that's
+
+167
+00:06:11,790 --> 00:06:17,760
+absolutely nuts but more often than not
+
+168
+00:06:15,540 --> 00:06:19,740
+simply smoothening your skin isn't
+
+169
+00:06:17,760 --> 00:06:22,260
+enough to remove wrinkles with a natural
+
+170
+00:06:19,740 --> 00:06:24,240
+look so instead editors will transplant
+
+171
+00:06:22,260 --> 00:06:27,660
+features from a young actor or actress
+
+172
+00:06:24,240 --> 00:06:30,020
+onto the target leading me to a d aging
+
+173
+00:06:27,660 --> 00:06:32,430
+masterpiece the Irishman
+
+174
+00:06:30,020 --> 00:06:33,240
+Industrial Light and Magic the VFX
+
+175
+00:06:32,430 --> 00:06:35,130
+company for the
+
+176
+00:06:33,240 --> 00:06:37,620
+we said this was a movie about
+
+177
+00:06:35,130 --> 00:06:39,300
+conversations and we needed a new system
+
+178
+00:06:37,620 --> 00:06:41,910
+because the actors wanted to be
+
+179
+00:06:39,300 --> 00:06:44,009
+themselves as a result bulky face
+
+180
+00:06:41,910 --> 00:06:48,000
+markers and distracting green screens
+
+181
+00:06:44,009 --> 00:06:50,190
+weren't used and over 1,750 de-aging
+
+182
+00:06:48,000 --> 00:06:52,680
+shots were taken and digitally altered
+
+183
+00:06:50,190 --> 00:06:54,860
+with custom-made software called flux
+
+184
+00:06:52,680 --> 00:06:57,030
+for the two-and-a-half hour runtime
+
+185
+00:06:54,860 --> 00:06:59,039
+that's a two hundred million dollar
+
+186
+00:06:57,030 --> 00:07:01,919
+budget with the majority of it spent
+
+187
+00:06:59,039 --> 00:07:03,750
+here where conventional DHE can pfx
+
+188
+00:07:01,919 --> 00:07:05,849
+works by sculpting a model of the
+
+189
+00:07:03,750 --> 00:07:08,250
+actor's face first and building it from
+
+190
+00:07:05,849 --> 00:07:11,009
+the ground up this non intrusive method
+
+191
+00:07:08,250 --> 00:07:13,409
+meticulously observes how light ages and
+
+192
+00:07:11,009 --> 00:07:15,659
+D ages of face adding and removing
+
+193
+00:07:13,409 --> 00:07:17,580
+wrinkles the biggest breakthrough
+
+194
+00:07:15,659 --> 00:07:20,069
+however came from the custom-made camera
+
+195
+00:07:17,580 --> 00:07:22,110
+rig using dual infrared cameras which
+
+196
+00:07:20,069 --> 00:07:24,599
+are invisible to the main camera and add
+
+197
+00:07:22,110 --> 00:07:26,669
+no shadows nor do they require any light
+
+198
+00:07:24,599 --> 00:07:29,520
+so the computer still tracking face
+
+199
+00:07:26,669 --> 00:07:32,130
+startup but making a mask in real time
+
+200
+00:07:29,520 --> 00:07:33,840
+with invisible infrared so the acting is
+
+201
+00:07:32,130 --> 00:07:37,139
+done with minimal takes and is as
+
+202
+00:07:33,840 --> 00:07:39,449
+authentic as possible the VFX company
+
+203
+00:07:37,139 --> 00:07:41,789
+then builds a new face to pull on them
+
+204
+00:07:39,449 --> 00:07:44,099
+from the actors younger photos at that
+
+205
+00:07:41,789 --> 00:07:46,349
+point if we can DHD face editing the
+
+206
+00:07:44,099 --> 00:07:46,800
+neck the chin and the hands is a walk in
+
+207
+00:07:46,349 --> 00:07:49,259
+the park
+
+208
+00:07:46,800 --> 00:07:51,990
+the real challenge in Hollywood the
+
+209
+00:07:49,259 --> 00:07:54,479
+aging a face by 20 odd years or so is
+
+210
+00:07:51,990 --> 00:07:56,909
+that removing wrinkles removes subtle
+
+211
+00:07:54,479 --> 00:07:59,280
+aspects of body language a younger face
+
+212
+00:07:56,909 --> 00:08:01,740
+has to act younger down to how facial
+
+213
+00:07:59,280 --> 00:08:03,449
+expressions are enunciated how they
+
+214
+00:08:01,740 --> 00:08:05,789
+carried themselves and their projection
+
+215
+00:08:03,449 --> 00:08:08,370
+in this video a channel called I fake
+
+216
+00:08:05,789 --> 00:08:11,099
+managed to deh de niro using free
+
+217
+00:08:08,370 --> 00:08:12,750
+software called deep fake lab I can't
+
+218
+00:08:11,099 --> 00:08:14,520
+show you the video for copyright but if
+
+219
+00:08:12,750 --> 00:08:17,310
+you watch it yourself you see they did a
+
+220
+00:08:14,520 --> 00:08:19,620
+solid job but with most amateur edits it
+
+221
+00:08:17,310 --> 00:08:21,569
+over does the editing rather than under
+
+222
+00:08:19,620 --> 00:08:23,690
+doing it it's as a concept I talk about
+
+223
+00:08:21,569 --> 00:08:26,250
+all the time on Instagram versus reality
+
+224
+00:08:23,690 --> 00:08:28,349
+take a look at the eye reflections the
+
+225
+00:08:26,250 --> 00:08:30,120
+doll like that 200 million dollar budget
+
+226
+00:08:28,349 --> 00:08:33,120
+is the difference between an eight out
+
+227
+00:08:30,120 --> 00:08:35,250
+of ten job and a ten out of ten job now
+
+228
+00:08:33,120 --> 00:08:37,589
+before I finish up I mentioned deep fake
+
+229
+00:08:35,250 --> 00:08:40,020
+lab and the software is about as nutty
+
+230
+00:08:37,589 --> 00:08:41,699
+as it sounds if there's enough demand in
+
+231
+00:08:40,020 --> 00:08:44,070
+the comments I'll go a more in-depth
+
+232
+00:08:41,699 --> 00:08:47,100
+into how the flame software works VFX
+
+233
+00:08:44,070 --> 00:08:48,569
+and defects but for now subscribe to the
+
+234
+00:08:47,100 --> 00:08:51,329
+to catch part two of this real-time
+
+235
+00:08:48,569 --> 00:08:52,920
+video editing special as always if you
+
+236
+00:08:51,329 --> 00:08:55,500
+have any questions catch me over at my
+
+237
+00:08:52,920 --> 00:08:59,310
+Instagram atrophy where I post all sorts
+
+238
+00:08:55,500 --> 00:09:12,940
+of side VFX projects and answer you DMS
+
+239
+00:08:59,310 --> 00:09:12,940
+[Music]
+

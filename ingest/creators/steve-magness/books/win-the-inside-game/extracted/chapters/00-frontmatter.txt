@@ -1,0 +1,36 @@
+# Frontmatter — Contents + Intro header
+
+INTRODUCTION HEADER
+
+Introduction
+Why You Often Struggle to Get By
+
+
+=== CONTENTS ===
+
+Contents
+Cover
+Title Page
+Dedication
+Introduction: Why You Often Struggle to Get By
+Chapter 1: We Are All in Survival Mode
+Chapter 2: The American Dream Is to Blame
+Part One: Be—Clarity on Who You Are
+Chapter 3: Spend Less Time Seeking and Chasing, More Time Exploring
+Chapter 4: Accept the Messiness of Who You Are
+Part Two: Do—Clarity in Your Pursuits
+Chapter 5: Learn How to Lose
+Chapter 6: Care Deeply but Be Able to Let Go
+Part Three: Belong—Clarity on Where and How You Fit In
+Chapter 7: Craft Your Environment to Work with You, Not Against You
+Chapter 8: Find Connection and Belonging Without Fusing
+Part Four: Getting Unstuck
+Chapter 9: Realigning with Reality
+Chapter 10: Moving from Surviving to Thriving
+Acknowledgments
+Notes
+Index
+About the Author
+Also by Steve Magness
+Copyright
+About the Publisher

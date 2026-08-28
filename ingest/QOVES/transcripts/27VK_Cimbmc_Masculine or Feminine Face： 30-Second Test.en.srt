@@ -1,0 +1,345 @@
+1
+00:00:00,080 --> 00:00:01,590
+
+Let's test if your face makes a more
+
+2
+00:00:01,590 --> 00:00:01,600
+Let's test if your face makes a more
+ 
+
+3
+00:00:01,600 --> 00:00:03,590
+Let's test if your face makes a more
+masculine or feminine impression. Put a
+
+4
+00:00:03,590 --> 00:00:03,600
+masculine or feminine impression. Put a
+ 
+
+5
+00:00:03,600 --> 00:00:05,349
+masculine or feminine impression. Put a
+finger up if your brows are more thick
+
+6
+00:00:05,349 --> 00:00:05,359
+finger up if your brows are more thick
+ 
+
+7
+00:00:05,359 --> 00:00:08,710
+finger up if your brows are more thick
+and low set than thin and arched. Put
+
+8
+00:00:08,710 --> 00:00:08,720
+and low set than thin and arched. Put
+ 
+
+9
+00:00:08,720 --> 00:00:10,390
+and low set than thin and arched. Put
+another finger up if your eyes are more
+
+10
+00:00:10,390 --> 00:00:10,400
+another finger up if your eyes are more
+ 
+
+11
+00:00:10,400 --> 00:00:13,030
+another finger up if your eyes are more
+vertically narrow than they are wide and
+
+12
+00:00:13,030 --> 00:00:13,040
+vertically narrow than they are wide and
+ 
+
+13
+00:00:13,040 --> 00:00:15,430
+vertically narrow than they are wide and
+large. Put another finger up if your jaw
+
+14
+00:00:15,430 --> 00:00:15,440
+large. Put another finger up if your jaw
+ 
+
+15
+00:00:15,440 --> 00:00:17,830
+large. Put another finger up if your jaw
+is on the larger side and put a finger
+
+16
+00:00:17,830 --> 00:00:17,840
+is on the larger side and put a finger
+ 
+
+17
+00:00:17,840 --> 00:00:20,070
+is on the larger side and put a finger
+down if your jaw is on the smaller side.
+
+18
+00:00:20,070 --> 00:00:20,080
+down if your jaw is on the smaller side.
+ 
+
+19
+00:00:20,080 --> 00:00:22,150
+down if your jaw is on the smaller side.
+Put a finger up if you have a heavy
+
+20
+00:00:22,150 --> 00:00:22,160
+Put a finger up if you have a heavy
+ 
+
+21
+00:00:22,160 --> 00:00:24,550
+Put a finger up if you have a heavy
+protrusive brow ridge and again put a
+
+22
+00:00:24,550 --> 00:00:24,560
+protrusive brow ridge and again put a
+ 
+
+23
+00:00:24,560 --> 00:00:26,950
+protrusive brow ridge and again put a
+finger down if you don't. Put another
+
+24
+00:00:26,950 --> 00:00:26,960
+finger down if you don't. Put another
+ 
+
+25
+00:00:26,960 --> 00:00:29,349
+finger down if you don't. Put another
+finger down if your face is narrow. And
+
+26
+00:00:29,349 --> 00:00:29,359
+finger down if your face is narrow. And
+ 
+
+27
+00:00:29,359 --> 00:00:31,990
+finger down if your face is narrow. And
+put a finger up if it is wide. Put
+
+28
+00:00:31,990 --> 00:00:32,000
+put a finger up if it is wide. Put
+ 
+
+29
+00:00:32,000 --> 00:00:33,750
+put a finger up if it is wide. Put
+another finger down if your top lip is
+
+30
+00:00:33,750 --> 00:00:33,760
+another finger down if your top lip is
+ 
+
+31
+00:00:33,760 --> 00:00:36,150
+another finger down if your top lip is
+full and pouty. And another finger down
+
+32
+00:00:36,150 --> 00:00:36,160
+full and pouty. And another finger down
+ 
+
+33
+00:00:36,160 --> 00:00:39,110
+full and pouty. And another finger down
+if you have long, thick, dark lashes.
+
+34
+00:00:39,110 --> 00:00:39,120
+if you have long, thick, dark lashes.
+ 
+
+35
+00:00:39,120 --> 00:00:40,950
+if you have long, thick, dark lashes.
+Comment how many fingers you have up.
+
+36
+00:00:40,950 --> 00:00:40,960
+Comment how many fingers you have up.
+ 
+
+37
+00:00:40,960 --> 00:00:42,869
+Comment how many fingers you have up.
+And if you have any remaining, your face
+
+38
+00:00:42,869 --> 00:00:42,879
+And if you have any remaining, your face
+ 
+
+39
+00:00:42,879 --> 00:00:44,869
+And if you have any remaining, your face
+probably makes a masculine impression
+
+40
+00:00:44,869 --> 00:00:44,879
+probably makes a masculine impression
+ 
+
+41
+00:00:44,879 --> 00:00:46,630
+probably makes a masculine impression
+overall. If you have no fingers left
+
+42
+00:00:46,630 --> 00:00:46,640
+overall. If you have no fingers left
+ 
+
+43
+00:00:46,640 --> 00:00:48,630
+overall. If you have no fingers left
+standing, your face is likely on the
+
+44
+00:00:48,630 --> 00:00:48,640
+standing, your face is likely on the
+ 
+
+45
+00:00:48,640 --> 00:00:50,150
+standing, your face is likely on the
+feminine side. Of course, this is a
+
+46
+00:00:50,150 --> 00:00:50,160
+feminine side. Of course, this is a
+ 
+
+47
+00:00:50,160 --> 00:00:52,150
+feminine side. Of course, this is a
+roughly weighted guesstimate based on
+
+48
+00:00:52,150 --> 00:00:52,160
+roughly weighted guesstimate based on
+ 
+
+49
+00:00:52,160 --> 00:00:54,470
+roughly weighted guesstimate based on
+binary trade evaluations inspired by the
+
+50
+00:00:54,470 --> 00:00:54,480
+binary trade evaluations inspired by the
+ 
+
+51
+00:00:54,480 --> 00:00:56,229
+binary trade evaluations inspired by the
+facial aesthetics literature. It's rough
+
+52
+00:00:56,229 --> 00:00:56,239
+facial aesthetics literature. It's rough
+ 
+
+53
+00:00:56,239 --> 00:00:58,709
+facial aesthetics literature. It's rough
+because in reality these traits are not
+
+54
+00:00:58,709 --> 00:00:58,719
+because in reality these traits are not
+ 
+
+55
+00:00:58,719 --> 00:01:00,709
+because in reality these traits are not
+binary. For instance, if you have one
+
+56
+00:01:00,709 --> 00:01:00,719
+binary. For instance, if you have one
+ 
+
+57
+00:01:00,719 --> 00:01:02,630
+binary. For instance, if you have one
+extremely masculine or hyper feminine
+
+58
+00:01:02,630 --> 00:01:02,640
+extremely masculine or hyper feminine
+ 
+
+59
+00:01:02,640 --> 00:01:04,710
+extremely masculine or hyper feminine
+trait, you often dominate your entire
+
+60
+00:01:04,710 --> 00:01:04,720
+trait, you often dominate your entire
+ 
+
+61
+00:01:04,720 --> 00:01:06,230
+trait, you often dominate your entire
+facial impression. So if you want us to
+
+62
+00:01:06,230 --> 00:01:06,240
+facial impression. So if you want us to
+ 
+
+63
+00:01:06,240 --> 00:01:08,149
+facial impression. So if you want us to
+analyze your dmorphism with more
+
+64
+00:01:08,149 --> 00:01:08,159
+analyze your dmorphism with more
+ 
+
+65
+00:01:08,159 --> 00:01:10,310
+analyze your dmorphism with more
+granularity and also give you a custom
+
+66
+00:01:10,310 --> 00:01:10,320
+granularity and also give you a custom
+ 
+
+67
+00:01:10,320 --> 00:01:12,070
+granularity and also give you a custom
+glowup protocol, click the link in
+
+68
+00:01:12,070 --> 00:01:12,080
+glowup protocol, click the link in
+ 
+
+69
+00:01:12,080 --> 00:01:15,080
+glowup protocol, click the link in
+bioac.com.
+

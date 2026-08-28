@@ -1,0 +1,265 @@
+in 1919 Sigmund Freud's essay the
+uncanny established the idea of binary
+opposites alive versus dead strange
+versus familiar the uncanny is located
+at the midpoint of these binary
+opposites where we cannot differentiate
+between the two anymore understanding
+what makes something uncanny is actually
+a very significant and ongoing field of
+research in psychology that dates back
+to the early 1900s
+for something to be uncanny its presence
+via visual appearance or auditory sounds
+has to produce an unsettling feeling
+creepy things can also produce
+unsettling feelings but that's a
+different field of research where
+studies have shown that men and women
+experience creepiness in different ways
+there are actually different types of
+creepiness as identified by teen &
+pullen etske 2015 such as examples of
+social listening where you're being
+watched through a webcam - being visited
+by unknown entities for instance
+McAndrew and current key 2016 and
+unusual patterns of nonverbal behavior
+can be seen as creepy women tend to find
+this creepier than say clowns or aliens
+which men find creepier however the
+uncanny effect is something both men and
+women find equally unsettling a very
+primal fear that stands from a very
+modern unknown humanoids and more
+recently robots also it's worth
+differentiating between creepy and eerie
+as who and McDormand found in 2010
+Uranus is more closely associated with
+the uncanny things that are immortal
+such as online avatars or to some extent
+robots don't immediately trigger your
+fight-or-flight response but they do
+make your brain hover over the switch
+who ate all 2018 summarize that
+creepiness applies to a broader range of
+scenarios
+whereas Uranus applies to the cognitive
+response to a creepy situation black
+mirror gets this concept really well and
+plays on the uncanny to make for
+exciting TV the show's depiction of
+cutting edge technology invokes
+unforeseen often never-ending
+consequences for the cast
+the feeling of uncanny is often formed
+from unknown humanoid or human mimicking
+shapes and experiences this is important
+for robotics because if we ever want to
+live in an I Robot universe with 2004
+Will Smith our robots need to become
+more realistic and less of this this
+somewhat humans somewhat robot humanoid
+leads back to a unique psychological
+phenomenon called the uncanny valley
+where Japanese robotics pioneer Masahiro
+mori proposed that new human entities
+creep us out much more than obvious
+machines and robots no one is afraid of
+Ilan's Tesla factory robots because the
+very obviously machines but for some
+strange reason the further away they are
+from human likeness the less sentience
+we attribute to them the sole existence
+is to serve a functional purpose whether
+it be attaching the a pillar of a car or
+giving you a fresh paint job their
+appearance doesn't matter because Elon
+invested all of the skill points in the
+function and not aesthetic but what if
+you come across something that's 50/50
+but function and appearance what is its
+purpose then that ambiguity is part of
+this valley where the creepiness factor
+goes up because after all fear stems
+from the unknown human prosthetics
+throws a wrench into our understanding
+of this valley the most cutting-edge
+prosthetics are near indistinguishable
+from the real thing at a distance but we
+still find them uncanny the startling
+coldness of a prosthetic hand is enough
+for us to lose our human-like affinity
+with the product but it also gives us a
+vital knowledge on differentiating human
+from machine this is an important point
+because these uncanny faces do not
+provide that information in fact the
+whole point is to hide it and blend
+human and machine together what this
+uncanny valley is really suggesting is
+that things that are say 80% in
+resembling a human are often the
+creepiest and designing robots that can
+go past these technical limitations is
+the million-dollar question in robotics
+one big giveaway that something isn't
+perfectly human
+is the influence of movement in movies
+zombies have deliberately stiff rigid
+movements so we can make no mistake that
+they're not human likewise no matter how
+realistic the prosthetic hand looks when
+the digits begin to move our feelings of
+unease amplify conversely when we see a
+healthy person move we can confirm that
+they're human an entire robot simply
+magnifies this feeling of unease in the
+90s the focus was on making more
+realistic robotic faces because the
+theory was that we can go past the
+uncanny valley and it's simply a
+technical limitation over time more
+realistic faces would make us feel more
+at ease but that's definitely not the
+case robots with more actuated facial
+muscles were seen as far creepier than
+your household Roomba and so with the
+turn of the century the design focus
+changed rather than trying to reach the
+second peak here designers now try to
+reach the first peek because the second
+is technically limited in Massa heroes
+si he gives the example of a wooden
+prosthetic hand the color of the wood is
+deliberately left with its smooth
+fingerprint less shape there's no
+confusion that it's a prosthetic which
+makes us feel more at ease it's why
+prosthetics are shaped like this with
+the focus on functionality rather than
+this now I'd like to clarify that
+uncanny doesn't necessarily just have to
+be caused by robots a bad Photoshop job
+or a minor miss position detail or even
+works of art can elicit the same
+feelings of unease as they create
+ambiguity it just happens to be that
+robots are the most prominent and
+in-depth example to look at in this
+modern-day context for instance Mitchell
+at all 2011 Vander a mismatch in spoken
+voice increases the eeriness for both
+humans and robots something that you
+wouldn't be able to test for in
+photoshopped images or surrealist art in
+2004 The Polar Express was jokingly
+regarded as the greatest unintentional
+horror movie of its time it's near
+lifelike animation and realistic quality
+fell deeply into this uncanny
+Valley as live-action motion capture was
+used to mimic lifelike movement onto
+clearly CGI characters but compared that
+to James Cameron's Avatar had it not
+been for motion capture there the film
+success would have been far more limited
+it seems that we fear the uncanny when
+there's a risk of human likeness this
+leads to what's known as they a typical
+feature hypothesis where the level of
+eeriness of something is related to the
+human likeness of it in the presence of
+one or more atypical features for
+instance in mcdorman and Ishiguro's
+research a black dot in the middle of a
+robot's head
+creates greater unease than the same
+robot without it we tend to interpret it
+as a negative deformity such as a bullet
+hole tumor or third eye or a more human
+example having very large eyes on a
+small face scientists theorize that
+we've developed this cautionary
+mechanism to assess genetic fitness on
+bases where anything away from the
+corner philic average is considered
+uncanny as early at hall's paper states
+if the atypical feature is
+representative of possible infection we
+experience disgust if it were a physical
+threat we experience fear and if it were
+of poor made quality we experience
+negative attraction these feelings of
+fear disgust and disliking are the
+precursors to eeriness which comes from
+the feeling of uncanny the second
+mechanism of how we fear the uncanny is
+called the category conflict hypothesis
+where we cannot differentiate between
+man and machine dead or alive which
+we've already covered both of which are
+reminders of one's own mortality
+so to summarize the more something looks
+like what you expected to look like
+prototypic ality the less we fear it we
+find things the most uncanny when they
+look nothing like what we expect them to
+look like but they also seem realistic
+and somewhat human-like such as humanoid
+shapes alien faces and obviously robot
+water matinee phobia
+the photography of Jeremy O'Sullivan is
+a good example of this
+while undoubtedly the images are of
+people our brains cannot comprehend the
+composite images adding that element of
+ambiguity to set us on edge likewise
+what's more uncanny than a wax museum
+they look 95 percent like the real deal
+but there are subtle differences that
+subconsciously indicate that they're not
+part of it is to do with their posture
+video game designers understand this and
+so characters often have idle animations
+to add realism also makeup makes a huge
+difference in adding realism or rather
+blurring the lines between real and fake
+photographer and realistic took this
+photo of Sandra Bullock's wax model
+after applying Rouge and lipstick a lack
+of pause results in an uncanny feeling
+as it's unnatural
+something I've covered previously on
+Instagram as reality by adding makeup
+we're used to seeing faces without pores
+so it doesn't trigger a feeling of
+eeriness another giveaway with wax
+models are the eyes you feel as if
+they're following you because they're
+very clearly glass real eyes have very
+visible red capillaries across the
+sclera with fine micro structures in the
+iris such as the cholera
+not to mention the eye should appear to
+visibly glisten because it's wet on a
+wax model these will be very expensive
+fine details that simply wouldn't make
+sense from a financial standpoint
+instead making them fall into the
+uncanny valley that's part of the Madame
+Tussauds appeal as any artist can tell
+you without these elements you cannot
+achieve a hyper-realistic copy so that
+brings us to an end of another video but
+this topic of the uncanny is a much
+larger subset of what it means to be
+creepy or more so look creepy which is a
+topic for a later video if you would
+like to learn more about your own face
+you can order a facial aesthetics report
+at our website Coop's calm as always
+visit our instagram page at Kerr studio
+for more facial morphs and other
+composites
+

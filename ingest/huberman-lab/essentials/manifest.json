@@ -1,0 +1,684 @@
+{
+  "collection": "huberman-lab-essentials",
+  "source_url": "https://www.hubermanlab.com/essentials",
+  "episode_count": 75,
+  "generated_at": "2026-04-11T22:04:42.893572+00:00",
+  "notes": "75/75 transcripts fetched. Updated 2026-04-22.",
+  "episodes": [
+    {
+      "source_id": "huberman-essentials-2026-04-16-essentials-understand-and-improve-memory-using-science-based-tools",
+      "title": "Essentials: Understand & Improve Memory Using Science-Based Tools",
+      "published_at": "2026-04-16T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-understand-and-mprove-memory-using-science-based-tools",
+      "youtube_url": "https://youtu.be/U6dnOVth7-I",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-04-16--essentials-understand-and-improve-memory-using-science-based-tools.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-04-09-essentials-the-biology-of-aggression-mating-and-arousal-david-anderson",
+      "title": "Essentials: The Biology of Aggression, Mating & Arousal | Dr. David Anderson",
+      "published_at": "2026-04-09T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-biology-of-aggression-mating-and-arousal-david-anderson",
+      "youtube_url": "https://youtu.be/xZ4I2aE8zQA",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-04-09--essentials-the-biology-of-aggression-mating-and-arousal-david-anderson.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-04-02-essentials-how-to-build-strength-muscle-size-and-endurance-andy-galpin",
+      "title": "Essentials: How to Build Strength, Muscle Size & Endurance | Dr. Andy Galpin",
+      "published_at": "2026-04-02T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-build-strength-muscle-size-and-endurance-andy-galpin",
+      "youtube_url": "https://youtu.be/0VSOoMuStvg",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-04-02--essentials-how-to-build-strength-muscle-size-and-endurance-andy-galpin.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-03-26-essentials-using-salt-to-optimize-mental-and-physical-performance",
+      "title": "Essentials: Using Salt to Optimize Mental & Physical Performance",
+      "published_at": "2026-03-26T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-using-salt-to-optimize-mental-and-physical-performance",
+      "youtube_url": "https://youtu.be/hnzrPKvRBD8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-03-26--essentials-using-salt-to-optimize-mental-and-physical-performance.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-03-19-essentials-tools-for-setting-and-achieving-goals-emily-balcetis",
+      "title": "Essentials: Tools for Setting & Achieving Goals | Dr. Emily Balcetis",
+      "published_at": "2026-03-19T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-tools-for-setting-and-achieving-goals-emily-balcetis",
+      "youtube_url": "https://youtu.be/RECLTp_YxSU",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-03-19--essentials-tools-for-setting-and-achieving-goals-emily-balcetis.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-03-12-essentials-benefits-of-sauna-and-deliberate-heat-exposure",
+      "title": "Essentials: Benefits of Sauna & Deliberate Heat Exposure",
+      "published_at": "2026-03-12T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-benefits-of-sauna-and-deliberate-heat-exposure",
+      "youtube_url": "https://youtu.be/iuPQmw4Ax00",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-03-12--essentials-benefits-of-sauna-and-deliberate-heat-exposure.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-03-05-essentials-the-biology-of-taste-perception-and-sugar-craving-charles-zuker",
+      "title": "Essentials: The Biology of Taste Perception & Sugar Craving | Dr. Charles Zuker",
+      "published_at": "2026-03-05T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-biology-of-taste-perception-and-sugar-craving-charles-zuker",
+      "youtube_url": "https://youtu.be/cru_4P6qVYQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-03-05--essentials-the-biology-of-taste-perception-and-sugar-craving-charles-zuker.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-02-26-essentials-using-light-to-optimize-health",
+      "title": "Essentials: Using Light to Optimize Health",
+      "published_at": "2026-02-26T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-using-light-to-optimize-health",
+      "youtube_url": "https://youtu.be/7UeojKTzeHE",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-02-26--essentials-using-light-to-optimize-health.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-02-19-essentials-optimize-your-exercise-program-with-science-based-tools-jeff-cavaliere",
+      "title": "Essentials: Optimize Your Exercise Program with Science-Based Tools | Jeff Cavaliere",
+      "published_at": "2026-02-19T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-optimize-your-exercise-program-with-science-based-tools-jeff-cavaliere",
+      "youtube_url": "https://youtu.be/9GzlbLIU5dU",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-02-19--essentials-optimize-your-exercise-program-with-science-based-tools-jeff-cavaliere.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-02-12-essentials-the-science-of-love-desire-and-attachment",
+      "title": "Essentials: The Science of Love, Desire & Attachment",
+      "published_at": "2026-02-12T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-science-of-love-desire-and-attachment",
+      "youtube_url": "https://youtu.be/NEkUNahduWY",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-02-12--essentials-the-science-of-love-desire-and-attachment.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-02-05-essentials-the-science-and-practice-of-movement-ido-portal",
+      "title": "Essentials: The Science & Practice of Movement | Ido Portal",
+      "published_at": "2026-02-05T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-science-and-practice-of-movement-ido-portal",
+      "youtube_url": "https://youtu.be/JsICN9ZiSjA",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-02-05--essentials-the-science-and-practice-of-movement-ido-portal.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-01-29-essentials-using-play-to-rewire-and-improve-your-brain",
+      "title": "Essentials: Using Play to Rewire & Improve Your Brain",
+      "published_at": "2026-01-29T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-using-play-to-rewire-and-improve-your-brain",
+      "youtube_url": "https://youtu.be/BRG4_KfTxbs",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-01-29--essentials-using-play-to-rewire-and-improve-your-brain.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-01-22-essentials-therapy-treating-trauma-and-other-life-challenges-paul-conti",
+      "title": "Essentials: Therapy, Treating Trauma & Other Life Challenges | Dr. Paul Conti",
+      "published_at": "2026-01-22T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-therapy-treating-trauma-and-other-life-challenges-paul-conti",
+      "youtube_url": "https://youtu.be/iNL_BFlHYZ8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-01-22--essentials-therapy-treating-trauma-and-other-life-challenges-paul-conti.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-01-15-essentials-tools-to-boost-attention-and-memory-wendy-suzuki",
+      "title": "Essentials: Tools to Boost Attention & Memory | Dr. Wendy Suzuki",
+      "published_at": "2026-01-15T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-tools-to-boost-attention-and-memory-wendy-suzuki",
+      "youtube_url": "https://youtu.be/RmwbNdyrilk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-01-15--essentials-tools-to-boost-attention-and-memory-wendy-suzuki.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-01-08-essentials-optimizing-workspace-for-productivity-focus-and-creativity",
+      "title": "Essentials: Optimizing Workspace for Productivity, Focus & Creativity",
+      "published_at": "2026-01-08T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-optimizing-workspace-for-productivity-focus-and-creativity",
+      "youtube_url": "https://youtu.be/23t_ynq2tmk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-01-08--essentials-optimizing-workspace-for-productivity-focus-and-creativity.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2026-01-01-essentials-micronutrients-for-health-and-longevity-rhonda-patrick",
+      "title": "Essentials: Micronutrients for Health & Longevity | Dr. Rhonda Patrick",
+      "published_at": "2026-01-01T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-micronutrients-for-health-and-longevity-rhonda-patrick",
+      "youtube_url": "https://youtu.be/fh2dBmLN-ZM",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2026-01-01--essentials-micronutrients-for-health-and-longevity-rhonda-patrick.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-12-25-essentials-how-to-optimize-your-hormones-for-health-and-vitality-kyle-gillett",
+      "title": "Essentials: How to Optimize Your Hormones for Health & Vitality | Dr. Kyle Gillett",
+      "published_at": "2025-12-25T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-optimize-your-hormones-for-health-and-vitality-kyle-gillett",
+      "youtube_url": "https://youtu.be/fYhY-vC000A",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-12-25--essentials-how-to-optimize-your-hormones-for-health-and-vitality-kyle-gillett.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-12-18-essentials-how-to-set-and-achieve-goals",
+      "title": "Essentials: How to Set & Achieve Goals",
+      "published_at": "2025-12-18T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-set-and-achieve-goals",
+      "youtube_url": "https://youtu.be/zYuw-8pwnp8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-12-18--essentials-how-to-set-and-achieve-goals.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-12-11-essentials-build-maintain-repair-gut-health-justin-sonnenburg",
+      "title": "Essentials: How to Build, Maintain & Repair Gut Health | Dr. Justin Sonnenburg",
+      "published_at": "2025-12-11T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-build-maintain-repair-gut-health-justin-sonnenburg",
+      "youtube_url": "https://youtu.be/n_MVhE63ZQQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-12-11--essentials-build-maintain-repair-gut-health-justin-sonnenburg.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-12-04-essentials-science-of-making-breaking-habits",
+      "title": "Essentials: The Science of Making & Breaking Habits",
+      "published_at": "2025-12-04T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-science-of-making-breaking-habits",
+      "youtube_url": "https://youtu.be/HXuj7wAt7u8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-12-04--essentials-science-of-making-breaking-habits.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-11-27-essentials-hypnosis-enhance-mental-physical-health-performance-david-spiegel",
+      "title": "Essentials: Using Hypnosis to Enhance Mental & Physical Health & Performance | Dr. David Spiegel",
+      "published_at": "2025-11-27T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-hypnosis-enhance-mental-physical-health-performance-david-spiegel",
+      "youtube_url": "https://youtu.be/SOo4yNoaAoc",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-11-27--essentials-hypnosis-enhance-mental-physical-health-performance-david-spiegel.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-11-20-essentials-science-building-strong-social-bonds-family-friends-romantic-partners",
+      "title": "Essentials: Science of Building Strong Social Bonds with Family, Friends & Romantic Partners",
+      "published_at": "2025-11-20T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-science-building-strong-social-bonds-family-friends-romantic-partners",
+      "youtube_url": "https://youtu.be/25PtptE7mWk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-11-20--essentials-science-building-strong-social-bonds-family-friends-romantic-partners.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-11-13-essentials-breathing-mental-physical-health-performance-jack-feldman",
+      "title": "Essentials: Breathing for Mental & Physical Health & Performance | Dr. Jack Feldman",
+      "published_at": "2025-11-13T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-breathing-mental-physical-health-performance-jack-feldman",
+      "youtube_url": "https://youtu.be/Y3NUEPNZDMA",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-11-13--essentials-breathing-mental-physical-health-performance-jack-feldman.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-11-06-essentials-erasing-fears-traumas-using-modern-neuroscience",
+      "title": "Essentials: Erasing Fears & Traumas Using Modern Neuroscience",
+      "published_at": "2025-11-06T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-erasing-fears-traumas-using-modern-neuroscience",
+      "youtube_url": "https://youtu.be/tpntW9Tte4M",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-11-06--essentials-erasing-fears-traumas-using-modern-neuroscience.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-10-30-essentials-biology-slowing-reversing-aging-dr-david-sinclair",
+      "title": "Essentials: The Biology of Slowing & Reversing Aging | Dr. David Sinclair",
+      "published_at": "2025-10-30T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-biology-slowing-reversing-aging-dr-david-sinclair",
+      "youtube_url": "https://youtu.be/Ykvkg2Jz3X8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-10-30--essentials-biology-slowing-reversing-aging-dr-david-sinclair.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-10-23-essentials-science-of-gratitude-practice",
+      "title": "Essentials: The Science of Gratitude & How to Build a Gratitude Practice",
+      "published_at": "2025-10-23T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-science-of-gratitude-practice",
+      "youtube_url": "https://youtu.be/9gJLWk3W5GQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-10-23--essentials-science-of-gratitude-practice.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-10-16-essentials-brain-functions-interprets-the-world-dr-david-berson",
+      "title": "Essentials: How Your Brain Functions & Interprets the World | Dr. David Berson",
+      "published_at": "2025-10-16T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-brain-functions-interprets-the-world-dr-david-berson",
+      "youtube_url": "https://youtu.be/-zI0ZgKM0xA",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-10-16--essentials-brain-functions-interprets-the-world-dr-david-berson.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-10-09-essentials-time-perception-memory-focus",
+      "title": "Essentials: Time Perception, Memory & Focus",
+      "published_at": "2025-10-09T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-time-perception-memory-focus",
+      "youtube_url": "https://youtu.be/vXTK0Ac9i1Q",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-10-09--essentials-time-perception-memory-focus.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-10-02-essentials-human-romantic-partner-selection-keep-david-buss",
+      "title": "Essentials: How Humans Select & Keep Romantic Partners in the Short & Long Term | Dr. David Buss",
+      "published_at": "2025-10-02T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-human-romantic-partner-selection-keep-david-buss",
+      "youtube_url": "https://youtu.be/VqiPNN4Jblk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-10-02--essentials-human-romantic-partner-selection-keep-david-buss.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-09-25-essentials-nervous-system-immune-system",
+      "title": "Essentials: Using Your Nervous System to Enhance Your Immune System",
+      "published_at": "2025-09-25T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-nervous-system-immune-system",
+      "youtube_url": "https://youtu.be/pN1UL1M9sqc",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-09-25--essentials-nervous-system-immune-system.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-09-18-essentials-exercise-strength-gains-hormone-optimization-duncan-french",
+      "title": "Essentials: How to Exercise for Strength Gains & Hormone Optimization | Dr. Duncan French",
+      "published_at": "2025-09-18T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-exercise-strength-gains-hormone-optimization-duncan-french",
+      "youtube_url": "https://youtu.be/dy_iLCJggO0",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-09-18--essentials-exercise-strength-gains-hormone-optimization-duncan-french.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-09-11-essentials-food-supplements-brain-health-cognitive-performance",
+      "title": "Essentials: Food & Supplements for Brain Health & Cognitive Performance",
+      "published_at": "2025-09-11T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-food-supplements-brain-health-cognitive-performance",
+      "youtube_url": "https://youtu.be/cIla9axQRyM",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-09-11--essentials-food-supplements-brain-health-cognitive-performance.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-09-04-essentials-science-mindsets-health-performance-alia-crum",
+      "title": "Essentials: Science of Mindsets for Health & Performance | Dr. Alia Crum",
+      "published_at": "2025-09-04T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-science-mindsets-health-performance-alia-crum",
+      "youtube_url": "https://youtu.be/alVWRl_X_AA",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-09-04--essentials-science-mindsets-health-performance-alia-crum.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-08-28-essentials-effects-of-fasting-and-time-restricted-eating-on-fat-loss-and-health",
+      "title": "Essentials: Effects of Fasting & Time Restricted Eating on Fat Loss & Health",
+      "published_at": "2025-08-28T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-effects-of-fasting-and-time-restricted-eating-on-fat-loss-and-health",
+      "youtube_url": "https://youtu.be/D61jJJPIQeo",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-08-28--essentials-effects-of-fasting-and-time-restricted-eating-on-fat-loss-and-health.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-08-21-essentials-timing-light-for-better-sleep-energy-and-mood-dr-samer-hattar",
+      "title": "Essentials: Timing Light for Better Sleep, Energy & Mood | Dr. Samer Hattar",
+      "published_at": "2025-08-21T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-timing-light-for-better-sleep-energy-and-mood-dr-samer-hattar",
+      "youtube_url": "https://youtu.be/2XMb3MD6g6Q",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-08-21--essentials-timing-light-for-better-sleep-energy-and-mood-dr-samer-hattar.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-08-14-essentials-controlling-your-dopamine-for-motivation-focus-satisfaction",
+      "title": "Essentials: Controlling Your Dopamine for Motivation, Focus & Satisfaction",
+      "published_at": "2025-08-14T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-controlling-your-dopamine-for-motivation-focus-satisfaction",
+      "youtube_url": "https://youtu.be/XeN6eGO6FVQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-08-14--essentials-controlling-your-dopamine-for-motivation-focus-satisfaction.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-08-07-essentials-increase-strength-endurance-with-cooling-protocols-dr-craig-heller",
+      "title": "Essentials: Increase Strength & Endurance with Cooling Protocols | Dr. Craig Heller",
+      "published_at": "2025-08-07T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-increase-strength-endurance-with-cooling-protocols-dr-craig-heller",
+      "youtube_url": "https://youtu.be/aZklQpFa2kE",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-08-07--essentials-increase-strength-endurance-with-cooling-protocols-dr-craig-heller.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-07-31-essentials-adhd-how-anyone-can-improve-their-focus",
+      "title": "Essentials: ADHD & How Anyone Can Improve Their Focus",
+      "published_at": "2025-07-31T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-adhd-how-anyone-can-improve-their-focus",
+      "youtube_url": "https://youtu.be/LAwBdRR4wQk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-07-31--essentials-adhd-how-anyone-can-improve-their-focus.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-07-24-essentials-psychedelics-for-treating-mental-disorders-matthew-johnson",
+      "title": "Essentials: Psychedelics for Treating Mental Disorders | Dr. Matthew Johnson",
+      "published_at": "2025-07-24T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-psychedelics-for-treating-mental-disorders-matthew-johnson",
+      "youtube_url": "https://youtu.be/OvHbhzArbfE",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-07-24--essentials-psychedelics-for-treating-mental-disorders-matthew-johnson.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-07-17-essentials-healthy-eating-and-eating-disorders-anorexia-bulimia-binging",
+      "title": "Essentials: Healthy Eating & Eating Disorders - Anorexia, Bulimia, Binging",
+      "published_at": "2025-07-17T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-healthy-eating-and-eating-disorders-anorexia-bulimia-binging",
+      "youtube_url": "https://youtu.be/mJv1_esiJ8g",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-07-17--essentials-healthy-eating-and-eating-disorders-anorexia-bulimia-binging.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-07-10-essentials-science-of-stress-testosterone-aggression-motivation-robert-sapolsky",
+      "title": "Essentials: Science of Stress, Testosterone, Aggression & Motivation | Dr. Robert Sapolsky",
+      "published_at": "2025-07-10T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-science-of-stress-testosterone-aggression-motivation-robert-sapolsky",
+      "youtube_url": "https://youtu.be/WxtxzRdJFTI",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-07-10--essentials-science-of-stress-testosterone-aggression-motivation-robert-sapolsky.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-07-03-essentials-understanding-conquering-depression",
+      "title": "Essentials: Understanding & Conquering Depression",
+      "published_at": "2025-07-03T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-understanding-conquering-depression",
+      "youtube_url": "https://youtu.be/HWcphoKlbxY",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-07-03--essentials-understanding-conquering-depression.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-06-26-essentials-understanding-treating-addiction-dr-anna-lembke",
+      "title": "Essentials: Understanding & Treating Addiction | Dr. Anna Lembke",
+      "published_at": "2025-06-26T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-understanding-treating-addiction-dr-anna-lembke",
+      "youtube_url": "https://youtu.be/i4gvIeA3RcI",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-06-26--essentials-understanding-treating-addiction-dr-anna-lembke.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-06-19-essentials-how-to-control-your-sense-of-pain-pleasure",
+      "title": "Essentials: How to Control Your Sense of Pain & Pleasure",
+      "published_at": "2025-06-19T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-control-your-sense-of-pain-pleasure",
+      "youtube_url": "https://youtu.be/vm1GbSPx48g",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-06-19--essentials-how-to-control-your-sense-of-pain-pleasure.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-06-12-essentials-the-science-practice-of-perfecting-your-sleep",
+      "title": "Essentials: The Science & Practice of Perfecting Your Sleep",
+      "published_at": "2025-06-12T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-science-practice-of-perfecting-your-sleep",
+      "youtube_url": "https://youtu.be/JaRGJVrJBQ8",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-06-12--essentials-the-science-practice-of-perfecting-your-sleep.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-06-05-essentials-improving-health-with-stronger-brain-body-connection",
+      "title": "Essentials: Improving Health With Stronger Brain-Body Connection",
+      "published_at": "2025-06-05T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-improving-health-with-stronger-brain-body-connection",
+      "youtube_url": "https://youtu.be/2ZkJtIouKzE",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-06-05--essentials-improving-health-with-stronger-brain-body-connection.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-05-29-essentials-machines-creativity-love-dr-lex-fridman",
+      "title": "Essentials: Machines, Creativity & Love | Dr. Lex Fridman",
+      "published_at": "2025-05-29T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-machines-creativity-love-dr-lex-fridman",
+      "youtube_url": "https://youtu.be/SCzecagKBjY",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-05-29--essentials-machines-creativity-love-dr-lex-fridman.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-05-22-essentials-maximize-productivity-physical-mental-health-with-daily-tools",
+      "title": "Essentials: Maximize Productivity, Physical & Mental Health With Daily Tools",
+      "published_at": "2025-05-22T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-maximize-productivity-physical-mental-health-with-daily-tools",
+      "youtube_url": "https://youtu.be/Pmd6knanPKw",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-05-22--essentials-maximize-productivity-physical-mental-health-with-daily-tools.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-05-15-essentials-understanding-healing-the-mind-dr-karl-deisseroth",
+      "title": "Essentials: Understanding & Healing the Mind | Dr. Karl Deisseroth",
+      "published_at": "2025-05-15T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-understanding-healing-the-mind-dr-karl-deisseroth",
+      "youtube_url": "https://youtu.be/RSnol_TVrzQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-05-15--essentials-understanding-healing-the-mind-dr-karl-deisseroth.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-05-08-essentials-how-hearing-balance-enhance-focus-learning",
+      "title": "Essentials: How Hearing & Balance Enhance Focus & Learning",
+      "published_at": "2025-05-08T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-hearing-balance-enhance-focus-learning",
+      "youtube_url": "https://youtu.be/fSBgDq2ttCw",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-05-08--essentials-how-hearing-balance-enhance-focus-learning.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-05-01-essentials-how-smell-taste-pheromones-shape-behavior",
+      "title": "Essentials: How Smell, Taste & Pheromones Shape Behavior",
+      "published_at": "2025-05-01T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-smell-taste-pheromones-shape-behavior",
+      "youtube_url": "https://youtu.be/_eDg9yOvvrQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-05-01--essentials-how-smell-taste-pheromones-shape-behavior.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-04-24-essentials-protocols-to-improve-vision-eyesight",
+      "title": "Essentials: Protocols to Improve Vision & Eyesight",
+      "published_at": "2025-04-24T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-protocols-to-improve-vision-eyesight",
+      "youtube_url": "https://youtu.be/ssmwxKPFMFU",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-04-24--essentials-protocols-to-improve-vision-eyesight.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-04-17-essentials-how-to-build-endurance",
+      "title": "Essentials: How to Build Endurance",
+      "published_at": "2025-04-17T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-build-endurance",
+      "youtube_url": "https://youtu.be/7MEhDlw1e9k",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-04-17--essentials-how-to-build-endurance.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-04-10-essentials-build-muscle-size-increase-strength-improve-recovery",
+      "title": "Essentials: Build Muscle Size, Increase Strength & Improve Recovery",
+      "published_at": "2025-04-10T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-build-muscle-size-increase-strength-improve-recovery",
+      "youtube_url": "https://youtu.be/jgaoLdS82vw",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-04-10--essentials-build-muscle-size-increase-strength-improve-recovery.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-04-03-essentials-lose-fat-with-science-based-tools",
+      "title": "Essentials: Lose Fat With Science-Based Tools",
+      "published_at": "2025-04-03T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-lose-fat-with-science-based-tools",
+      "youtube_url": "https://youtu.be/f4cdu-QiKHo",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-04-03--essentials-lose-fat-with-science-based-tools.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-03-27-essentials-how-to-learn-skills-faster",
+      "title": "Essentials: How to Learn Skills Faster",
+      "published_at": "2025-03-27T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-skills-faster",
+      "youtube_url": "https://youtu.be/VnEy78RL2YY",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-03-27--essentials-how-to-learn-skills-faster.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-03-20-essentials-supercharge-exercise-performance-recovery-with-cooling",
+      "title": "Essentials: Supercharge Exercise Performance & Recovery with Cooling",
+      "published_at": "2025-03-20T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-supercharge-exercise-performance-recovery-with-cooling",
+      "youtube_url": "https://youtu.be/5--yogtN6oM",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-03-20--essentials-supercharge-exercise-performance-recovery-with-cooling.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-03-13-essentials-boost-your-energy-immune-system-with-cortisol-adrenaline",
+      "title": "Essentials: Boost Your Energy & Immune System with Cortisol & Adrenaline",
+      "published_at": "2025-03-13T08:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-boost-your-energy-immune-system-with-cortisol-adrenaline",
+      "youtube_url": "https://youtu.be/wFucddupQlk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-03-13--essentials-boost-your-energy-immune-system-with-cortisol-adrenaline.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-03-06-essentials-how-to-control-your-metabolism-by-thyroid-growth-hormone",
+      "title": "Essentials: How to Control Your Metabolism by Thyroid & Growth Hormone",
+      "published_at": "2025-03-06T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-control-your-metabolism-by-thyroid-growth-hormone",
+      "youtube_url": "https://youtu.be/Nmo4bxfFzM0",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-03-06--essentials-how-to-control-your-metabolism-by-thyroid-growth-hormone.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-02-27-essentials-how-to-control-hunger-eating-satiety",
+      "title": "Essentials: How to Control Hunger, Eating & Satiety",
+      "published_at": "2025-02-27T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-control-hunger-eating-satiety",
+      "youtube_url": "https://youtu.be/c9JmHOUp6VU",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-02-27--essentials-how-to-control-hunger-eating-satiety.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-02-20-essentials-how-to-optimize-testosterone-estrogen",
+      "title": "Essentials: How to Optimize Testosterone & Estrogen",
+      "published_at": "2025-02-20T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-optimize-testosterone-estrogen",
+      "youtube_url": "https://youtu.be/v4HRWgwjP_k",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-02-20--essentials-how-to-optimize-testosterone-estrogen.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-02-13-essentials-how-hormones-shape-sexual-development",
+      "title": "Essentials: How Hormones Shape Sexual Development",
+      "published_at": "2025-02-13T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-hormones-shape-sexual-development",
+      "youtube_url": "https://youtu.be/FCFQx3cA0Lg",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-02-13--essentials-how-hormones-shape-sexual-development.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-02-06-essentials-the-science-of-emotions-relationships",
+      "title": "Essentials: The Science of Emotions & Relationships",
+      "published_at": "2025-02-06T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-the-science-of-emotions-relationships",
+      "youtube_url": "https://youtu.be/qdk7XuBgSjw",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-02-06--essentials-the-science-of-emotions-relationships.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-01-30-essentials-how-to-increase-motivation-drive",
+      "title": "Essentials: How to Increase Motivation & Drive",
+      "published_at": "2025-01-30T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-increase-motivation-drive",
+      "youtube_url": "https://youtu.be/OLQRAMZi--c",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-01-30--essentials-how-to-increase-motivation-drive.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-01-23-essentials-how-foods-nutrients-control-our-moods",
+      "title": "Essentials: How Foods & Nutrients Control Our Moods",
+      "published_at": "2025-01-23T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-foods-nutrients-control-our-moods",
+      "youtube_url": "https://youtu.be/Q4qWzbP0q7I",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-01-23--essentials-how-foods-nutrients-control-our-moods.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-01-16-essentials-tools-for-managing-stress-anxiety",
+      "title": "Essentials: Tools for Managing Stress & Anxiety",
+      "published_at": "2025-01-16T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-tools-for-managing-stress-anxiety",
+      "youtube_url": "https://youtu.be/qUz93CyNIz0",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-01-16--essentials-tools-for-managing-stress-anxiety.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-01-09-essentials-control-pain-heal-faster-with-your-brain",
+      "title": "Essentials: Control Pain & Heal Faster With Your Brain",
+      "published_at": "2025-01-09T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-control-pain-heal-faster-with-your-brain",
+      "youtube_url": "https://youtu.be/SjPJn4QP0dk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-01-09--essentials-control-pain-heal-faster-with-your-brain.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2025-01-02-essentials-optimize-your-learning-creativity-with-science-based-tools",
+      "title": "Essentials: Optimize Your Learning & Creativity With Science-Based Tools",
+      "published_at": "2025-01-02T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-optimize-your-learning-creativity-with-science-based-tools",
+      "youtube_url": "https://youtu.be/D97TQuy946k",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2025-01-02--essentials-optimize-your-learning-creativity-with-science-based-tools.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-12-26-essentials-how-to-learn-faster-by-using-failures-movement-balance",
+      "title": "Essentials: How to Learn Faster by Using Failures, Movement & Balance",
+      "published_at": "2024-12-26T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-faster-by-using-failures-movement-balance",
+      "youtube_url": "https://youtu.be/jwChiek_aRY",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-12-26--essentials-how-to-learn-faster-by-using-failures-movement-balance.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-12-19-essentials-how-to-focus-to-change-your-brain",
+      "title": "Essentials: How to Focus to Change Your Brain",
+      "published_at": "2024-12-19T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-focus-to-change-your-brain",
+      "youtube_url": "https://youtu.be/4AwyVTHEU3s",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-12-19--essentials-how-to-focus-to-change-your-brain.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-12-12-essentials-understanding-and-using-dreams-to-learn-and-to-forget",
+      "title": "Essentials: Understand and Use Dreams to Learn and Forget",
+      "published_at": "2024-12-12T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-understanding-and-using-dreams-to-learn-and-to-forget",
+      "youtube_url": "https://youtu.be/hF32FvBH4gI",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-12-12--essentials-understanding-and-using-dreams-to-learn-and-to-forget.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-12-05-essentials-how-to-defeat-jet-lag-shift-work-sleeplessness",
+      "title": "Essentials: How to Defeat Jet Lag, Shift Work & Sleeplessness",
+      "published_at": "2024-12-05T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-to-defeat-jet-lag-shift-work-sleeplessness",
+      "youtube_url": "https://youtu.be/In9Bq4EJMZw",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-12-05--essentials-how-to-defeat-jet-lag-shift-work-sleeplessness.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-11-28-essentials-using-science-to-optimize-sleep-learning-metabolism",
+      "title": "Essentials: Using Science to Optimize Sleep, Learning & Metabolism",
+      "published_at": "2024-11-28T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-using-science-to-optimize-sleep-learning-metabolism",
+      "youtube_url": "https://youtu.be/q-H_A_dQUxQ",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-11-28--essentials-using-science-to-optimize-sleep-learning-metabolism.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-11-21-essentials-master-your-sleep-be-more-alert-when-awake",
+      "title": "Essentials: Master Your Sleep & Be More Alert When Awake",
+      "published_at": "2024-11-21T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-master-your-sleep-be-more-alert-when-awake",
+      "youtube_url": "https://youtu.be/lIo9FcrljDk",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-11-21--essentials-master-your-sleep-be-more-alert-when-awake.json",
+      "transcript_status": "fetched"
+    },
+    {
+      "source_id": "huberman-essentials-2024-11-14-essentials-how-your-nervous-system-works-changes",
+      "title": "Essentials: How Your Brain Works & Changes",
+      "published_at": "2024-11-14T09:00:00.000Z",
+      "episode_page_url": "https://www.hubermanlab.com/episode/essentials-how-your-nervous-system-works-changes",
+      "youtube_url": "https://youtu.be/HiyzzcuaAac",
+      "file": "/Users/nassimlecornet/Library/Mobile Documents/iCloud~md~obsidian/Documents/clawd/ingest/huberman-lab/essentials/episodes/2024-11-14--essentials-how-your-nervous-system-works-changes.json",
+      "transcript_status": "fetched"
+    }
+  ]
+}

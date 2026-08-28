@@ -1,0 +1,116 @@
+1
+00:00:00,060 --> 00:00:06,380
+master has presented Dobby with
+
+2
+00:00:01,860 --> 00:00:06,380
+Balenciaga Dobby is free
+
+3
+00:00:07,360 --> 00:00:11,460
+[Music]
+
+4
+00:00:09,660 --> 00:00:13,620
+the last two months or so these
+
+5
+00:00:11,460 --> 00:00:15,179
+generative AI videos of Harry Potter and
+
+6
+00:00:13,620 --> 00:00:16,560
+other characters have gone viral
+
+7
+00:00:15,179 --> 00:00:18,060
+bringing tens of millions of views
+
+8
+00:00:16,560 --> 00:00:20,039
+across YouTube and Tick Tock in short
+
+9
+00:00:18,060 --> 00:00:21,960
+these videos use AI to mix the Fashion
+
+10
+00:00:20,039 --> 00:00:24,000
+World with various film characters such
+
+11
+00:00:21,960 --> 00:00:25,800
+as Harry Potter Breaking Bad and Lord of
+
+12
+00:00:24,000 --> 00:00:27,779
+the Rings but what specifically is
+
+13
+00:00:25,800 --> 00:00:29,939
+generative AI doing to make Harry Potter
+
+14
+00:00:27,779 --> 00:00:31,560
+look like a Balenciaga model if we had
+
+15
+00:00:29,939 --> 00:00:33,420
+to capture the facial changes in these
+
+16
+00:00:31,560 --> 00:00:34,980
+videos with one phrase it would be
+
+17
+00:00:33,420 --> 00:00:37,260
+handsome Squidward the handsome
+
+18
+00:00:34,980 --> 00:00:38,940
+Squidward look boils down to a couple of
+
+19
+00:00:37,260 --> 00:00:42,239
+things where we have high cheekbones
+
+20
+00:00:38,940 --> 00:00:44,280
+facial angularity AKA robusticity and a
+
+21
+00:00:42,239 --> 00:00:45,899
+masculinized eye area firstly the AI
+
+22
+00:00:44,280 --> 00:00:47,520
+seems to be enhancing the size and
+
+23
+00:00:45,899 --> 00:00:49,500
+prominence of the cheekbones to an
+
+24
+00:00:47,520 --> 00:00:51,420
+almost uncanny extent which is kind of
+
+25
+00:00:49,500 --> 00:00:53,039
+what you see on most Balenciaga models
+
+26
+00:00:51,420 --> 00:00:55,440
+anyway most of the generated characters
+
+27
+00:00:53,039 --> 00:00:57,300
+end up with a buckle fat removal-esque
+
+28
+00:00:55,440 --> 00:00:59,420
+or a cool look with very hollowed out
+
+29
+00:00:57,300 --> 00:00:59,420
+shape
+

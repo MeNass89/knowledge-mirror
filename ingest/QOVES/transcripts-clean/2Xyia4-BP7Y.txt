@@ -1,0 +1,324 @@
+welcome back to instagram vs reality
+back by popular demand the segment on
+the channel where we call our bad
+photoshop morphs and show you why
+everything you see on instagram is
+pretty much fugazi while we explore the
+world of poorly done photoshops just
+remember to keep your hands inside the
+vehicles at all times and that these
+videos are intended to be informative
+and are not aimed to target or slander
+anyone's brand this week's submissions
+are from our slash instagram reality
+let's start this episode with the person
+who can probably just buy adobe itself
+no like literally the company this
+picture is from the blue origins rocket
+launch and we could probably only track
+this image back to a daily mail post so
+this one
+is probably not edited by the man
+himself jeff bezos or the blue origin
+social media handler rather probably by
+somebody who works at the daily mail
+this is an impressive edit because there
+are no apparent signs that point to the
+fact that this image was edited but as
+you look closely at this picture of
+william shatner you can see that this is
+exactly the same torso with william
+shatner's head pasted on top of it we
+can confirm this by looking at the
+creases and the folds of the uniform
+there are well they are exactly the same
+and line up quite perfectly in this
+picture we can give him the benefit of
+the doubt but the next picture that was
+posted on jeff bezos's own account
+you can't really say much else as you
+can figure out by taking a look on that
+hand that somewhere along the way this
+picture has been tampered with i have no
+clue about how you can mess up a whole
+hand and then miss it all together i
+have only ever seen this type of
+defamation or disappearance of the hands
+or the fingers in some of the kardashian
+edits so i guess they share the same
+photo editor and not curve studio now
+come to think of it jeff bezos shouldn't
+be anywhere near this type of content
+where we talk about how he badly
+photoshopped himself or someone he was
+with but alas here we are the world's
+richest man also makes photoshop
+mistakes now although maybe we shouldn't
+expect too much from someone who built a
+rocket for millions of dollars that
+looks like this so this goes to show
+that everything that you see on social
+media is questionable even by somebody
+you really wouldn't expect at all
+moving right along ladies and gentlemen
+this is the poster for how i met your
+father and yes i said father not mother
+obviously there weren't any high hopes
+for this series i don't even know this
+was a thing but they could have at least
+done a bit better with the poster as you
+can see the lighting for every single
+person in this poster
+it's very different for the guy on the
+left it's a front light for the girl to
+his right it's a lighting that's coming
+from her right side for the girl in the
+middle the light is again somehow going
+back to the front for the guy on the
+right the light is on the left hand side
+and the same is the case with the girl
+on the extreme right are you keeping up
+so all of these people were what's known
+as composited in meaning that they came
+from another photo and somehow combined
+together like a poorly done christmas
+photo the most apparent error is the
+missing shadow under the guy's hand and
+that's a pretty big giveaway we've
+covered this type of shadow era with
+ariana grande's pictures where
+everything was okay except for the
+shadow under her fingers bad luck ari
+now for the fix we won't be fixing the
+lighting on each and every one of them
+because it's not as noticeable as this
+missing shadow altogether so we're going
+to add the shadow by creating a curves
+adjustment layer and adding a little bit
+of color so that it matches the shadows
+on the object itself
+the next example we have another one of
+those low textureless edits where the
+retoucher doesn't understand that a huge
+amount of makeup doesn't hide or get rid
+of the skin texture altogether makeup is
+not photoshop please don't confuse the
+two as you can see from this example
+image the subject has a decent amount of
+makeup on but you can still see the
+texture the creases in the skin the
+pores and the small blemishes which is
+the absolute extent of what you can fix
+in photoshop nothing more you don't and
+you shouldn't get rid of the whole skin
+texture regardless of the fact of how
+much makeup the model has applied pro
+tip for the girlies out there if you're
+looking at photos of makeup advertising
+pay very close attention to the skin
+texture to show you what this face
+should have looked like we'll use the
+texture from the example image and
+adjust the levels and drop the opacity a
+little to match the lighter skin tone
+you can see that this image does look a
+lot better than the original now
+the next image is of an olympic athlete
+i felt like it was apt because we're in
+olympic season who is apparently a huge
+follower of she who shall not be named
+clearly this isn't exactly a
+traditionally retouched picture but one
+with an extreme filter on with the
+settings being dialed up to 11. in
+simple words these filters are trained
+to look for patterns like a set of eyes
+a nose a mouth a good example of this is
+the viola jones algorithm if you're
+interested google that but if you want
+to keep moving around too much it fails
+to recognize these landmarks on the face
+and your whole face starts to look like
+a van gogh painting that's pretty much
+what's happened here her chin blends
+into her neck and well her nose is very
+much non-existent the next one is a
+similar example with just a hint of a
+nose often there's no way to fix an
+image like this that's too far gone
+after it's been published usually as a
+jpeg but here we're going to use a skin
+texture trick where we fill a layer with
+50 gray add some noise to it and then
+apply an embossing layer to give it more
+depth and then mask out the unnecessary
+parts for the nodes we can add a faint
+shadow using a curves adjustment layer
+to suggest that there was once a nose
+there the fascinating and inexplicable
+thing is that even after such huge
+errors errors that can be pointed out by
+even a person who has no knowledge of
+how editing works he will still go ahead
+and post these pictures and i guess they
+think we won't notice
+for this next picture we have yet
+another liquify wonder where he has used
+the bloat tool in the liquify filter to
+gain some curvature in his hips and
+biceps here what he's done to his biceps
+can be forgiven because it pales in
+comparison to what he's done with his
+hips
+why
+to fix this we're going to apply the
+liquefied filter but a reverse of the
+bloat tool called the pucker tool to
+bring the region back in it does exactly
+as the name suggests and return it to
+its original form every time i see these
+pictures i wonder why but that's a
+question that i've stopped asking myself
+for some time now ever since i saw the
+kardashians photoshop courtney into
+their holiday photo for the next liquify
+masterpiece we're gonna be talking about
+we can't do much because there's just
+too much information lost and at this
+point it's an artwork but the excessive
+use of the liquify tool is a
+characteristic feature of the tool which
+results in blurring and distortion much
+like this what we call image artifacts
+this is why you are supposed to work in
+lots of different layers so that you can
+work non-destructively it's a very key
+feature of the photoshop toolset but
+this picture was edited on a phone which
+is the case for a lot of these pictures
+so it was either not an option or the
+editor was too lazy to do that work
+properly this is the difference between
+a quality and a well amateur edit that
+ends up looking like this the worst part
+is that the picture isn't really all of
+it there are a lot more pictures that
+are actually much worse than this and
+people applaud it and believe these
+proportions to be realistic which is
+exactly why we exist
+talking about proportions let's move on
+to this image here which is a bad edit
+all in all let's be honest the chair
+behind her is curved the drawers don't
+follow any sense of perspective or the
+laws of physics they're either going too
+high or too low and this image overall
+is a complete optical illusion now mind
+you this picture could easily be one of
+those where it looks like there's
+something off like it did in one of our
+previous videos but here there's just
+too much evidence to prove otherwise at
+first i was quite skeptical about this
+but then i saw this next picture where
+she has done the same thing again and
+that was very much enough proof for me
+to fix this we're going to use again our
+trusty liquify tool in the photoshop
+gallery to bring her thighs back in to
+remove that bump bring her hips back get
+her back to the point where she can
+breathe properly and look like a normal
+human
+don't believe everything you see on
+instagram learn how to tell what's real
+and what's not
+for our next picture it's not so much as
+about the proportions as it is about the
+composite now compositing if you're
+still not familiar is the process of
+getting subjects or elements from one
+image and
+basically interjecting them into another
+or super imposing them and trying to
+make it look believable although i
+wouldn't be surprised to know that she
+has altered her proportions as well in
+this photo in edits like this i people
+usually don't put much effort in taking
+care of three major things for creating
+a believable composite one is lighting
+two is colors and three is perspective
+the colors are a little bit too off here
+but they're not as noticeable as the
+lighting to analyze if the lighting in
+your composite is working out or not you
+need to use a black and white check
+layer as shown in our previous videos
+and she is way brighter than she is
+supposed to be so it just doesn't match
+the lighting and we're going to bring
+the brightness down by using a curves
+adjustment layer also we will be adding
+some contact shadows called ambient
+occlusion and the actual shadow casted
+bio on the ground causing the final
+result to look a lot more cohesive
+a lucky last example is of the person
+that i really didn't expect to be seen
+here she was miswilled in 1994 back when
+social media wasn't a thing and cosmetic
+surgeries weren't all the rage people
+still had procedures done back then but
+that mostly included rhinoplasties aka
+nose jobs and they weren't as prevalent
+nor routine as some of the procedures we
+see today so basically she won the title
+without cheat codes and it's a safe bet
+that if your crown miss world then you
+really don't need to perfect your looks
+any further because as you can see this
+is another one of those textureless face
+edits where the person ends up looking
+like a madame tussad wax model because
+every single detail on her face is
+blurred which reads a picture of any
+definition depth and honestly those
+sculptures look way better than this in
+contrast to this if you look at these
+pictures of hers you can clearly see the
+texture and the definition of her face
+and it looks just so much better not in
+spite of it but because of the textures
+in conclusion if the mist world herself
+feels like she has to get rid of any and
+all human characteristics to appear
+beautiful then i guess there's really no
+hope for any of us and the overuse of
+extreme blurring of the skin the
+abhorrent stretching and pulling of body
+proportions
+may just be justified at this point
+alright so that brings another episode
+to a close hopefully you've learned
+something about photoshop and some of
+the techniques we use in retouching
+images or trying to make faces look
+better worse trying to explain difficult
+facial aesthetics concepts these are
+kind of the skills you pick up along the
+way we've covered everything that we've
+touched on here in a previous video
+somewhere along in the series as always
+if you're enjoying the content then you
+can really support the channel by
+subscribing and click the notification
+bell to catch future episodes you can
+also catch us on instagram and tech talk
+where we have new content creators
+making platform specific content and the
+cube's website has a lot of content on
+facial aesthetics
+
+you

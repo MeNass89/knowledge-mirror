@@ -1,0 +1,4665 @@
+1
+00:00:00,399 --> 00:00:03,350
+
+this week on analyzing celebrity faces
+
+2
+00:00:03,350 --> 00:00:03,360
+this week on analyzing celebrity faces
+ 
+
+3
+00:00:03,360 --> 00:00:06,389
+this week on analyzing celebrity faces
+we take a closer look at johnny depp
+
+4
+00:00:06,389 --> 00:00:06,399
+we take a closer look at johnny depp
+ 
+
+5
+00:00:06,399 --> 00:00:09,030
+we take a closer look at johnny depp
+the talented actor rose to films in his
+
+6
+00:00:09,030 --> 00:00:09,040
+the talented actor rose to films in his
+ 
+
+7
+00:00:09,040 --> 00:00:09,910
+the talented actor rose to films in his
+earlier roles
+
+8
+00:00:09,910 --> 00:00:09,920
+earlier roles
+ 
+
+9
+00:00:09,920 --> 00:00:13,509
+earlier roles
+in 21 jump street so the 1987 version
+
+10
+00:00:13,509 --> 00:00:13,519
+in 21 jump street so the 1987 version
+ 
+
+11
+00:00:13,519 --> 00:00:16,230
+in 21 jump street so the 1987 version
+and more notably in edward scissorhands
+
+12
+00:00:16,230 --> 00:00:16,240
+and more notably in edward scissorhands
+ 
+
+13
+00:00:16,240 --> 00:00:17,430
+and more notably in edward scissorhands
+paris of the caribbean
+
+14
+00:00:17,430 --> 00:00:17,440
+paris of the caribbean
+ 
+
+15
+00:00:17,440 --> 00:00:20,150
+paris of the caribbean
+and sweeney todd just to name a few all
+
+16
+00:00:20,150 --> 00:00:20,160
+and sweeney todd just to name a few all
+ 
+
+17
+00:00:20,160 --> 00:00:22,310
+and sweeney todd just to name a few all
+of which have helped him stay relevant
+
+18
+00:00:22,310 --> 00:00:22,320
+of which have helped him stay relevant
+ 
+
+19
+00:00:22,320 --> 00:00:25,269
+of which have helped him stay relevant
+as a hollywood beauty icon what's
+
+20
+00:00:25,269 --> 00:00:25,279
+as a hollywood beauty icon what's
+ 
+
+21
+00:00:25,279 --> 00:00:26,710
+as a hollywood beauty icon what's
+interesting about johnny depp
+
+22
+00:00:26,710 --> 00:00:26,720
+interesting about johnny depp
+ 
+
+23
+00:00:26,720 --> 00:00:28,070
+interesting about johnny depp
+and the thing that gives him his
+
+24
+00:00:28,070 --> 00:00:28,080
+and the thing that gives him his
+ 
+
+25
+00:00:28,080 --> 00:00:30,150
+and the thing that gives him his
+worldwide appeal are his
+
+26
+00:00:30,150 --> 00:00:30,160
+worldwide appeal are his
+ 
+
+27
+00:00:30,160 --> 00:00:32,630
+worldwide appeal are his
+average proportions while johnny
+
+28
+00:00:32,630 --> 00:00:32,640
+average proportions while johnny
+ 
+
+29
+00:00:32,640 --> 00:00:34,470
+average proportions while johnny
+obviously doesn't look average
+
+30
+00:00:34,470 --> 00:00:34,480
+obviously doesn't look average
+ 
+
+31
+00:00:34,480 --> 00:00:36,950
+obviously doesn't look average
+his proportions and ratios are almost
+
+32
+00:00:36,950 --> 00:00:36,960
+his proportions and ratios are almost
+ 
+
+33
+00:00:36,960 --> 00:00:38,869
+his proportions and ratios are almost
+identical to the mean proportions
+
+34
+00:00:38,869 --> 00:00:38,879
+identical to the mean proportions
+ 
+
+35
+00:00:38,879 --> 00:00:40,790
+identical to the mean proportions
+when averaging measurements in a group
+
+36
+00:00:40,790 --> 00:00:40,800
+when averaging measurements in a group
+ 
+
+37
+00:00:40,800 --> 00:00:42,389
+when averaging measurements in a group
+of individuals
+
+38
+00:00:42,389 --> 00:00:42,399
+of individuals
+ 
+
+39
+00:00:42,399 --> 00:00:44,790
+of individuals
+the importance of averageness in a phase
+
+40
+00:00:44,790 --> 00:00:44,800
+the importance of averageness in a phase
+ 
+
+41
+00:00:44,800 --> 00:00:47,510
+the importance of averageness in a phase
+was found accidentally in the 1800s
+
+42
+00:00:47,510 --> 00:00:47,520
+was found accidentally in the 1800s
+ 
+
+43
+00:00:47,520 --> 00:00:49,910
+was found accidentally in the 1800s
+by sir francis gelton the english
+
+44
+00:00:49,910 --> 00:00:49,920
+by sir francis gelton the english
+ 
+
+45
+00:00:49,920 --> 00:00:50,869
+by sir francis gelton the english
+anthropologist
+
+46
+00:00:50,869 --> 00:00:50,879
+anthropologist
+ 
+
+47
+00:00:50,879 --> 00:00:53,350
+anthropologist
+tried to visualize a typical criminal
+
+48
+00:00:53,350 --> 00:00:53,360
+tried to visualize a typical criminal
+ 
+
+49
+00:00:53,360 --> 00:00:53,910
+tried to visualize a typical criminal
+face
+
+50
+00:00:53,910 --> 00:00:53,920
+face
+ 
+
+51
+00:00:53,920 --> 00:00:56,069
+face
+by creating a composite photo where he
+
+52
+00:00:56,069 --> 00:00:56,079
+by creating a composite photo where he
+ 
+
+53
+00:00:56,079 --> 00:00:57,830
+by creating a composite photo where he
+would overlay multiple images of
+
+54
+00:00:57,830 --> 00:00:57,840
+would overlay multiple images of
+ 
+
+55
+00:00:57,840 --> 00:00:58,869
+would overlay multiple images of
+prisoners
+
+56
+00:00:58,869 --> 00:00:58,879
+prisoners
+ 
+
+57
+00:00:58,879 --> 00:01:01,029
+prisoners
+surprisingly when showing this composite
+
+58
+00:01:01,029 --> 00:01:01,039
+surprisingly when showing this composite
+ 
+
+59
+00:01:01,039 --> 00:01:02,069
+surprisingly when showing this composite
+to his colleagues
+
+60
+00:01:02,069 --> 00:01:02,079
+to his colleagues
+ 
+
+61
+00:01:02,079 --> 00:01:03,670
+to his colleagues
+they unanimously agreed that the
+
+62
+00:01:03,670 --> 00:01:03,680
+they unanimously agreed that the
+ 
+
+63
+00:01:03,680 --> 00:01:05,990
+they unanimously agreed that the
+composite was more attractive than any
+
+64
+00:01:05,990 --> 00:01:06,000
+composite was more attractive than any
+ 
+
+65
+00:01:06,000 --> 00:01:07,590
+composite was more attractive than any
+of the constituent faces
+
+66
+00:01:07,590 --> 00:01:07,600
+of the constituent faces
+ 
+
+67
+00:01:07,600 --> 00:01:10,390
+of the constituent faces
+from which it diverged from this finding
+
+68
+00:01:10,390 --> 00:01:10,400
+from which it diverged from this finding
+ 
+
+69
+00:01:10,400 --> 00:01:12,390
+from which it diverged from this finding
+later developed into the averageness
+
+70
+00:01:12,390 --> 00:01:12,400
+later developed into the averageness
+ 
+
+71
+00:01:12,400 --> 00:01:13,670
+later developed into the averageness
+hypothesis
+
+72
+00:01:13,670 --> 00:01:13,680
+hypothesis
+ 
+
+73
+00:01:13,680 --> 00:01:16,149
+hypothesis
+where composite faces of a population
+
+74
+00:01:16,149 --> 00:01:16,159
+where composite faces of a population
+ 
+
+75
+00:01:16,159 --> 00:01:17,990
+where composite faces of a population
+are often more attractive
+
+76
+00:01:17,990 --> 00:01:18,000
+are often more attractive
+ 
+
+77
+00:01:18,000 --> 00:01:20,310
+are often more attractive
+than any of the individual faces from
+
+78
+00:01:20,310 --> 00:01:20,320
+than any of the individual faces from
+ 
+
+79
+00:01:20,320 --> 00:01:22,550
+than any of the individual faces from
+within that population itself
+
+80
+00:01:22,550 --> 00:01:22,560
+within that population itself
+ 
+
+81
+00:01:22,560 --> 00:01:24,550
+within that population itself
+another experiment tested this theory to
+
+82
+00:01:24,550 --> 00:01:24,560
+another experiment tested this theory to
+ 
+
+83
+00:01:24,560 --> 00:01:26,630
+another experiment tested this theory to
+confirm it and as it turns out
+
+84
+00:01:26,630 --> 00:01:26,640
+confirm it and as it turns out
+ 
+
+85
+00:01:26,640 --> 00:01:29,190
+confirm it and as it turns out
+it still holds true today this
+
+86
+00:01:29,190 --> 00:01:29,200
+it still holds true today this
+ 
+
+87
+00:01:29,200 --> 00:01:30,870
+it still holds true today this
+particular experiment manipulated
+
+88
+00:01:30,870 --> 00:01:30,880
+particular experiment manipulated
+ 
+
+89
+00:01:30,880 --> 00:01:31,590
+particular experiment manipulated
+symmetry
+
+90
+00:01:31,590 --> 00:01:31,600
+symmetry
+ 
+
+91
+00:01:31,600 --> 00:01:34,310
+symmetry
+averageness and dimorphism of a face and
+
+92
+00:01:34,310 --> 00:01:34,320
+averageness and dimorphism of a face and
+ 
+
+93
+00:01:34,320 --> 00:01:36,630
+averageness and dimorphism of a face and
+conducted a two alternative force choice
+
+94
+00:01:36,630 --> 00:01:36,640
+conducted a two alternative force choice
+ 
+
+95
+00:01:36,640 --> 00:01:37,590
+conducted a two alternative force choice
+simulation
+
+96
+00:01:37,590 --> 00:01:37,600
+simulation
+ 
+
+97
+00:01:37,600 --> 00:01:39,270
+simulation
+where participants had to choose between
+
+98
+00:01:39,270 --> 00:01:39,280
+where participants had to choose between
+ 
+
+99
+00:01:39,280 --> 00:01:41,749
+where participants had to choose between
+the original or edited picture
+
+100
+00:01:41,749 --> 00:01:41,759
+the original or edited picture
+ 
+
+101
+00:01:41,759 --> 00:01:44,149
+the original or edited picture
+as predicted both the average and more
+
+102
+00:01:44,149 --> 00:01:44,159
+as predicted both the average and more
+ 
+
+103
+00:01:44,159 --> 00:01:45,350
+as predicted both the average and more
+symmetrical faces
+
+104
+00:01:45,350 --> 00:01:45,360
+symmetrical faces
+ 
+
+105
+00:01:45,360 --> 00:01:48,149
+symmetrical faces
+were preferred over the original however
+
+106
+00:01:48,149 --> 00:01:48,159
+were preferred over the original however
+ 
+
+107
+00:01:48,159 --> 00:01:49,350
+were preferred over the original however
+averaging the faces
+
+108
+00:01:49,350 --> 00:01:49,360
+averaging the faces
+ 
+
+109
+00:01:49,360 --> 00:01:51,109
+averaging the faces
+had the greatest effect on
+
+110
+00:01:51,109 --> 00:01:51,119
+had the greatest effect on
+ 
+
+111
+00:01:51,119 --> 00:01:53,990
+had the greatest effect on
+attractiveness more so than symmetry it
+
+112
+00:01:53,990 --> 00:01:54,000
+attractiveness more so than symmetry it
+ 
+
+113
+00:01:54,000 --> 00:01:55,590
+attractiveness more so than symmetry it
+was discussed that this effect was
+
+114
+00:01:55,590 --> 00:01:55,600
+was discussed that this effect was
+ 
+
+115
+00:01:55,600 --> 00:01:57,830
+was discussed that this effect was
+due to the average face resembling
+
+116
+00:01:57,830 --> 00:01:57,840
+due to the average face resembling
+ 
+
+117
+00:01:57,840 --> 00:02:00,389
+due to the average face resembling
+mental representations of what we expect
+
+118
+00:02:00,389 --> 00:02:00,399
+mental representations of what we expect
+ 
+
+119
+00:02:00,399 --> 00:02:02,870
+mental representations of what we expect
+a typical phase to look like in a
+
+120
+00:02:02,870 --> 00:02:02,880
+a typical phase to look like in a
+ 
+
+121
+00:02:02,880 --> 00:02:03,910
+a typical phase to look like in a
+further study
+
+122
+00:02:03,910 --> 00:02:03,920
+further study
+ 
+
+123
+00:02:03,920 --> 00:02:05,590
+further study
+faces that matched with these
+
+124
+00:02:05,590 --> 00:02:05,600
+faces that matched with these
+ 
+
+125
+00:02:05,600 --> 00:02:07,510
+faces that matched with these
+cephalometric averages
+
+126
+00:02:07,510 --> 00:02:07,520
+cephalometric averages
+ 
+
+127
+00:02:07,520 --> 00:02:10,150
+cephalometric averages
+actually had better gene diversity which
+
+128
+00:02:10,150 --> 00:02:10,160
+actually had better gene diversity which
+ 
+
+129
+00:02:10,160 --> 00:02:11,430
+actually had better gene diversity which
+is correlated to
+
+130
+00:02:11,430 --> 00:02:11,440
+is correlated to
+ 
+
+131
+00:02:11,440 --> 00:02:14,309
+is correlated to
+better immune function while this may
+
+132
+00:02:14,309 --> 00:02:14,319
+better immune function while this may
+ 
+
+133
+00:02:14,319 --> 00:02:15,589
+better immune function while this may
+seem straightforward now
+
+134
+00:02:15,589 --> 00:02:15,599
+seem straightforward now
+ 
+
+135
+00:02:15,599 --> 00:02:17,830
+seem straightforward now
+it's a big part of the depth appeal and
+
+136
+00:02:17,830 --> 00:02:17,840
+it's a big part of the depth appeal and
+ 
+
+137
+00:02:17,840 --> 00:02:18,790
+it's a big part of the depth appeal and
+will help explain
+
+138
+00:02:18,790 --> 00:02:18,800
+will help explain
+ 
+
+139
+00:02:18,800 --> 00:02:22,550
+will help explain
+some of the coming parts unsurprisingly
+
+140
+00:02:22,550 --> 00:02:22,560
+some of the coming parts unsurprisingly
+ 
+
+141
+00:02:22,560 --> 00:02:24,630
+some of the coming parts unsurprisingly
+johnny looked best in the early 90s when
+
+142
+00:02:24,630 --> 00:02:24,640
+johnny looked best in the early 90s when
+ 
+
+143
+00:02:24,640 --> 00:02:26,070
+johnny looked best in the early 90s when
+he was much younger
+
+144
+00:02:26,070 --> 00:02:26,080
+he was much younger
+ 
+
+145
+00:02:26,080 --> 00:02:28,070
+he was much younger
+his facial proportions and masculine
+
+146
+00:02:28,070 --> 00:02:28,080
+his facial proportions and masculine
+ 
+
+147
+00:02:28,080 --> 00:02:30,710
+his facial proportions and masculine
+features were best appreciated at a time
+
+148
+00:02:30,710 --> 00:02:30,720
+features were best appreciated at a time
+ 
+
+149
+00:02:30,720 --> 00:02:33,270
+features were best appreciated at a time
+where his face was much leaner splitting
+
+150
+00:02:33,270 --> 00:02:33,280
+where his face was much leaner splitting
+ 
+
+151
+00:02:33,280 --> 00:02:34,470
+where his face was much leaner splitting
+the face into thirds
+
+152
+00:02:34,470 --> 00:02:34,480
+the face into thirds
+ 
+
+153
+00:02:34,480 --> 00:02:36,550
+the face into thirds
+we see that the lengths are proportional
+
+154
+00:02:36,550 --> 00:02:36,560
+we see that the lengths are proportional
+ 
+
+155
+00:02:36,560 --> 00:02:38,229
+we see that the lengths are proportional
+and his lengths are ideal
+
+156
+00:02:38,229 --> 00:02:38,239
+and his lengths are ideal
+ 
+
+157
+00:02:38,239 --> 00:02:40,550
+and his lengths are ideal
+when compared to modern anthropometric
+
+158
+00:02:40,550 --> 00:02:40,560
+when compared to modern anthropometric
+ 
+
+159
+00:02:40,560 --> 00:02:41,350
+when compared to modern anthropometric
+measurements
+
+160
+00:02:41,350 --> 00:02:41,360
+measurements
+ 
+
+161
+00:02:41,360 --> 00:02:43,830
+measurements
+his lower third is proportionally ideal
+
+162
+00:02:43,830 --> 00:02:43,840
+his lower third is proportionally ideal
+ 
+
+163
+00:02:43,840 --> 00:02:45,670
+his lower third is proportionally ideal
+being slightly larger than the upper and
+
+164
+00:02:45,670 --> 00:02:45,680
+being slightly larger than the upper and
+ 
+
+165
+00:02:45,680 --> 00:02:46,550
+being slightly larger than the upper and
+middle thirds
+
+166
+00:02:46,550 --> 00:02:46,560
+middle thirds
+ 
+
+167
+00:02:46,560 --> 00:02:48,470
+middle thirds
+which are balanced this is to be
+
+168
+00:02:48,470 --> 00:02:48,480
+which are balanced this is to be
+ 
+
+169
+00:02:48,480 --> 00:02:51,110
+which are balanced this is to be
+expected on square faced men like him
+
+170
+00:02:51,110 --> 00:02:51,120
+expected on square faced men like him
+ 
+
+171
+00:02:51,120 --> 00:02:53,509
+expected on square faced men like him
+because they have stronger jaws a
+
+172
+00:02:53,509 --> 00:02:53,519
+because they have stronger jaws a
+ 
+
+173
+00:02:53,519 --> 00:02:54,470
+because they have stronger jaws a
+slightly longer
+
+174
+00:02:54,470 --> 00:02:54,480
+slightly longer
+ 
+
+175
+00:02:54,480 --> 00:02:56,710
+slightly longer
+lower third with the appropriately sized
+
+176
+00:02:56,710 --> 00:02:56,720
+lower third with the appropriately sized
+ 
+
+177
+00:02:56,720 --> 00:02:57,670
+lower third with the appropriately sized
+jaw angle
+
+178
+00:02:57,670 --> 00:02:57,680
+jaw angle
+ 
+
+179
+00:02:57,680 --> 00:02:59,910
+jaw angle
+does have the effect of creating a very
+
+180
+00:02:59,910 --> 00:02:59,920
+does have the effect of creating a very
+ 
+
+181
+00:02:59,920 --> 00:03:00,869
+does have the effect of creating a very
+wide chin
+
+182
+00:03:00,869 --> 00:03:00,879
+wide chin
+ 
+
+183
+00:03:00,879 --> 00:03:03,830
+wide chin
+which is a dimorphic masculine trait
+
+184
+00:03:03,830 --> 00:03:03,840
+which is a dimorphic masculine trait
+ 
+
+185
+00:03:03,840 --> 00:03:05,350
+which is a dimorphic masculine trait
+when a face has increased
+
+186
+00:03:05,350 --> 00:03:05,360
+when a face has increased
+ 
+
+187
+00:03:05,360 --> 00:03:07,430
+when a face has increased
+lower third size it's very important
+
+188
+00:03:07,430 --> 00:03:07,440
+lower third size it's very important
+ 
+
+189
+00:03:07,440 --> 00:03:09,350
+lower third size it's very important
+that it's in proportion
+
+190
+00:03:09,350 --> 00:03:09,360
+that it's in proportion
+ 
+
+191
+00:03:09,360 --> 00:03:11,910
+that it's in proportion
+his upper lip is one-third of his lower
+
+192
+00:03:11,910 --> 00:03:11,920
+his upper lip is one-third of his lower
+ 
+
+193
+00:03:11,920 --> 00:03:13,270
+his upper lip is one-third of his lower
+anterior facial height
+
+194
+00:03:13,270 --> 00:03:13,280
+anterior facial height
+ 
+
+195
+00:03:13,280 --> 00:03:15,350
+anterior facial height
+while his lower lip and chin makes up
+
+196
+00:03:15,350 --> 00:03:15,360
+while his lower lip and chin makes up
+ 
+
+197
+00:03:15,360 --> 00:03:16,390
+while his lower lip and chin makes up
+two-thirds
+
+198
+00:03:16,390 --> 00:03:16,400
+two-thirds
+ 
+
+199
+00:03:16,400 --> 00:03:18,550
+two-thirds
+leonardo da vinci first noticed this in
+
+200
+00:03:18,550 --> 00:03:18,560
+leonardo da vinci first noticed this in
+ 
+
+201
+00:03:18,560 --> 00:03:19,589
+leonardo da vinci first noticed this in
+his artworks
+
+202
+00:03:19,589 --> 00:03:19,599
+his artworks
+ 
+
+203
+00:03:19,599 --> 00:03:21,990
+his artworks
+where he proposed that the one-third to
+
+204
+00:03:21,990 --> 00:03:22,000
+where he proposed that the one-third to
+ 
+
+205
+00:03:22,000 --> 00:03:23,030
+where he proposed that the one-third to
+two-third ratio
+
+206
+00:03:23,030 --> 00:03:23,040
+two-third ratio
+ 
+
+207
+00:03:23,040 --> 00:03:24,630
+two-third ratio
+is ideal for the lower third
+
+208
+00:03:24,630 --> 00:03:24,640
+is ideal for the lower third
+ 
+
+209
+00:03:24,640 --> 00:03:27,190
+is ideal for the lower third
+subdivisions furthermore if you take the
+
+210
+00:03:27,190 --> 00:03:27,200
+subdivisions furthermore if you take the
+ 
+
+211
+00:03:27,200 --> 00:03:28,789
+subdivisions furthermore if you take the
+length of these subdivisions
+
+212
+00:03:28,789 --> 00:03:28,799
+length of these subdivisions
+ 
+
+213
+00:03:28,799 --> 00:03:31,270
+length of these subdivisions
+the upper lip lower lip and chin come to
+
+214
+00:03:31,270 --> 00:03:31,280
+the upper lip lower lip and chin come to
+ 
+
+215
+00:03:31,280 --> 00:03:32,550
+the upper lip lower lip and chin come to
+31 27
+
+216
+00:03:32,550 --> 00:03:32,560
+31 27
+ 
+
+217
+00:03:32,560 --> 00:03:35,190
+31 27
+and 41 percent respectively this is
+
+218
+00:03:35,190 --> 00:03:35,200
+and 41 percent respectively this is
+ 
+
+219
+00:03:35,200 --> 00:03:37,350
+and 41 percent respectively this is
+almost exactly the proposed ideals
+
+220
+00:03:37,350 --> 00:03:37,360
+almost exactly the proposed ideals
+ 
+
+221
+00:03:37,360 --> 00:03:39,589
+almost exactly the proposed ideals
+found by farkas attal in his later
+
+222
+00:03:39,589 --> 00:03:39,599
+found by farkas attal in his later
+ 
+
+223
+00:03:39,599 --> 00:03:41,509
+found by farkas attal in his later
+cephalometric studies
+
+224
+00:03:41,509 --> 00:03:41,519
+cephalometric studies
+ 
+
+225
+00:03:41,519 --> 00:03:43,750
+cephalometric studies
+considering his face as a whole he has a
+
+226
+00:03:43,750 --> 00:03:43,760
+considering his face as a whole he has a
+ 
+
+227
+00:03:43,760 --> 00:03:44,630
+considering his face as a whole he has a
+very aesthetic
+
+228
+00:03:44,630 --> 00:03:44,640
+very aesthetic
+ 
+
+229
+00:03:44,640 --> 00:03:47,350
+very aesthetic
+masculine tapered jaw again this is
+
+230
+00:03:47,350 --> 00:03:47,360
+masculine tapered jaw again this is
+ 
+
+231
+00:03:47,360 --> 00:03:49,270
+masculine tapered jaw again this is
+extremely common for the hollywood look
+
+232
+00:03:49,270 --> 00:03:49,280
+extremely common for the hollywood look
+ 
+
+233
+00:03:49,280 --> 00:03:51,830
+extremely common for the hollywood look
+and happens as a result of two things
+
+234
+00:03:51,830 --> 00:03:51,840
+and happens as a result of two things
+ 
+
+235
+00:03:51,840 --> 00:03:52,470
+and happens as a result of two things
+one a
+
+236
+00:03:52,470 --> 00:03:52,480
+one a
+ 
+
+237
+00:03:52,480 --> 00:03:54,710
+one a
+wide bizagomatic width so the distance
+
+238
+00:03:54,710 --> 00:03:54,720
+wide bizagomatic width so the distance
+ 
+
+239
+00:03:54,720 --> 00:03:55,830
+wide bizagomatic width so the distance
+horizontally from
+
+240
+00:03:55,830 --> 00:03:55,840
+horizontally from
+ 
+
+241
+00:03:55,840 --> 00:03:58,949
+horizontally from
+cheekbone cheekbone and two a wide
+
+242
+00:03:58,949 --> 00:03:58,959
+cheekbone cheekbone and two a wide
+ 
+
+243
+00:03:58,959 --> 00:04:00,070
+cheekbone cheekbone and two a wide
+bygonia width
+
+244
+00:04:00,070 --> 00:04:00,080
+bygonia width
+ 
+
+245
+00:04:00,080 --> 00:04:01,910
+bygonia width
+so the distance between the two most
+
+246
+00:04:01,910 --> 00:04:01,920
+so the distance between the two most
+ 
+
+247
+00:04:01,920 --> 00:04:04,309
+so the distance between the two most
+outwardly lateral parts of the jaw
+
+248
+00:04:04,309 --> 00:04:04,319
+outwardly lateral parts of the jaw
+ 
+
+249
+00:04:04,319 --> 00:04:06,949
+outwardly lateral parts of the jaw
+this combination with low body fat which
+
+250
+00:04:06,949 --> 00:04:06,959
+this combination with low body fat which
+ 
+
+251
+00:04:06,959 --> 00:04:08,070
+this combination with low body fat which
+is essential for
+
+252
+00:04:08,070 --> 00:04:08,080
+is essential for
+ 
+
+253
+00:04:08,080 --> 00:04:10,869
+is essential for
+maximum aesthetic appeal and virility
+
+254
+00:04:10,869 --> 00:04:10,879
+maximum aesthetic appeal and virility
+ 
+
+255
+00:04:10,879 --> 00:04:12,070
+maximum aesthetic appeal and virility
+creates a wide
+
+256
+00:04:12,070 --> 00:04:12,080
+creates a wide
+ 
+
+257
+00:04:12,080 --> 00:04:14,789
+creates a wide
+masculine jaw shape with a nice taper or
+
+258
+00:04:14,789 --> 00:04:14,799
+masculine jaw shape with a nice taper or
+ 
+
+259
+00:04:14,799 --> 00:04:15,830
+masculine jaw shape with a nice taper or
+more accurately
+
+260
+00:04:15,830 --> 00:04:15,840
+more accurately
+ 
+
+261
+00:04:15,840 --> 00:04:18,870
+more accurately
+an inclined og curve measuring johnny
+
+262
+00:04:18,870 --> 00:04:18,880
+an inclined og curve measuring johnny
+ 
+
+263
+00:04:18,880 --> 00:04:19,590
+an inclined og curve measuring johnny
+depp's face
+
+264
+00:04:19,590 --> 00:04:19,600
+depp's face
+ 
+
+265
+00:04:19,600 --> 00:04:21,749
+depp's face
+and comparing his bizagomatic to
+
+266
+00:04:21,749 --> 00:04:21,759
+and comparing his bizagomatic to
+ 
+
+267
+00:04:21,759 --> 00:04:22,790
+and comparing his bizagomatic to
+bigonial
+
+268
+00:04:22,790 --> 00:04:22,800
+bigonial
+ 
+
+269
+00:04:22,800 --> 00:04:25,990
+bigonial
+we see the ratio comes to be about 90
+
+270
+00:04:25,990 --> 00:04:26,000
+we see the ratio comes to be about 90
+ 
+
+271
+00:04:26,000 --> 00:04:29,189
+we see the ratio comes to be about 90
+since the average male has a ratio of 70
+
+272
+00:04:29,189 --> 00:04:29,199
+since the average male has a ratio of 70
+ 
+
+273
+00:04:29,199 --> 00:04:31,270
+since the average male has a ratio of 70
+it's very clear to see why his face is
+
+274
+00:04:31,270 --> 00:04:31,280
+it's very clear to see why his face is
+ 
+
+275
+00:04:31,280 --> 00:04:32,870
+it's very clear to see why his face is
+so much more masculine
+
+276
+00:04:32,870 --> 00:04:32,880
+so much more masculine
+ 
+
+277
+00:04:32,880 --> 00:04:35,590
+so much more masculine
+his ratio of 90 is again considered the
+
+278
+00:04:35,590 --> 00:04:35,600
+his ratio of 90 is again considered the
+ 
+
+279
+00:04:35,600 --> 00:04:36,950
+his ratio of 90 is again considered the
+ideal for aesthetics
+
+280
+00:04:36,950 --> 00:04:36,960
+ideal for aesthetics
+ 
+
+281
+00:04:36,960 --> 00:04:38,870
+ideal for aesthetics
+which was discussed in detail in our
+
+282
+00:04:38,870 --> 00:04:38,880
+which was discussed in detail in our
+ 
+
+283
+00:04:38,880 --> 00:04:41,350
+which was discussed in detail in our
+video on the ideal jaw
+
+284
+00:04:41,350 --> 00:04:41,360
+video on the ideal jaw
+ 
+
+285
+00:04:41,360 --> 00:04:43,670
+video on the ideal jaw
+johnny's wide cheekbones also give him a
+
+286
+00:04:43,670 --> 00:04:43,680
+johnny's wide cheekbones also give him a
+ 
+
+287
+00:04:43,680 --> 00:04:44,469
+johnny's wide cheekbones also give him a
+very wide
+
+288
+00:04:44,469 --> 00:04:44,479
+very wide
+ 
+
+289
+00:04:44,479 --> 00:04:48,310
+very wide
+facial width to height ratio of 1.96
+
+290
+00:04:48,310 --> 00:04:48,320
+facial width to height ratio of 1.96
+ 
+
+291
+00:04:48,320 --> 00:04:50,550
+facial width to height ratio of 1.96
+as discussed in the previous video
+
+292
+00:04:50,550 --> 00:04:50,560
+as discussed in the previous video
+ 
+
+293
+00:04:50,560 --> 00:04:51,590
+as discussed in the previous video
+facial weight to height
+
+294
+00:04:51,590 --> 00:04:51,600
+facial weight to height
+ 
+
+295
+00:04:51,600 --> 00:04:54,070
+facial weight to height
+is the ratio of face width to face
+
+296
+00:04:54,070 --> 00:04:54,080
+is the ratio of face width to face
+ 
+
+297
+00:04:54,080 --> 00:04:54,710
+is the ratio of face width to face
+height
+
+298
+00:04:54,710 --> 00:04:54,720
+height
+ 
+
+299
+00:04:54,720 --> 00:04:57,590
+height
+pretty obvious this ratio is dimorphic
+
+300
+00:04:57,590 --> 00:04:57,600
+pretty obvious this ratio is dimorphic
+ 
+
+301
+00:04:57,600 --> 00:04:57,990
+pretty obvious this ratio is dimorphic
+being
+
+302
+00:04:57,990 --> 00:04:58,000
+being
+ 
+
+303
+00:04:58,000 --> 00:05:00,070
+being
+higher in men and studies have shown
+
+304
+00:05:00,070 --> 00:05:00,080
+higher in men and studies have shown
+ 
+
+305
+00:05:00,080 --> 00:05:02,629
+higher in men and studies have shown
+that higher ratios make people seem more
+
+306
+00:05:02,629 --> 00:05:02,639
+that higher ratios make people seem more
+ 
+
+307
+00:05:02,639 --> 00:05:05,189
+that higher ratios make people seem more
+dominant and aggressive especially based
+
+308
+00:05:05,189 --> 00:05:05,199
+dominant and aggressive especially based
+ 
+
+309
+00:05:05,199 --> 00:05:07,110
+dominant and aggressive especially based
+on initial perceptions
+
+310
+00:05:07,110 --> 00:05:07,120
+on initial perceptions
+ 
+
+311
+00:05:07,120 --> 00:05:09,189
+on initial perceptions
+we also note that johnny depp has a
+
+312
+00:05:09,189 --> 00:05:09,199
+we also note that johnny depp has a
+ 
+
+313
+00:05:09,199 --> 00:05:10,310
+we also note that johnny depp has a
+harmonious face
+
+314
+00:05:10,310 --> 00:05:10,320
+harmonious face
+ 
+
+315
+00:05:10,320 --> 00:05:12,870
+harmonious face
+which is due to his compact midface
+
+316
+00:05:12,870 --> 00:05:12,880
+which is due to his compact midface
+ 
+
+317
+00:05:12,880 --> 00:05:14,629
+which is due to his compact midface
+taking his midface ratio
+
+318
+00:05:14,629 --> 00:05:14,639
+taking his midface ratio
+ 
+
+319
+00:05:14,639 --> 00:05:16,629
+taking his midface ratio
+so the distance from the midpoint of the
+
+320
+00:05:16,629 --> 00:05:16,639
+so the distance from the midpoint of the
+ 
+
+321
+00:05:16,639 --> 00:05:18,629
+so the distance from the midpoint of the
+pupils to the top of the lip
+
+322
+00:05:18,629 --> 00:05:18,639
+pupils to the top of the lip
+ 
+
+323
+00:05:18,639 --> 00:05:21,670
+pupils to the top of the lip
+we see that it is exactly one that shows
+
+324
+00:05:21,670 --> 00:05:21,680
+we see that it is exactly one that shows
+ 
+
+325
+00:05:21,680 --> 00:05:22,710
+we see that it is exactly one that shows
+that his midface
+
+326
+00:05:22,710 --> 00:05:22,720
+that his midface
+ 
+
+327
+00:05:22,720 --> 00:05:25,110
+that his midface
+is technically a square and everything
+
+328
+00:05:25,110 --> 00:05:25,120
+is technically a square and everything
+ 
+
+329
+00:05:25,120 --> 00:05:27,749
+is technically a square and everything
+is placed quite evenly and harmoniously
+
+330
+00:05:27,749 --> 00:05:27,759
+is placed quite evenly and harmoniously
+ 
+
+331
+00:05:27,759 --> 00:05:30,310
+is placed quite evenly and harmoniously
+vertically shorter wider faces are
+
+332
+00:05:30,310 --> 00:05:30,320
+vertically shorter wider faces are
+ 
+
+333
+00:05:30,320 --> 00:05:30,790
+vertically shorter wider faces are
+almost
+
+334
+00:05:30,790 --> 00:05:30,800
+almost
+ 
+
+335
+00:05:30,800 --> 00:05:32,870
+almost
+always more attractive on men and his
+
+336
+00:05:32,870 --> 00:05:32,880
+always more attractive on men and his
+ 
+
+337
+00:05:32,880 --> 00:05:35,029
+always more attractive on men and his
+mix of feminine softness from the eye
+
+338
+00:05:35,029 --> 00:05:35,039
+mix of feminine softness from the eye
+ 
+
+339
+00:05:35,039 --> 00:05:35,670
+mix of feminine softness from the eye
+region
+
+340
+00:05:35,670 --> 00:05:35,680
+region
+ 
+
+341
+00:05:35,680 --> 00:05:37,510
+region
+only helps give him the best of both
+
+342
+00:05:37,510 --> 00:05:37,520
+only helps give him the best of both
+ 
+
+343
+00:05:37,520 --> 00:05:38,870
+only helps give him the best of both
+worlds
+
+344
+00:05:38,870 --> 00:05:38,880
+worlds
+ 
+
+345
+00:05:38,880 --> 00:05:40,950
+worlds
+despite this there's a nuance to johnny
+
+346
+00:05:40,950 --> 00:05:40,960
+despite this there's a nuance to johnny
+ 
+
+347
+00:05:40,960 --> 00:05:41,909
+despite this there's a nuance to johnny
+depp's appeal
+
+348
+00:05:41,909 --> 00:05:41,919
+depp's appeal
+ 
+
+349
+00:05:41,919 --> 00:05:43,830
+depp's appeal
+that's more than just a harmonious face
+
+350
+00:05:43,830 --> 00:05:43,840
+that's more than just a harmonious face
+ 
+
+351
+00:05:43,840 --> 00:05:45,909
+that's more than just a harmonious face
+and average proportions
+
+352
+00:05:45,909 --> 00:05:45,919
+and average proportions
+ 
+
+353
+00:05:45,919 --> 00:05:47,510
+and average proportions
+in a classic study of facial
+
+354
+00:05:47,510 --> 00:05:47,520
+in a classic study of facial
+ 
+
+355
+00:05:47,520 --> 00:05:49,350
+in a classic study of facial
+attractiveness pereira atal
+
+356
+00:05:49,350 --> 00:05:49,360
+attractiveness pereira atal
+ 
+
+357
+00:05:49,360 --> 00:05:51,670
+attractiveness pereira atal
+aimed to investigate if averageness was
+
+358
+00:05:51,670 --> 00:05:51,680
+aimed to investigate if averageness was
+ 
+
+359
+00:05:51,680 --> 00:05:53,270
+aimed to investigate if averageness was
+really the crucial decider
+
+360
+00:05:53,270 --> 00:05:53,280
+really the crucial decider
+ 
+
+361
+00:05:53,280 --> 00:05:55,670
+really the crucial decider
+of facial attractiveness in this
+
+362
+00:05:55,670 --> 00:05:55,680
+of facial attractiveness in this
+ 
+
+363
+00:05:55,680 --> 00:05:56,309
+of facial attractiveness in this
+experiment
+
+364
+00:05:56,309 --> 00:05:56,319
+experiment
+ 
+
+365
+00:05:56,319 --> 00:05:58,629
+experiment
+pereira photographed 60 women in equal
+
+366
+00:05:58,629 --> 00:05:58,639
+pereira photographed 60 women in equal
+ 
+
+367
+00:05:58,639 --> 00:05:59,830
+pereira photographed 60 women in equal
+light conditions
+
+368
+00:05:59,830 --> 00:05:59,840
+light conditions
+ 
+
+369
+00:05:59,840 --> 00:06:02,550
+light conditions
+he then made a composite of these 60 and
+
+370
+00:06:02,550 --> 00:06:02,560
+he then made a composite of these 60 and
+ 
+
+371
+00:06:02,560 --> 00:06:04,309
+he then made a composite of these 60 and
+then a composite of the 15 most
+
+372
+00:06:04,309 --> 00:06:04,319
+then a composite of the 15 most
+ 
+
+373
+00:06:04,319 --> 00:06:05,029
+then a composite of the 15 most
+attractive
+
+374
+00:06:05,029 --> 00:06:05,039
+attractive
+ 
+
+375
+00:06:05,039 --> 00:06:08,070
+attractive
+in that 60. using the features of the 15
+
+376
+00:06:08,070 --> 00:06:08,080
+in that 60. using the features of the 15
+ 
+
+377
+00:06:08,080 --> 00:06:09,430
+in that 60. using the features of the 15
+most attractive women
+
+378
+00:06:09,430 --> 00:06:09,440
+most attractive women
+ 
+
+379
+00:06:09,440 --> 00:06:11,670
+most attractive women
+he created another composite of just
+
+380
+00:06:11,670 --> 00:06:11,680
+he created another composite of just
+ 
+
+381
+00:06:11,680 --> 00:06:13,830
+he created another composite of just
+hyper-attractive features
+
+382
+00:06:13,830 --> 00:06:13,840
+hyper-attractive features
+ 
+
+383
+00:06:13,840 --> 00:06:15,990
+hyper-attractive features
+the findings were pretty intriguing with
+
+384
+00:06:15,990 --> 00:06:16,000
+the findings were pretty intriguing with
+ 
+
+385
+00:06:16,000 --> 00:06:17,830
+the findings were pretty intriguing with
+the hyper-attractive composite
+
+386
+00:06:17,830 --> 00:06:17,840
+the hyper-attractive composite
+ 
+
+387
+00:06:17,840 --> 00:06:20,070
+the hyper-attractive composite
+being ranked as the most attractive
+
+388
+00:06:20,070 --> 00:06:20,080
+being ranked as the most attractive
+ 
+
+389
+00:06:20,080 --> 00:06:21,909
+being ranked as the most attractive
+despite mathematically being the least
+
+390
+00:06:21,909 --> 00:06:21,919
+despite mathematically being the least
+ 
+
+391
+00:06:21,919 --> 00:06:22,390
+despite mathematically being the least
+average
+
+392
+00:06:22,390 --> 00:06:22,400
+average
+ 
+
+393
+00:06:22,400 --> 00:06:25,189
+average
+of the composites specific deviations
+
+394
+00:06:25,189 --> 00:06:25,199
+of the composites specific deviations
+ 
+
+395
+00:06:25,199 --> 00:06:26,230
+of the composites specific deviations
+from the average
+
+396
+00:06:26,230 --> 00:06:26,240
+from the average
+ 
+
+397
+00:06:26,240 --> 00:06:28,230
+from the average
+lead to increased perceptions of facial
+
+398
+00:06:28,230 --> 00:06:28,240
+lead to increased perceptions of facial
+ 
+
+399
+00:06:28,240 --> 00:06:29,270
+lead to increased perceptions of facial
+attractiveness
+
+400
+00:06:29,270 --> 00:06:29,280
+attractiveness
+ 
+
+401
+00:06:29,280 --> 00:06:31,189
+attractiveness
+and these morphological patterns were
+
+402
+00:06:31,189 --> 00:06:31,199
+and these morphological patterns were
+ 
+
+403
+00:06:31,199 --> 00:06:32,309
+and these morphological patterns were
+dimorphic
+
+404
+00:06:32,309 --> 00:06:32,319
+dimorphic
+ 
+
+405
+00:06:32,319 --> 00:06:34,070
+dimorphic
+what this means is that averageness
+
+406
+00:06:34,070 --> 00:06:34,080
+what this means is that averageness
+ 
+
+407
+00:06:34,080 --> 00:06:36,790
+what this means is that averageness
+gives you the blank canvas to draw on
+
+408
+00:06:36,790 --> 00:06:36,800
+gives you the blank canvas to draw on
+ 
+
+409
+00:06:36,800 --> 00:06:39,830
+gives you the blank canvas to draw on
+there are no cosmetic or unusual defects
+
+410
+00:06:39,830 --> 00:06:39,840
+there are no cosmetic or unusual defects
+ 
+
+411
+00:06:39,840 --> 00:06:42,230
+there are no cosmetic or unusual defects
+and dimorphically attractive features
+
+412
+00:06:42,230 --> 00:06:42,240
+and dimorphically attractive features
+ 
+
+413
+00:06:42,240 --> 00:06:44,150
+and dimorphically attractive features
+help paint the painting
+
+414
+00:06:44,150 --> 00:06:44,160
+help paint the painting
+ 
+
+415
+00:06:44,160 --> 00:06:46,230
+help paint the painting
+given the research it makes sense that
+
+416
+00:06:46,230 --> 00:06:46,240
+given the research it makes sense that
+ 
+
+417
+00:06:46,240 --> 00:06:47,189
+given the research it makes sense that
+johnny's appeal
+
+418
+00:06:47,189 --> 00:06:47,199
+johnny's appeal
+ 
+
+419
+00:06:47,199 --> 00:06:49,270
+johnny's appeal
+is not just from his averageness but
+
+420
+00:06:49,270 --> 00:06:49,280
+is not just from his averageness but
+ 
+
+421
+00:06:49,280 --> 00:06:50,870
+is not just from his averageness but
+also from his prominent attractive
+
+422
+00:06:50,870 --> 00:06:50,880
+also from his prominent attractive
+ 
+
+423
+00:06:50,880 --> 00:06:51,909
+also from his prominent attractive
+features
+
+424
+00:06:51,909 --> 00:06:51,919
+features
+ 
+
+425
+00:06:51,919 --> 00:06:53,749
+features
+one feature which johnny depp was known
+
+426
+00:06:53,749 --> 00:06:53,759
+one feature which johnny depp was known
+ 
+
+427
+00:06:53,759 --> 00:06:55,909
+one feature which johnny depp was known
+for were his hollow cheeks
+
+428
+00:06:55,909 --> 00:06:55,919
+for were his hollow cheeks
+ 
+
+429
+00:06:55,919 --> 00:06:58,309
+for were his hollow cheeks
+hollow cheeks are a result of prominent
+
+430
+00:06:58,309 --> 00:06:58,319
+hollow cheeks are a result of prominent
+ 
+
+431
+00:06:58,319 --> 00:06:59,990
+hollow cheeks are a result of prominent
+high set zygomatic bones
+
+432
+00:06:59,990 --> 00:07:00,000
+high set zygomatic bones
+ 
+
+433
+00:07:00,000 --> 00:07:02,230
+high set zygomatic bones
+and little bucal fat in the area between
+
+434
+00:07:02,230 --> 00:07:02,240
+and little bucal fat in the area between
+ 
+
+435
+00:07:02,240 --> 00:07:03,189
+and little bucal fat in the area between
+the zygoma
+
+436
+00:07:03,189 --> 00:07:03,199
+the zygoma
+ 
+
+437
+00:07:03,199 --> 00:07:05,909
+the zygoma
+and the mandible we see from this
+
+438
+00:07:05,909 --> 00:07:05,919
+and the mandible we see from this
+ 
+
+439
+00:07:05,919 --> 00:07:07,909
+and the mandible we see from this
+three-quarter profile that johnny depp
+
+440
+00:07:07,909 --> 00:07:07,919
+three-quarter profile that johnny depp
+ 
+
+441
+00:07:07,919 --> 00:07:09,909
+three-quarter profile that johnny depp
+has a prominent og curve
+
+442
+00:07:09,909 --> 00:07:09,919
+has a prominent og curve
+ 
+
+443
+00:07:09,919 --> 00:07:11,909
+has a prominent og curve
+as a result of a large zygomatic
+
+444
+00:07:11,909 --> 00:07:11,919
+as a result of a large zygomatic
+ 
+
+445
+00:07:11,919 --> 00:07:12,950
+as a result of a large zygomatic
+projection
+
+446
+00:07:12,950 --> 00:07:12,960
+projection
+ 
+
+447
+00:07:12,960 --> 00:07:15,510
+projection
+an og curve is an imaginary s-shaped
+
+448
+00:07:15,510 --> 00:07:15,520
+an og curve is an imaginary s-shaped
+ 
+
+449
+00:07:15,520 --> 00:07:15,990
+an og curve is an imaginary s-shaped
+curve
+
+450
+00:07:15,990 --> 00:07:16,000
+curve
+ 
+
+451
+00:07:16,000 --> 00:07:17,990
+curve
+which happens to curve as a result of
+
+452
+00:07:17,990 --> 00:07:18,000
+which happens to curve as a result of
+ 
+
+453
+00:07:18,000 --> 00:07:19,909
+which happens to curve as a result of
+contrast with high cheekbones
+
+454
+00:07:19,909 --> 00:07:19,919
+contrast with high cheekbones
+ 
+
+455
+00:07:19,919 --> 00:07:22,070
+contrast with high cheekbones
+tapering to the mandible and is a
+
+456
+00:07:22,070 --> 00:07:22,080
+tapering to the mandible and is a
+ 
+
+457
+00:07:22,080 --> 00:07:23,830
+tapering to the mandible and is a
+somewhat qualitative way of
+
+458
+00:07:23,830 --> 00:07:23,840
+somewhat qualitative way of
+ 
+
+459
+00:07:23,840 --> 00:07:27,110
+somewhat qualitative way of
+assessing cheekbone prominence a more
+
+460
+00:07:27,110 --> 00:07:27,120
+assessing cheekbone prominence a more
+ 
+
+461
+00:07:27,120 --> 00:07:29,270
+assessing cheekbone prominence a more
+quantitative method to measure cheekbone
+
+462
+00:07:29,270 --> 00:07:29,280
+quantitative method to measure cheekbone
+ 
+
+463
+00:07:29,280 --> 00:07:31,670
+quantitative method to measure cheekbone
+size is by powell's analysis
+
+464
+00:07:31,670 --> 00:07:31,680
+size is by powell's analysis
+ 
+
+465
+00:07:31,680 --> 00:07:33,670
+size is by powell's analysis
+which indicates the most prominent part
+
+466
+00:07:33,670 --> 00:07:33,680
+which indicates the most prominent part
+ 
+
+467
+00:07:33,680 --> 00:07:35,029
+which indicates the most prominent part
+of depth's phase
+
+468
+00:07:35,029 --> 00:07:35,039
+of depth's phase
+ 
+
+469
+00:07:35,039 --> 00:07:36,950
+of depth's phase
+the further laterally outwards the
+
+470
+00:07:36,950 --> 00:07:36,960
+the further laterally outwards the
+ 
+
+471
+00:07:36,960 --> 00:07:39,110
+the further laterally outwards the
+intersection of these lines as shown in
+
+472
+00:07:39,110 --> 00:07:39,120
+intersection of these lines as shown in
+ 
+
+473
+00:07:39,120 --> 00:07:39,990
+intersection of these lines as shown in
+orange
+
+474
+00:07:39,990 --> 00:07:40,000
+orange
+ 
+
+475
+00:07:40,000 --> 00:07:42,070
+orange
+the larger and further outwards the
+
+476
+00:07:42,070 --> 00:07:42,080
+the larger and further outwards the
+ 
+
+477
+00:07:42,080 --> 00:07:45,029
+the larger and further outwards the
+cheeks are in relation to the mid phase
+
+478
+00:07:45,029 --> 00:07:45,039
+cheeks are in relation to the mid phase
+ 
+
+479
+00:07:45,039 --> 00:07:47,430
+cheeks are in relation to the mid phase
+this is important because big faces can
+
+480
+00:07:47,430 --> 00:07:47,440
+this is important because big faces can
+ 
+
+481
+00:07:47,440 --> 00:07:48,710
+this is important because big faces can
+have big cheekbones
+
+482
+00:07:48,710 --> 00:07:48,720
+have big cheekbones
+ 
+
+483
+00:07:48,720 --> 00:07:50,950
+have big cheekbones
+by numbers alone but they're not always
+
+484
+00:07:50,950 --> 00:07:50,960
+by numbers alone but they're not always
+ 
+
+485
+00:07:50,960 --> 00:07:52,869
+by numbers alone but they're not always
+prominent because the mid face is just
+
+486
+00:07:52,869 --> 00:07:52,879
+prominent because the mid face is just
+ 
+
+487
+00:07:52,879 --> 00:07:54,869
+prominent because the mid face is just
+not the right size
+
+488
+00:07:54,869 --> 00:07:54,879
+not the right size
+ 
+
+489
+00:07:54,879 --> 00:07:57,430
+not the right size
+moving on johnny's eye area is also
+
+490
+00:07:57,430 --> 00:07:57,440
+moving on johnny's eye area is also
+ 
+
+491
+00:07:57,440 --> 00:07:59,510
+moving on johnny's eye area is also
+quite masculine but nothing unusually
+
+492
+00:07:59,510 --> 00:07:59,520
+quite masculine but nothing unusually
+ 
+
+493
+00:07:59,520 --> 00:08:00,710
+quite masculine but nothing unusually
+over the top
+
+494
+00:08:00,710 --> 00:08:00,720
+over the top
+ 
+
+495
+00:08:00,720 --> 00:08:02,869
+over the top
+his eyes match the average proportions
+
+496
+00:08:02,869 --> 00:08:02,879
+his eyes match the average proportions
+ 
+
+497
+00:08:02,879 --> 00:08:04,150
+his eyes match the average proportions
+and the rule of fifths
+
+498
+00:08:04,150 --> 00:08:04,160
+and the rule of fifths
+ 
+
+499
+00:08:04,160 --> 00:08:05,830
+and the rule of fifths
+if we were to cut his face into
+
+500
+00:08:05,830 --> 00:08:05,840
+if we were to cut his face into
+ 
+
+501
+00:08:05,840 --> 00:08:07,189
+if we were to cut his face into
+transverse fifths
+
+502
+00:08:07,189 --> 00:08:07,199
+transverse fifths
+ 
+
+503
+00:08:07,199 --> 00:08:09,749
+transverse fifths
+all of these fifths are equal this means
+
+504
+00:08:09,749 --> 00:08:09,759
+all of these fifths are equal this means
+ 
+
+505
+00:08:09,759 --> 00:08:11,749
+all of these fifths are equal this means
+that his eyes have equal length and are
+
+506
+00:08:11,749 --> 00:08:11,759
+that his eyes have equal length and are
+ 
+
+507
+00:08:11,759 --> 00:08:13,270
+that his eyes have equal length and are
+spaced ideally
+
+508
+00:08:13,270 --> 00:08:13,280
+spaced ideally
+ 
+
+509
+00:08:13,280 --> 00:08:15,830
+spaced ideally
+another feature are his hooded eyes
+
+510
+00:08:15,830 --> 00:08:15,840
+another feature are his hooded eyes
+ 
+
+511
+00:08:15,840 --> 00:08:17,589
+another feature are his hooded eyes
+hooded eyes are those with the upper
+
+512
+00:08:17,589 --> 00:08:17,599
+hooded eyes are those with the upper
+ 
+
+513
+00:08:17,599 --> 00:08:19,270
+hooded eyes are those with the upper
+eyelid so that pre-tarsal
+
+514
+00:08:19,270 --> 00:08:19,280
+eyelid so that pre-tarsal
+ 
+
+515
+00:08:19,280 --> 00:08:21,990
+eyelid so that pre-tarsal
+is often blocked out by some type of
+
+516
+00:08:21,990 --> 00:08:22,000
+is often blocked out by some type of
+ 
+
+517
+00:08:22,000 --> 00:08:23,749
+is often blocked out by some type of
+supratarsal fat
+
+518
+00:08:23,749 --> 00:08:23,759
+supratarsal fat
+ 
+
+519
+00:08:23,759 --> 00:08:26,390
+supratarsal fat
+this reduces his upper eyelid exposure
+
+520
+00:08:26,390 --> 00:08:26,400
+this reduces his upper eyelid exposure
+ 
+
+521
+00:08:26,400 --> 00:08:27,110
+this reduces his upper eyelid exposure
+to the lower
+
+522
+00:08:27,110 --> 00:08:27,120
+to the lower
+ 
+
+523
+00:08:27,120 --> 00:08:30,230
+to the lower
+end of ideal at one to two millimeters
+
+524
+00:08:30,230 --> 00:08:30,240
+end of ideal at one to two millimeters
+ 
+
+525
+00:08:30,240 --> 00:08:32,070
+end of ideal at one to two millimeters
+this is because the low and prominent
+
+526
+00:08:32,070 --> 00:08:32,080
+this is because the low and prominent
+ 
+
+527
+00:08:32,080 --> 00:08:34,230
+this is because the low and prominent
+positioning of the supraorbital rims
+
+528
+00:08:34,230 --> 00:08:34,240
+positioning of the supraorbital rims
+ 
+
+529
+00:08:34,240 --> 00:08:36,630
+positioning of the supraorbital rims
+provides support to the upper eye region
+
+530
+00:08:36,630 --> 00:08:36,640
+provides support to the upper eye region
+ 
+
+531
+00:08:36,640 --> 00:08:39,029
+provides support to the upper eye region
+and covers much of his upper eye
+
+532
+00:08:39,029 --> 00:08:39,039
+and covers much of his upper eye
+ 
+
+533
+00:08:39,039 --> 00:08:40,949
+and covers much of his upper eye
+these hooded eyes are undeniably
+
+534
+00:08:40,949 --> 00:08:40,959
+these hooded eyes are undeniably
+ 
+
+535
+00:08:40,959 --> 00:08:43,430
+these hooded eyes are undeniably
+masculine and argued to be an adaptation
+
+536
+00:08:43,430 --> 00:08:43,440
+masculine and argued to be an adaptation
+ 
+
+537
+00:08:43,440 --> 00:08:45,110
+masculine and argued to be an adaptation
+to combat and hunting
+
+538
+00:08:45,110 --> 00:08:45,120
+to combat and hunting
+ 
+
+539
+00:08:45,120 --> 00:08:46,790
+to combat and hunting
+where they protect the eyeballs from
+
+540
+00:08:46,790 --> 00:08:46,800
+where they protect the eyeballs from
+ 
+
+541
+00:08:46,800 --> 00:08:48,150
+where they protect the eyeballs from
+trauma
+
+542
+00:08:48,150 --> 00:08:48,160
+trauma
+ 
+
+543
+00:08:48,160 --> 00:08:49,910
+trauma
+woodadays are also seen as less
+
+544
+00:08:49,910 --> 00:08:49,920
+woodadays are also seen as less
+ 
+
+545
+00:08:49,920 --> 00:08:51,670
+woodadays are also seen as less
+neotenous or juvenile
+
+546
+00:08:51,670 --> 00:08:51,680
+neotenous or juvenile
+ 
+
+547
+00:08:51,680 --> 00:08:53,670
+neotenous or juvenile
+as the brow ridge grows during puberty
+
+548
+00:08:53,670 --> 00:08:53,680
+as the brow ridge grows during puberty
+ 
+
+549
+00:08:53,680 --> 00:08:55,110
+as the brow ridge grows during puberty
+due to testosterone
+
+550
+00:08:55,110 --> 00:08:55,120
+due to testosterone
+ 
+
+551
+00:08:55,120 --> 00:08:56,949
+due to testosterone
+so it's unlikely a child would have
+
+552
+00:08:56,949 --> 00:08:56,959
+so it's unlikely a child would have
+ 
+
+553
+00:08:56,959 --> 00:08:59,590
+so it's unlikely a child would have
+these features be as pronounced
+
+554
+00:08:59,590 --> 00:08:59,600
+these features be as pronounced
+ 
+
+555
+00:08:59,600 --> 00:09:01,910
+these features be as pronounced
+our previous video analysis of adam
+
+556
+00:09:01,910 --> 00:09:01,920
+our previous video analysis of adam
+ 
+
+557
+00:09:01,920 --> 00:09:03,030
+our previous video analysis of adam
+driver's face
+
+558
+00:09:03,030 --> 00:09:03,040
+driver's face
+ 
+
+559
+00:09:03,040 --> 00:09:05,110
+driver's face
+actually revealed the same features but
+
+560
+00:09:05,110 --> 00:09:05,120
+actually revealed the same features but
+ 
+
+561
+00:09:05,120 --> 00:09:07,350
+actually revealed the same features but
+on an even more exaggerated scale
+
+562
+00:09:07,350 --> 00:09:07,360
+on an even more exaggerated scale
+ 
+
+563
+00:09:07,360 --> 00:09:09,110
+on an even more exaggerated scale
+with stronger brow bridges and brow
+
+564
+00:09:09,110 --> 00:09:09,120
+with stronger brow bridges and brow
+ 
+
+565
+00:09:09,120 --> 00:09:10,870
+with stronger brow bridges and brow
+bones that are clearly visible
+
+566
+00:09:10,870 --> 00:09:10,880
+bones that are clearly visible
+ 
+
+567
+00:09:10,880 --> 00:09:13,430
+bones that are clearly visible
+under the skin check that out after this
+
+568
+00:09:13,430 --> 00:09:13,440
+under the skin check that out after this
+ 
+
+569
+00:09:13,440 --> 00:09:13,990
+under the skin check that out after this
+video
+
+570
+00:09:13,990 --> 00:09:14,000
+video
+ 
+
+571
+00:09:14,000 --> 00:09:15,509
+video
+and if you're enjoying the content so
+
+572
+00:09:15,509 --> 00:09:15,519
+and if you're enjoying the content so
+ 
+
+573
+00:09:15,519 --> 00:09:17,509
+and if you're enjoying the content so
+far then consider subscribing to the
+
+574
+00:09:17,509 --> 00:09:17,519
+far then consider subscribing to the
+ 
+
+575
+00:09:17,519 --> 00:09:19,030
+far then consider subscribing to the
+channel
+
+576
+00:09:19,030 --> 00:09:19,040
+channel
+ 
+
+577
+00:09:19,040 --> 00:09:21,910
+channel
+that being said the man isn't perfect
+
+578
+00:09:21,910 --> 00:09:21,920
+that being said the man isn't perfect
+ 
+
+579
+00:09:21,920 --> 00:09:23,910
+that being said the man isn't perfect
+when we look at his under eye support
+
+580
+00:09:23,910 --> 00:09:23,920
+when we look at his under eye support
+ 
+
+581
+00:09:23,920 --> 00:09:26,150
+when we look at his under eye support
+we see the first floor johnny's
+
+582
+00:09:26,150 --> 00:09:26,160
+we see the first floor johnny's
+ 
+
+583
+00:09:26,160 --> 00:09:27,430
+we see the first floor johnny's
+infraorbital rims
+
+584
+00:09:27,430 --> 00:09:27,440
+infraorbital rims
+ 
+
+585
+00:09:27,440 --> 00:09:30,389
+infraorbital rims
+are quite recessed infra or inferior
+
+586
+00:09:30,389 --> 00:09:30,399
+are quite recessed infra or inferior
+ 
+
+587
+00:09:30,399 --> 00:09:31,910
+are quite recessed infra or inferior
+referring to the lower part
+
+588
+00:09:31,910 --> 00:09:31,920
+referring to the lower part
+ 
+
+589
+00:09:31,920 --> 00:09:34,630
+referring to the lower part
+and orbital referring to the eye socket
+
+590
+00:09:34,630 --> 00:09:34,640
+and orbital referring to the eye socket
+ 
+
+591
+00:09:34,640 --> 00:09:36,230
+and orbital referring to the eye socket
+this type of contoured depression
+
+592
+00:09:36,230 --> 00:09:36,240
+this type of contoured depression
+ 
+
+593
+00:09:36,240 --> 00:09:38,389
+this type of contoured depression
+can manifest itself in different ways
+
+594
+00:09:38,389 --> 00:09:38,399
+can manifest itself in different ways
+ 
+
+595
+00:09:38,399 --> 00:09:39,430
+can manifest itself in different ways
+for most people
+
+596
+00:09:39,430 --> 00:09:39,440
+for most people
+ 
+
+597
+00:09:39,440 --> 00:09:41,750
+for most people
+but most commonly lead to dark circles
+
+598
+00:09:41,750 --> 00:09:41,760
+but most commonly lead to dark circles
+ 
+
+599
+00:09:41,760 --> 00:09:43,590
+but most commonly lead to dark circles
+and nasojugal fat pads
+
+600
+00:09:43,590 --> 00:09:43,600
+and nasojugal fat pads
+ 
+
+601
+00:09:43,600 --> 00:09:46,070
+and nasojugal fat pads
+due to fluid and soft tissue buildup you
+
+602
+00:09:46,070 --> 00:09:46,080
+due to fluid and soft tissue buildup you
+ 
+
+603
+00:09:46,080 --> 00:09:47,190
+due to fluid and soft tissue buildup you
+can even see it here
+
+604
+00:09:47,190 --> 00:09:47,200
+can even see it here
+ 
+
+605
+00:09:47,200 --> 00:09:49,670
+can even see it here
+where he has a permanent squint to keep
+
+606
+00:09:49,670 --> 00:09:49,680
+where he has a permanent squint to keep
+ 
+
+607
+00:09:49,680 --> 00:09:50,630
+where he has a permanent squint to keep
+his lower eyelid
+
+608
+00:09:50,630 --> 00:09:50,640
+his lower eyelid
+ 
+
+609
+00:09:50,640 --> 00:09:52,710
+his lower eyelid
+up due to the lack of support the
+
+610
+00:09:52,710 --> 00:09:52,720
+up due to the lack of support the
+ 
+
+611
+00:09:52,720 --> 00:09:53,670
+up due to the lack of support the
+quote-unquote
+
+612
+00:09:53,670 --> 00:09:53,680
+quote-unquote
+ 
+
+613
+00:09:53,680 --> 00:09:56,310
+quote-unquote
+smoldering or blue steel look if you
+
+614
+00:09:56,310 --> 00:09:56,320
+smoldering or blue steel look if you
+ 
+
+615
+00:09:56,320 --> 00:09:57,030
+smoldering or blue steel look if you
+would like to learn
+
+616
+00:09:57,030 --> 00:09:57,040
+would like to learn
+ 
+
+617
+00:09:57,040 --> 00:09:59,110
+would like to learn
+more about these floors we have a full
+
+618
+00:09:59,110 --> 00:09:59,120
+more about these floors we have a full
+ 
+
+619
+00:09:59,120 --> 00:10:00,470
+more about these floors we have a full
+article write-up from
+
+620
+00:10:00,470 --> 00:10:00,480
+article write-up from
+ 
+
+621
+00:10:00,480 --> 00:10:04,230
+article write-up from
+actual doctors over at the coo's website
+
+622
+00:10:04,230 --> 00:10:04,240
+actual doctors over at the coo's website
+ 
+
+623
+00:10:04,240 --> 00:10:07,030
+actual doctors over at the coo's website
+one form of aging as defined by facial
+
+624
+00:10:07,030 --> 00:10:07,040
+one form of aging as defined by facial
+ 
+
+625
+00:10:07,040 --> 00:10:09,190
+one form of aging as defined by facial
+aesthetics and clinical diagnosis
+
+626
+00:10:09,190 --> 00:10:09,200
+aesthetics and clinical diagnosis
+ 
+
+627
+00:10:09,200 --> 00:10:12,550
+aesthetics and clinical diagnosis
+is the loss of uniformly distributed fat
+
+628
+00:10:12,550 --> 00:10:12,560
+is the loss of uniformly distributed fat
+ 
+
+629
+00:10:12,560 --> 00:10:14,790
+is the loss of uniformly distributed fat
+going back to the under eye area had
+
+630
+00:10:14,790 --> 00:10:14,800
+going back to the under eye area had
+ 
+
+631
+00:10:14,800 --> 00:10:17,030
+going back to the under eye area had
+johnny had a prominent infraorbital
+
+632
+00:10:17,030 --> 00:10:17,040
+johnny had a prominent infraorbital
+ 
+
+633
+00:10:17,040 --> 00:10:17,670
+johnny had a prominent infraorbital
+region
+
+634
+00:10:17,670 --> 00:10:17,680
+region
+ 
+
+635
+00:10:17,680 --> 00:10:20,150
+region
+the atrophy of his fat wouldn't be as
+
+636
+00:10:20,150 --> 00:10:20,160
+the atrophy of his fat wouldn't be as
+ 
+
+637
+00:10:20,160 --> 00:10:20,710
+the atrophy of his fat wouldn't be as
+visible
+
+638
+00:10:20,710 --> 00:10:20,720
+visible
+ 
+
+639
+00:10:20,720 --> 00:10:22,790
+visible
+as there would be hard tissue under his
+
+640
+00:10:22,790 --> 00:10:22,800
+as there would be hard tissue under his
+ 
+
+641
+00:10:22,800 --> 00:10:25,190
+as there would be hard tissue under his
+eye however the absence of
+
+642
+00:10:25,190 --> 00:10:25,200
+eye however the absence of
+ 
+
+643
+00:10:25,200 --> 00:10:27,509
+eye however the absence of
+hard dental facial support due to his
+
+644
+00:10:27,509 --> 00:10:27,519
+hard dental facial support due to his
+ 
+
+645
+00:10:27,519 --> 00:10:29,190
+hard dental facial support due to his
+recessed under eye region
+
+646
+00:10:29,190 --> 00:10:29,200
+recessed under eye region
+ 
+
+647
+00:10:29,200 --> 00:10:31,670
+recessed under eye region
+causes the pronounced h look the
+
+648
+00:10:31,670 --> 00:10:31,680
+causes the pronounced h look the
+ 
+
+649
+00:10:31,680 --> 00:10:33,750
+causes the pronounced h look the
+significance of the inferior orbit
+
+650
+00:10:33,750 --> 00:10:33,760
+significance of the inferior orbit
+ 
+
+651
+00:10:33,760 --> 00:10:35,829
+significance of the inferior orbit
+or the lower eye socket in aging is
+
+652
+00:10:35,829 --> 00:10:35,839
+or the lower eye socket in aging is
+ 
+
+653
+00:10:35,839 --> 00:10:36,870
+or the lower eye socket in aging is
+often overlooked
+
+654
+00:10:36,870 --> 00:10:36,880
+often overlooked
+ 
+
+655
+00:10:36,880 --> 00:10:39,190
+often overlooked
+and not only do prominent infraorbitals
+
+656
+00:10:39,190 --> 00:10:39,200
+and not only do prominent infraorbitals
+ 
+
+657
+00:10:39,200 --> 00:10:40,550
+and not only do prominent infraorbitals
+help hide aging
+
+658
+00:10:40,550 --> 00:10:40,560
+help hide aging
+ 
+
+659
+00:10:40,560 --> 00:10:42,870
+help hide aging
+but recessed ones can be mistaken for
+
+660
+00:10:42,870 --> 00:10:42,880
+but recessed ones can be mistaken for
+ 
+
+661
+00:10:42,880 --> 00:10:44,069
+but recessed ones can be mistaken for
+premature aging
+
+662
+00:10:44,069 --> 00:10:44,079
+premature aging
+ 
+
+663
+00:10:44,079 --> 00:10:47,030
+premature aging
+as noted by fabio and paolo's book on
+
+664
+00:10:47,030 --> 00:10:47,040
+as noted by fabio and paolo's book on
+ 
+
+665
+00:10:47,040 --> 00:10:49,190
+as noted by fabio and paolo's book on
+clinical facial analysis
+
+666
+00:10:49,190 --> 00:10:49,200
+clinical facial analysis
+ 
+
+667
+00:10:49,200 --> 00:10:51,350
+clinical facial analysis
+we touched on this concept of under eye
+
+668
+00:10:51,350 --> 00:10:51,360
+we touched on this concept of under eye
+ 
+
+669
+00:10:51,360 --> 00:10:53,030
+we touched on this concept of under eye
+strength in our analysis
+
+670
+00:10:53,030 --> 00:10:53,040
+strength in our analysis
+ 
+
+671
+00:10:53,040 --> 00:10:55,269
+strength in our analysis
+of mass mickelson where his masculine
+
+672
+00:10:55,269 --> 00:10:55,279
+of mass mickelson where his masculine
+ 
+
+673
+00:10:55,279 --> 00:10:56,150
+of mass mickelson where his masculine
+eye region
+
+674
+00:10:56,150 --> 00:10:56,160
+eye region
+ 
+
+675
+00:10:56,160 --> 00:10:59,110
+eye region
+is part of why he has aged so gracefully
+
+676
+00:10:59,110 --> 00:10:59,120
+is part of why he has aged so gracefully
+ 
+
+677
+00:10:59,120 --> 00:10:59,990
+is part of why he has aged so gracefully
+looking for flaws
+
+678
+00:10:59,990 --> 00:11:00,000
+looking for flaws
+ 
+
+679
+00:11:00,000 --> 00:11:01,990
+looking for flaws
+on johnny depp's face is much harder
+
+680
+00:11:01,990 --> 00:11:02,000
+on johnny depp's face is much harder
+ 
+
+681
+00:11:02,000 --> 00:11:03,829
+on johnny depp's face is much harder
+than pointing out the positives
+
+682
+00:11:03,829 --> 00:11:03,839
+than pointing out the positives
+ 
+
+683
+00:11:03,839 --> 00:11:05,750
+than pointing out the positives
+researchers noted that the appeal for
+
+684
+00:11:05,750 --> 00:11:05,760
+researchers noted that the appeal for
+ 
+
+685
+00:11:05,760 --> 00:11:07,030
+researchers noted that the appeal for
+average faces
+
+686
+00:11:07,030 --> 00:11:07,040
+average faces
+ 
+
+687
+00:11:07,040 --> 00:11:09,430
+average faces
+was the absence of large discrepancies
+
+688
+00:11:09,430 --> 00:11:09,440
+was the absence of large discrepancies
+ 
+
+689
+00:11:09,440 --> 00:11:10,710
+was the absence of large discrepancies
+and deviations
+
+690
+00:11:10,710 --> 00:11:10,720
+and deviations
+ 
+
+691
+00:11:10,720 --> 00:11:13,030
+and deviations
+in other words a lack of flaws this
+
+692
+00:11:13,030 --> 00:11:13,040
+in other words a lack of flaws this
+ 
+
+693
+00:11:13,040 --> 00:11:13,990
+in other words a lack of flaws this
+hypothesis is
+
+694
+00:11:13,990 --> 00:11:14,000
+hypothesis is
+ 
+
+695
+00:11:14,000 --> 00:11:16,470
+hypothesis is
+consistent with johnny's face seemingly
+
+696
+00:11:16,470 --> 00:11:16,480
+consistent with johnny's face seemingly
+ 
+
+697
+00:11:16,480 --> 00:11:17,750
+consistent with johnny's face seemingly
+absent of flaws
+
+698
+00:11:17,750 --> 00:11:17,760
+absent of flaws
+ 
+
+699
+00:11:17,760 --> 00:11:19,350
+absent of flaws
+because his positive features draw
+
+700
+00:11:19,350 --> 00:11:19,360
+because his positive features draw
+ 
+
+701
+00:11:19,360 --> 00:11:20,949
+because his positive features draw
+attention away
+
+702
+00:11:20,949 --> 00:11:20,959
+attention away
+ 
+
+703
+00:11:20,959 --> 00:11:23,430
+attention away
+if we were to nitpick however one could
+
+704
+00:11:23,430 --> 00:11:23,440
+if we were to nitpick however one could
+ 
+
+705
+00:11:23,440 --> 00:11:25,750
+if we were to nitpick however one could
+criticize his math proportions
+
+706
+00:11:25,750 --> 00:11:25,760
+criticize his math proportions
+ 
+
+707
+00:11:25,760 --> 00:11:27,590
+criticize his math proportions
+firstly we see that the oral commissions
+
+708
+00:11:27,590 --> 00:11:27,600
+firstly we see that the oral commissions
+ 
+
+709
+00:11:27,600 --> 00:11:29,750
+firstly we see that the oral commissions
+or the mouth corners are not of equal
+
+710
+00:11:29,750 --> 00:11:29,760
+or the mouth corners are not of equal
+ 
+
+711
+00:11:29,760 --> 00:11:31,110
+or the mouth corners are not of equal
+lengths on both sides
+
+712
+00:11:31,110 --> 00:11:31,120
+lengths on both sides
+ 
+
+713
+00:11:31,120 --> 00:11:33,350
+lengths on both sides
+and drawing a horizontal line along his
+
+714
+00:11:33,350 --> 00:11:33,360
+and drawing a horizontal line along his
+ 
+
+715
+00:11:33,360 --> 00:11:35,670
+and drawing a horizontal line along his
+lips we can see that they are not even
+
+716
+00:11:35,670 --> 00:11:35,680
+lips we can see that they are not even
+ 
+
+717
+00:11:35,680 --> 00:11:37,829
+lips we can see that they are not even
+this is because on the right side the
+
+718
+00:11:37,829 --> 00:11:37,839
+this is because on the right side the
+ 
+
+719
+00:11:37,839 --> 00:11:39,350
+this is because on the right side the
+high point of the vermilion
+
+720
+00:11:39,350 --> 00:11:39,360
+high point of the vermilion
+ 
+
+721
+00:11:39,360 --> 00:11:41,430
+high point of the vermilion
+there is less vertical height compared
+
+722
+00:11:41,430 --> 00:11:41,440
+there is less vertical height compared
+ 
+
+723
+00:11:41,440 --> 00:11:43,110
+there is less vertical height compared
+to that of the left side
+
+724
+00:11:43,110 --> 00:11:43,120
+to that of the left side
+ 
+
+725
+00:11:43,120 --> 00:11:45,430
+to that of the left side
+the mouth corners themselves are also
+
+726
+00:11:45,430 --> 00:11:45,440
+the mouth corners themselves are also
+ 
+
+727
+00:11:45,440 --> 00:11:46,310
+the mouth corners themselves are also
+not even
+
+728
+00:11:46,310 --> 00:11:46,320
+not even
+ 
+
+729
+00:11:46,320 --> 00:11:48,069
+not even
+with the right side corner being
+
+730
+00:11:48,069 --> 00:11:48,079
+with the right side corner being
+ 
+
+731
+00:11:48,079 --> 00:11:50,310
+with the right side corner being
+positively tilted and the left having a
+
+732
+00:11:50,310 --> 00:11:50,320
+positively tilted and the left having a
+ 
+
+733
+00:11:50,320 --> 00:11:51,509
+positively tilted and the left having a
+negative till
+
+734
+00:11:51,509 --> 00:11:51,519
+negative till
+ 
+
+735
+00:11:51,519 --> 00:11:53,750
+negative till
+these are very small floors and his lips
+
+736
+00:11:53,750 --> 00:11:53,760
+these are very small floors and his lips
+ 
+
+737
+00:11:53,760 --> 00:11:55,030
+these are very small floors and his lips
+are still proportionate
+
+738
+00:11:55,030 --> 00:11:55,040
+are still proportionate
+ 
+
+739
+00:11:55,040 --> 00:11:57,269
+are still proportionate
+with his upper to lower lip ratio being
+
+740
+00:11:57,269 --> 00:11:57,279
+with his upper to lower lip ratio being
+ 
+
+741
+00:11:57,279 --> 00:11:58,069
+with his upper to lower lip ratio being
+in the ideal
+
+742
+00:11:58,069 --> 00:11:58,079
+in the ideal
+ 
+
+743
+00:11:58,079 --> 00:12:01,030
+in the ideal
+one to six however even this being a
+
+744
+00:12:01,030 --> 00:12:01,040
+one to six however even this being a
+ 
+
+745
+00:12:01,040 --> 00:12:02,310
+one to six however even this being a
+flaw is debatable
+
+746
+00:12:02,310 --> 00:12:02,320
+flaw is debatable
+ 
+
+747
+00:12:02,320 --> 00:12:04,550
+flaw is debatable
+as mild fluctuating asymmetry is
+
+748
+00:12:04,550 --> 00:12:04,560
+as mild fluctuating asymmetry is
+ 
+
+749
+00:12:04,560 --> 00:12:05,670
+as mild fluctuating asymmetry is
+perfectly normal
+
+750
+00:12:05,670 --> 00:12:05,680
+perfectly normal
+ 
+
+751
+00:12:05,680 --> 00:12:07,670
+perfectly normal
+and interestingly enough there have even
+
+752
+00:12:07,670 --> 00:12:07,680
+and interestingly enough there have even
+ 
+
+753
+00:12:07,680 --> 00:12:08,790
+and interestingly enough there have even
+been studies where
+
+754
+00:12:08,790 --> 00:12:08,800
+been studies where
+ 
+
+755
+00:12:08,800 --> 00:12:10,550
+been studies where
+images with perfect facial features and
+
+756
+00:12:10,550 --> 00:12:10,560
+images with perfect facial features and
+ 
+
+757
+00:12:10,560 --> 00:12:12,790
+images with perfect facial features and
+symmetry lost out to those with
+
+758
+00:12:12,790 --> 00:12:12,800
+symmetry lost out to those with
+ 
+
+759
+00:12:12,800 --> 00:12:15,910
+symmetry lost out to those with
+almost perfect symmetry lastly
+
+760
+00:12:15,910 --> 00:12:15,920
+almost perfect symmetry lastly
+ 
+
+761
+00:12:15,920 --> 00:12:17,910
+almost perfect symmetry lastly
+we wouldn't be doing the worst pirate
+
+762
+00:12:17,910 --> 00:12:17,920
+we wouldn't be doing the worst pirate
+ 
+
+763
+00:12:17,920 --> 00:12:19,110
+we wouldn't be doing the worst pirate
+you've ever heard of
+
+764
+00:12:19,110 --> 00:12:19,120
+you've ever heard of
+ 
+
+765
+00:12:19,120 --> 00:12:21,910
+you've ever heard of
+justice if we didn't talk about his hair
+
+766
+00:12:21,910 --> 00:12:21,920
+justice if we didn't talk about his hair
+ 
+
+767
+00:12:21,920 --> 00:12:23,350
+justice if we didn't talk about his hair
+he for the most part has
+
+768
+00:12:23,350 --> 00:12:23,360
+he for the most part has
+ 
+
+769
+00:12:23,360 --> 00:12:25,670
+he for the most part has
+always maintained some variation of a
+
+770
+00:12:25,670 --> 00:12:25,680
+always maintained some variation of a
+ 
+
+771
+00:12:25,680 --> 00:12:27,269
+always maintained some variation of a
+middle parted look
+
+772
+00:12:27,269 --> 00:12:27,279
+middle parted look
+ 
+
+773
+00:12:27,279 --> 00:12:29,509
+middle parted look
+i promise the video on men's hairstyle
+
+774
+00:12:29,509 --> 00:12:29,519
+i promise the video on men's hairstyle
+ 
+
+775
+00:12:29,519 --> 00:12:30,790
+i promise the video on men's hairstyle
+is coming out soon
+
+776
+00:12:30,790 --> 00:12:30,800
+is coming out soon
+ 
+
+777
+00:12:30,800 --> 00:12:33,350
+is coming out soon
+but typically men with square face jaws
+
+778
+00:12:33,350 --> 00:12:33,360
+but typically men with square face jaws
+ 
+
+779
+00:12:33,360 --> 00:12:34,550
+but typically men with square face jaws
+look best with
+
+780
+00:12:34,550 --> 00:12:34,560
+look best with
+ 
+
+781
+00:12:34,560 --> 00:12:37,269
+look best with
+feminine longer hairstyles for instance
+
+782
+00:12:37,269 --> 00:12:37,279
+feminine longer hairstyles for instance
+ 
+
+783
+00:12:37,279 --> 00:12:38,069
+feminine longer hairstyles for instance
+killian murphy
+
+784
+00:12:38,069 --> 00:12:38,079
+killian murphy
+ 
+
+785
+00:12:38,079 --> 00:12:40,470
+killian murphy
+keeps his hair long offset but had it
+
+786
+00:12:40,470 --> 00:12:40,480
+keeps his hair long offset but had it
+ 
+
+787
+00:12:40,480 --> 00:12:42,790
+keeps his hair long offset but had it
+cut short in peaky blinders as gangsters
+
+788
+00:12:42,790 --> 00:12:42,800
+cut short in peaky blinders as gangsters
+ 
+
+789
+00:12:42,800 --> 00:12:43,509
+cut short in peaky blinders as gangsters
+back then
+
+790
+00:12:43,509 --> 00:12:43,519
+back then
+ 
+
+791
+00:12:43,519 --> 00:12:45,910
+back then
+did so to avoid lice even for someone
+
+792
+00:12:45,910 --> 00:12:45,920
+did so to avoid lice even for someone
+ 
+
+793
+00:12:45,920 --> 00:12:47,269
+did so to avoid lice even for someone
+with such a shapely head
+
+794
+00:12:47,269 --> 00:12:47,279
+with such a shapely head
+ 
+
+795
+00:12:47,279 --> 00:12:49,430
+with such a shapely head
+such as killian cutting the hair too
+
+796
+00:12:49,430 --> 00:12:49,440
+such as killian cutting the hair too
+ 
+
+797
+00:12:49,440 --> 00:12:51,110
+such as killian cutting the hair too
+short up to the natural part
+
+798
+00:12:51,110 --> 00:12:51,120
+short up to the natural part
+ 
+
+799
+00:12:51,120 --> 00:12:52,949
+short up to the natural part
+makes the face start to appear rounded
+
+800
+00:12:52,949 --> 00:12:52,959
+makes the face start to appear rounded
+ 
+
+801
+00:12:52,959 --> 00:12:55,030
+makes the face start to appear rounded
+and feminine all over again
+
+802
+00:12:55,030 --> 00:12:55,040
+and feminine all over again
+ 
+
+803
+00:12:55,040 --> 00:12:57,030
+and feminine all over again
+so ideally the cut should go up to the
+
+804
+00:12:57,030 --> 00:12:57,040
+so ideally the cut should go up to the
+ 
+
+805
+00:12:57,040 --> 00:12:58,949
+so ideally the cut should go up to the
+temples and no higher
+
+806
+00:12:58,949 --> 00:12:58,959
+temples and no higher
+ 
+
+807
+00:12:58,959 --> 00:13:00,710
+temples and no higher
+going back to depth his middle part
+
+808
+00:13:00,710 --> 00:13:00,720
+going back to depth his middle part
+ 
+
+809
+00:13:00,720 --> 00:13:02,389
+going back to depth his middle part
+works best because it's a softer
+
+810
+00:13:02,389 --> 00:13:02,399
+works best because it's a softer
+ 
+
+811
+00:13:02,399 --> 00:13:03,110
+works best because it's a softer
+hairstyle
+
+812
+00:13:03,110 --> 00:13:03,120
+hairstyle
+ 
+
+813
+00:13:03,120 --> 00:13:05,509
+hairstyle
+on a masculine face shape as studies
+
+814
+00:13:05,509 --> 00:13:05,519
+on a masculine face shape as studies
+ 
+
+815
+00:13:05,519 --> 00:13:06,310
+on a masculine face shape as studies
+have found
+
+816
+00:13:06,310 --> 00:13:06,320
+have found
+ 
+
+817
+00:13:06,320 --> 00:13:07,910
+have found
+contrast between the face shape and
+
+818
+00:13:07,910 --> 00:13:07,920
+contrast between the face shape and
+ 
+
+819
+00:13:07,920 --> 00:13:10,629
+contrast between the face shape and
+hairstyle is attractive in men
+
+820
+00:13:10,629 --> 00:13:10,639
+hairstyle is attractive in men
+ 
+
+821
+00:13:10,639 --> 00:13:12,870
+hairstyle is attractive in men
+likewise the drooping bangs also help
+
+822
+00:13:12,870 --> 00:13:12,880
+likewise the drooping bangs also help
+ 
+
+823
+00:13:12,880 --> 00:13:15,350
+likewise the drooping bangs also help
+cover aspects of his aging hairline
+
+824
+00:13:15,350 --> 00:13:15,360
+cover aspects of his aging hairline
+ 
+
+825
+00:13:15,360 --> 00:13:17,269
+cover aspects of his aging hairline
+and since he has relatively strong bone
+
+826
+00:13:17,269 --> 00:13:17,279
+and since he has relatively strong bone
+ 
+
+827
+00:13:17,279 --> 00:13:19,269
+and since he has relatively strong bone
+structure his hair and face
+
+828
+00:13:19,269 --> 00:13:19,279
+structure his hair and face
+ 
+
+829
+00:13:19,279 --> 00:13:21,269
+structure his hair and face
+have aged quite well for someone close
+
+830
+00:13:21,269 --> 00:13:21,279
+have aged quite well for someone close
+ 
+
+831
+00:13:21,279 --> 00:13:22,470
+have aged quite well for someone close
+to 60.
+
+832
+00:13:22,470 --> 00:13:22,480
+to 60.
+ 
+
+833
+00:13:22,480 --> 00:13:24,310
+to 60.
+when his hair is pulled tightly to the
+
+834
+00:13:24,310 --> 00:13:24,320
+when his hair is pulled tightly to the
+ 
+
+835
+00:13:24,320 --> 00:13:25,990
+when his hair is pulled tightly to the
+sides he doesn't have the facial
+
+836
+00:13:25,990 --> 00:13:26,000
+sides he doesn't have the facial
+ 
+
+837
+00:13:26,000 --> 00:13:27,990
+sides he doesn't have the facial
+masculinity in the upper third
+
+838
+00:13:27,990 --> 00:13:28,000
+masculinity in the upper third
+ 
+
+839
+00:13:28,000 --> 00:13:29,990
+masculinity in the upper third
+so mainly the sharp inclination of the
+
+840
+00:13:29,990 --> 00:13:30,000
+so mainly the sharp inclination of the
+ 
+
+841
+00:13:30,000 --> 00:13:31,030
+so mainly the sharp inclination of the
+forehead and
+
+842
+00:13:31,030 --> 00:13:31,040
+forehead and
+ 
+
+843
+00:13:31,040 --> 00:13:33,670
+forehead and
+brow ridge to pull off the look instead
+
+844
+00:13:33,670 --> 00:13:33,680
+brow ridge to pull off the look instead
+ 
+
+845
+00:13:33,680 --> 00:13:35,350
+brow ridge to pull off the look instead
+looking like a sorry tim burton
+
+846
+00:13:35,350 --> 00:13:35,360
+looking like a sorry tim burton
+ 
+
+847
+00:13:35,360 --> 00:13:36,389
+looking like a sorry tim burton
+character
+
+848
+00:13:36,389 --> 00:13:36,399
+character
+ 
+
+849
+00:13:36,399 --> 00:13:38,870
+character
+granted that jon hamm is much younger
+
+850
+00:13:38,870 --> 00:13:38,880
+granted that jon hamm is much younger
+ 
+
+851
+00:13:38,880 --> 00:13:40,710
+granted that jon hamm is much younger
+his appearance is far more masculine
+
+852
+00:13:40,710 --> 00:13:40,720
+his appearance is far more masculine
+ 
+
+853
+00:13:40,720 --> 00:13:41,430
+his appearance is far more masculine
+than depps
+
+854
+00:13:41,430 --> 00:13:41,440
+than depps
+ 
+
+855
+00:13:41,440 --> 00:13:43,350
+than depps
+who has more pretty boy feminine
+
+856
+00:13:43,350 --> 00:13:43,360
+who has more pretty boy feminine
+ 
+
+857
+00:13:43,360 --> 00:13:45,910
+who has more pretty boy feminine
+features as explained in the skull shape
+
+858
+00:13:45,910 --> 00:13:45,920
+features as explained in the skull shape
+ 
+
+859
+00:13:45,920 --> 00:13:46,470
+features as explained in the skull shape
+video
+
+860
+00:13:46,470 --> 00:13:46,480
+video
+ 
+
+861
+00:13:46,480 --> 00:13:48,790
+video
+with examples the shape of the upper
+
+862
+00:13:48,790 --> 00:13:48,800
+with examples the shape of the upper
+ 
+
+863
+00:13:48,800 --> 00:13:49,990
+with examples the shape of the upper
+third and face shape
+
+864
+00:13:49,990 --> 00:13:50,000
+third and face shape
+ 
+
+865
+00:13:50,000 --> 00:13:52,069
+third and face shape
+dictate if you can pull off this swept
+
+866
+00:13:52,069 --> 00:13:52,079
+dictate if you can pull off this swept
+ 
+
+867
+00:13:52,079 --> 00:13:54,150
+dictate if you can pull off this swept
+back look and the more angular the
+
+868
+00:13:54,150 --> 00:13:54,160
+back look and the more angular the
+ 
+
+869
+00:13:54,160 --> 00:13:54,710
+back look and the more angular the
+forehead
+
+870
+00:13:54,710 --> 00:13:54,720
+forehead
+ 
+
+871
+00:13:54,720 --> 00:13:57,829
+forehead
+the better for masculinity however all
+
+872
+00:13:57,829 --> 00:13:57,839
+the better for masculinity however all
+ 
+
+873
+00:13:57,839 --> 00:13:58,710
+the better for masculinity however all
+of this aside
+
+874
+00:13:58,710 --> 00:13:58,720
+of this aside
+ 
+
+875
+00:13:58,720 --> 00:14:00,870
+of this aside
+the main reason for his preference could
+
+876
+00:14:00,870 --> 00:14:00,880
+the main reason for his preference could
+ 
+
+877
+00:14:00,880 --> 00:14:02,389
+the main reason for his preference could
+just be much simpler
+
+878
+00:14:02,389 --> 00:14:02,399
+just be much simpler
+ 
+
+879
+00:14:02,399 --> 00:14:04,230
+just be much simpler
+it's from a period in the 90s where it
+
+880
+00:14:04,230 --> 00:14:04,240
+it's from a period in the 90s where it
+ 
+
+881
+00:14:04,240 --> 00:14:06,389
+it's from a period in the 90s where it
+was the norm and he simply stuck with
+
+882
+00:14:06,389 --> 00:14:06,399
+was the norm and he simply stuck with
+ 
+
+883
+00:14:06,399 --> 00:14:07,269
+was the norm and he simply stuck with
+the middle part
+
+884
+00:14:07,269 --> 00:14:07,279
+the middle part
+ 
+
+885
+00:14:07,279 --> 00:14:09,750
+the middle part
+because he could johnny depp and the
+
+886
+00:14:09,750 --> 00:14:09,760
+because he could johnny depp and the
+ 
+
+887
+00:14:09,760 --> 00:14:10,550
+because he could johnny depp and the
+middle part
+
+888
+00:14:10,550 --> 00:14:10,560
+middle part
+ 
+
+889
+00:14:10,560 --> 00:14:13,110
+middle part
+is very different to a middle aged man
+
+890
+00:14:13,110 --> 00:14:13,120
+is very different to a middle aged man
+ 
+
+891
+00:14:13,120 --> 00:14:15,430
+is very different to a middle aged man
+suddenly adopting a middle part himself
+
+892
+00:14:15,430 --> 00:14:15,440
+suddenly adopting a middle part himself
+ 
+
+893
+00:14:15,440 --> 00:14:17,750
+suddenly adopting a middle part himself
+to hide a bald spot instead it's
+
+894
+00:14:17,750 --> 00:14:17,760
+to hide a bald spot instead it's
+ 
+
+895
+00:14:17,760 --> 00:14:19,430
+to hide a bald spot instead it's
+something that works with his hairline
+
+896
+00:14:19,430 --> 00:14:19,440
+something that works with his hairline
+ 
+
+897
+00:14:19,440 --> 00:14:21,910
+something that works with his hairline
+and has grown with his style another
+
+898
+00:14:21,910 --> 00:14:21,920
+and has grown with his style another
+ 
+
+899
+00:14:21,920 --> 00:14:22,550
+and has grown with his style another
+analogy
+
+900
+00:14:22,550 --> 00:14:22,560
+analogy
+ 
+
+901
+00:14:22,560 --> 00:14:24,150
+analogy
+would be british billionaire richard
+
+902
+00:14:24,150 --> 00:14:24,160
+would be british billionaire richard
+ 
+
+903
+00:14:24,160 --> 00:14:26,230
+would be british billionaire richard
+branson who has always kept his
+
+904
+00:14:26,230 --> 00:14:26,240
+branson who has always kept his
+ 
+
+905
+00:14:26,240 --> 00:14:28,870
+branson who has always kept his
+long flowing mane and has an even more
+
+906
+00:14:28,870 --> 00:14:28,880
+long flowing mane and has an even more
+ 
+
+907
+00:14:28,880 --> 00:14:30,870
+long flowing mane and has an even more
+masculine face than depth that works
+
+908
+00:14:30,870 --> 00:14:30,880
+masculine face than depth that works
+ 
+
+909
+00:14:30,880 --> 00:14:33,750
+masculine face than depth that works
+with this style regardless of age
+
+910
+00:14:33,750 --> 00:14:33,760
+with this style regardless of age
+ 
+
+911
+00:14:33,760 --> 00:14:35,590
+with this style regardless of age
+if you've enjoyed the content then
+
+912
+00:14:35,590 --> 00:14:35,600
+if you've enjoyed the content then
+ 
+
+913
+00:14:35,600 --> 00:14:37,509
+if you've enjoyed the content then
+please do subscribe to the channel
+
+914
+00:14:37,509 --> 00:14:37,519
+please do subscribe to the channel
+ 
+
+915
+00:14:37,519 --> 00:14:39,670
+please do subscribe to the channel
+and leave a comment down below on what
+
+916
+00:14:39,670 --> 00:14:39,680
+and leave a comment down below on what
+ 
+
+917
+00:14:39,680 --> 00:14:40,790
+and leave a comment down below on what
+you thought and
+
+918
+00:14:40,790 --> 00:14:40,800
+you thought and
+ 
+
+919
+00:14:40,800 --> 00:14:43,030
+you thought and
+who you would like to see next if you
+
+920
+00:14:43,030 --> 00:14:43,040
+who you would like to see next if you
+ 
+
+921
+00:14:43,040 --> 00:14:45,030
+who you would like to see next if you
+would like for your face to be analyzed
+
+922
+00:14:45,030 --> 00:14:45,040
+would like for your face to be analyzed
+ 
+
+923
+00:14:45,040 --> 00:14:45,430
+would like for your face to be analyzed
+and
+
+924
+00:14:45,430 --> 00:14:45,440
+and
+ 
+
+925
+00:14:45,440 --> 00:14:47,430
+and
+learn about your features you can order
+
+926
+00:14:47,430 --> 00:14:47,440
+learn about your features you can order
+ 
+
+927
+00:14:47,440 --> 00:14:48,629
+learn about your features you can order
+an aesthetics report
+
+928
+00:14:48,629 --> 00:14:48,639
+an aesthetics report
+ 
+
+929
+00:14:48,639 --> 00:14:59,840
+an aesthetics report
+over at the coupe's website
+
+930
+00:14:59,840 --> 00:14:59,850
+
+ 
+
+931
+00:14:59,850 --> 00:15:01,350
+
+[Music]
+
+932
+00:15:01,350 --> 00:15:01,360
+[Music]
+ 
+
+933
+00:15:01,360 --> 00:15:03,440
+[Music]
+you
+

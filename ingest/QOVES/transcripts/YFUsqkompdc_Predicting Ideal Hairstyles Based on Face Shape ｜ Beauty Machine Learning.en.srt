@@ -1,0 +1,747 @@
+1
+00:00:00,410 --> 00:00:11,490
+Predicting the PERFECT hairstyle from your
+face shape
+
+2
+00:00:11,490 --> 00:00:16,170
+Facial identification systems can be used
+to recommend the most complimentary hairstyles
+
+3
+00:00:16,170 --> 00:00:21,039
+for any individual's facial shape.
+
+4
+00:00:21,039 --> 00:00:26,490
+Machine learning systems can use basic information
+from your facial morphology to predict objectively
+
+5
+00:00:26,490 --> 00:00:42,170
+what features will best suit your face.
+
+6
+00:00:42,170 --> 00:00:46,989
+This can be done by evaluating many things
+like your ocular morphology, which is the
+
+7
+00:00:46,989 --> 00:00:51,989
+size and shape of your eyes determined through
+your skull composition, eye colour and eyelid
+
+8
+00:00:51,989 --> 00:00:52,989
+shape.
+
+9
+00:00:52,989 --> 00:00:57,180
+It can also be done through your jaw shape,
+looking at how it compliments your teeth and
+
+10
+00:00:57,180 --> 00:00:58,180
+cheekbones.
+
+11
+00:00:58,180 --> 00:01:02,760
+Most easily however, machine learning systems
+can use your overall facial shape, defined
+
+12
+00:01:02,760 --> 00:01:07,620
+by a facial recognition classifier, to recommend
+certain features that would best suit your
+
+13
+00:01:07,620 --> 00:01:08,620
+face.
+
+14
+00:01:08,620 --> 00:01:13,050
+Today we will look more closely at how face
+shape classifiers can be used to predict the
+
+15
+00:01:13,050 --> 00:01:14,660
+perfect hairstyle.
+
+16
+00:01:14,660 --> 00:01:21,680
+A 2018 paper by Pasupa et al outlines a support
+vector machine that has been in construction
+
+17
+00:01:21,680 --> 00:01:27,250
+which recommends a chosen hairstyle for a
+user based on scientific aesthetics evidence.
+
+18
+00:01:27,250 --> 00:01:31,970
+From there, it allows the user to ‘wear’
+a certain hairstyle and see how they look.
+
+19
+00:01:31,970 --> 00:01:35,880
+The basis of this technology comes down to
+being able to divide face shape into five
+
+20
+00:01:35,880 --> 00:01:36,880
+main categories.
+
+21
+00:01:36,880 --> 00:01:43,980
+The main categories are one, an oblong shape,
+defined by a long thin face and an equal width
+
+22
+00:01:43,980 --> 00:01:46,500
+for your forehead, cheeks, and jawline.
+
+23
+00:01:46,500 --> 00:01:51,270
+An oblong shaped face is also defined by a
+chin with a very slight curve.
+
+24
+00:01:51,270 --> 00:01:55,930
+Sarah Jessica Parker and Alexa chung are two
+well known attractive individuals with this
+
+25
+00:01:55,930 --> 00:01:57,250
+face shape.
+
+26
+00:01:57,250 --> 00:02:01,730
+Looking at Alexa here, you can see that the
+distance between the two sides of her forehead,
+
+27
+00:02:01,730 --> 00:02:06,440
+the two sides of her Cheekbones and the two
+sides of her Jaw are a very similar length,
+
+28
+00:02:06,440 --> 00:02:08,319
+along with the characteristic slight curve
+in the chin.
+
+29
+00:02:08,319 --> 00:02:09,319
+Oblong shaped faces are also referred to as
+rectangular faces, due to the equal width
+
+30
+00:02:09,319 --> 00:02:10,319
+along the whole face.
+
+31
+00:02:10,319 --> 00:02:14,020
+The second main face shape category is the
+round shape, characterised by a very circular
+
+32
+00:02:14,020 --> 00:02:17,040
+head in which the cheekbones are the widest
+part of the face.
+
+33
+00:02:17,040 --> 00:02:22,220
+On top of that, the chin of a round face is
+significantly curved and the sides of your
+
+34
+00:02:22,220 --> 00:02:27,100
+face curve outwards, instead of being straight
+like they are in an oblong shape.
+
+35
+00:02:27,100 --> 00:02:32,500
+Jennifer Lawrence is one lady with a circular
+shaped face, and as you can see here, the
+
+36
+00:02:32,500 --> 00:02:37,500
+sides of her face extend outwards as we move
+from the forehead to the cheekbones, and then
+
+37
+00:02:37,500 --> 00:02:42,130
+back inward as we move from the cheekbone
+to the chin, showing that her cheekbones are
+
+38
+00:02:42,130 --> 00:02:44,190
+the widest part of her face.
+
+39
+00:02:44,190 --> 00:02:47,840
+Moving on to the next face shape, we have
+‘oval shape’.
+
+40
+00:02:47,840 --> 00:02:52,880
+An oval shaped face is characterized by a
+tall forehead, cheekbones as the widest part
+
+41
+00:02:52,880 --> 00:03:09,370
+of your face, and an overall face that is
+longer than it is wide.
+
+42
+00:03:09,370 --> 00:03:13,980
+Oval shaped faces, whilst also having the
+cheekbones as the widest part of the face,
+
+43
+00:03:13,980 --> 00:03:19,020
+are longer than round faces and have a smaller
+difference in length between the forehead
+
+44
+00:03:19,020 --> 00:03:20,420
+and cheekbones.
+
+45
+00:03:20,420 --> 00:03:25,180
+If we look at Blake Lively’s face here,
+we can see that it is much longer than it
+
+46
+00:03:25,180 --> 00:03:29,760
+is wide, and the cheekbones once again are
+the widest part of the face.
+
+47
+00:03:29,760 --> 00:03:46,400
+The fourth of the five main face shapes is
+the square shaped face.
+
+48
+00:03:46,400 --> 00:03:53,630
+This shape, unlike the oval shape, has the
+same overall height, that is from the forehead
+
+49
+00:03:53,630 --> 00:03:58,630
+to the chin, as it does width, which is from
+cheekbone to cheekbone.
+
+50
+00:03:58,630 --> 00:04:10,080
+As well as this, the sides of your face are
+very straight, meaning there is not much difference
+
+51
+00:04:10,080 --> 00:04:17,490
+in width between the forehead and the cheekbone
+(much like the oblong shaped face).
+
+52
+00:04:17,490 --> 00:04:22,890
+It is also typical of square shaped faces
+to have sharp and angular features, like a
+
+53
+00:04:22,890 --> 00:04:23,890
+sharp jawline.
+
+54
+00:04:23,890 --> 00:04:28,580
+In this picture, Cameron Diaz is accentuating
+the traits of a square face, shown through
+
+55
+00:04:28,580 --> 00:04:35,320
+the constant width all along her face (shown
+by these horizontal lines across the face),
+
+56
+00:04:35,320 --> 00:04:40,500
+a similar width and height of her overall
+face, and through sharp features like her
+
+57
+00:04:40,500 --> 00:04:41,500
+jawline.
+
+58
+00:04:41,500 --> 00:05:00,770
+The final of the five main face shapes is
+the heart shaped face.
+
+59
+00:05:00,770 --> 00:05:06,970
+In a heart shaped face, the forehead is the
+widest part of the face, and your chin is
+
+60
+00:05:06,970 --> 00:05:08,320
+particularly pointed.
+
+61
+00:05:08,320 --> 00:05:13,060
+It is also typical of a heart shaped face
+to have a widow’s peak, a distinct peak
+
+62
+00:05:13,060 --> 00:05:17,940
+of the hairline at the centre of the forehead.
+
+63
+00:05:17,940 --> 00:05:32,730
+Now, of course, we cannot simplify the distinct
+and unique facial diversity into five main
+
+64
+00:05:32,730 --> 00:05:41,720
+facial categories, and there are further shapes
+like the diamond shape, with a narrow hairline,
+
+65
+00:05:41,720 --> 00:05:45,820
+high cheekbones and a pointed chin similar
+to the heart shaped face, as well as the triangular
+
+66
+00:05:45,820 --> 00:05:53,500
+face shape, which has a broad face shape tapering
+down to a much narrower jawline and chin.
+
+67
+00:05:53,500 --> 00:06:00,729
+Now, after all this description of face shapes,
+there is considerable scientific evidence
+
+68
+00:06:00,729 --> 00:06:04,949
+to suggest that each unique face shape has
+a set of hairstyles which best compliment
+
+69
+00:06:04,949 --> 00:06:05,949
+them.
+
+70
+00:06:05,949 --> 00:06:10,530
+Some basic geometrical rules defined through
+aesthetics guidelines make for objective reasoning
+
+71
+00:06:10,530 --> 00:06:13,210
+as to which hairstyle works for which shape.
+
+72
+00:06:13,210 --> 00:06:19,419
+This objectivity and geometrical application
+allows machine learning systems to a) identify
+
+73
+00:06:19,419 --> 00:06:24,240
+quickly which facial shape people are, taking
+specific consideration into the width and
+
+74
+00:06:24,240 --> 00:06:28,110
+height of the overall face as well as the
+width of the forehead, cheekbones and jawline
+
+75
+00:06:28,110 --> 00:06:33,540
+and shape of the chin and b) recommend the
+most suitable hairstyle based on this information
+
+76
+00:06:33,540 --> 00:06:39,250
+presented in A. Now, to develop the technology,
+the research stated that it coded a facial
+
+77
+00:06:39,250 --> 00:06:44,470
+shape recognition classifier using the characteristics
+for each face shape measured above, and trained
+
+78
+00:06:44,470 --> 00:06:49,550
+the system using 1000 relevant faces, simply
+through a google image search.
+
+79
+00:06:49,550 --> 00:06:54,460
+To train this system, the researchers compared
+the manual labelling of face shapes from volunteers
+
+80
+00:06:54,460 --> 00:06:59,710
+and compared them to the facial shape recognition
+system to ensure consistency.
+
+81
+00:06:59,710 --> 00:07:04,160
+After this point, a landmark localisation
+technique, called the ‘Active Appearance
+
+82
+00:07:04,160 --> 00:07:09,639
+Model’ looks at vital points on the face
+and skin pigmentation, separating the hair
+
+83
+00:07:09,639 --> 00:07:14,610
+and forehead allowing them to calculate the
+geometric features to represent face shape.
+
+84
+00:07:14,610 --> 00:07:19,130
+This Active Appearance Model technology, alongside
+mathematical ratios of the height to the face
+
+85
+00:07:19,130 --> 00:07:23,669
+to the width, the distance between the jaws,
+the distance between the chin and the bottom
+
+86
+00:07:23,669 --> 00:07:27,930
+of the mouth, the angle between the straight
+line from the boundary of the face at a considered
+
+87
+00:07:27,930 --> 00:07:33,139
+point to the chin point and many more have
+allowed them to recognise which hairstyles
+
+88
+00:07:33,139 --> 00:07:37,420
+are best, which we will get onto now.
+
+89
+00:07:37,420 --> 00:07:40,639
+If you're enjoying the content remember to
+like and subscribe to QOVES studio.
+
+90
+00:07:40,639 --> 00:07:46,940
+One of the issues in developing AI technology
+is the role of ethnic bias due to a lack of
+
+91
+00:07:46,940 --> 00:07:48,350
+training data.
+
+92
+00:07:48,350 --> 00:07:53,370
+This paper uses only East Asian faces for
+training to show that it is possible.
+
+93
+00:07:53,370 --> 00:08:00,050
+Our face shape classifier currently in development
+and virtually all of our AI tools are trained
+
+94
+00:08:00,050 --> 00:08:05,570
+using the Fairface dataset which has equal
+weightings of 7 racial groups which is the
+
+95
+00:08:05,570 --> 00:08:07,680
+best machine learning has currently.
+
+96
+00:08:07,680 --> 00:08:12,940
+We’re going to make a full video on racial
+bias in AI beauty because it’s a very relevant
+
+97
+00:08:12,940 --> 00:08:17,970
+topic to our work but I wanted to clear things
+up and acknowledge the current limitations
+
+98
+00:08:17,970 --> 00:08:29,180
+we have in the machine learning field in this
+video too.
+
+99
+00:08:29,180 --> 00:08:35,039
+The Support vector machine recommends hairstyles
+based on four attributes, the length, being
+
+100
+00:08:35,039 --> 00:08:39,820
+either pixie (which is wear the short hair
+sits above the head), short (which is around
+
+101
+00:08:39,820 --> 00:08:43,309
+ear/neck length), mid, and long.
+
+102
+00:08:43,309 --> 00:08:48,569
+The next attribute the system recommends based
+on is the style, which can be either straight,
+
+103
+00:08:48,569 --> 00:08:50,779
+wavy, or a mix of the two.
+
+104
+00:08:50,779 --> 00:08:54,939
+The third attribute is the fringe, where the
+algorithm decides whether you should have
+
+105
+00:08:54,939 --> 00:09:00,379
+no fringe, a straight fringe that goes across
+the lining of the eyes, or a side swept fringe
+
+106
+00:09:00,379 --> 00:09:02,649
+which hangs on one side of the forehead.
+
+107
+00:09:02,649 --> 00:09:06,749
+The last attribute is whether the hair should
+be layered or not, which is a hairstyle that
+
+108
+00:09:06,749 --> 00:09:09,560
+gives the illusion of length and volume.
+
+109
+00:09:09,560 --> 00:09:13,040
+After these recommendations are given, the
+technology can then map the hairstyle onto
+
+110
+00:09:13,040 --> 00:09:20,209
+the face using specific reference points related
+to the forehead, chin and cheekbones.
+
+111
+00:09:20,209 --> 00:09:25,790
+For a round shaped face, the technology suggests
+a medium length hairstyle, about shoulder
+
+112
+00:09:25,790 --> 00:09:27,429
+length, with a side swept fringe.
+
+113
+00:09:27,429 --> 00:09:32,019
+Both curling and straight hair are recommended,
+however the hairstyle should be used to create
+
+114
+00:09:32,019 --> 00:09:36,430
+extra height in the face, and as such, it
+should not be tucked behind the ears as this
+
+115
+00:09:36,430 --> 00:09:40,920
+will accentuate the roundness of the face,
+contrary to the idea of adding height.
+
+116
+00:09:40,920 --> 00:09:47,160
+If we look back to our image of Jennifer Lawrence,
+a typical example of a round face, she uses
+
+117
+00:09:47,160 --> 00:09:53,259
+medium length hair, a side-swept fringe on
+one side and a slightly curved style, and
+
+118
+00:09:53,259 --> 00:09:57,420
+actually does tuck behind her hair, but only
+on one side.
+
+119
+00:09:57,420 --> 00:10:03,910
+Here is a summary of the recommendations it
+will generally give.
+
+120
+00:10:03,910 --> 00:10:09,069
+These researchers are not facial aestheticians
+and so their advice is limited by language,
+
+121
+00:10:09,069 --> 00:10:14,999
+preciseness and accuracy, but their methodology
+is definitely robust.
+
+122
+00:10:14,999 --> 00:10:20,279
+For the QOVES model we intend to include more
+races (which is a given) and with that comes
+
+123
+00:10:20,279 --> 00:10:26,009
+greater inclusivity for black and arabian
+hairstyles which are often neglected in AI.
+
+124
+00:10:26,009 --> 00:10:31,790
+If you are a hairstylist or have some experience
+with recommending hairstyles, we’d like
+
+125
+00:10:31,790 --> 00:10:38,540
+to hear from you at jobs@qoves.com so that
+the advice our tool gives is as indepth as
+
+126
+00:10:38,540 --> 00:10:39,540
+possible.
+
+127
+00:10:39,540 --> 00:10:41,649
+It’s a community effort.
+
+128
+00:10:41,649 --> 00:10:47,670
+For the square shaped face, a hairstyle will
+be most attractive if it softens the hard
+
+129
+00:10:47,670 --> 00:10:52,100
+and sharp structures of the face, opposite
+to what is recommended with the round shape.
+
+130
+00:10:52,100 --> 00:10:56,879
+However, much like the round shape, the hairstyle
+should be used to try to add height to the
+
+131
+00:10:56,879 --> 00:10:57,879
+face.
+
+132
+00:10:57,879 --> 00:11:01,839
+To achieve this, it is recommended once again
+that a side swept fringe should be utilised,
+
+133
+00:11:01,839 --> 00:11:06,339
+as this will soften the hard and sharp corners
+of the face out, and it is recommended that
+
+134
+00:11:06,339 --> 00:11:08,940
+the style have a medium to long hair length,
+as this will create the perception of added
+
+135
+00:11:08,940 --> 00:11:09,940
+height to the face.
+
+136
+00:11:09,940 --> 00:11:13,500
+A strong and straight fringe is not recommended
+as this will accentuate the sharp elements
+
+137
+00:11:13,500 --> 00:11:14,500
+of the face.
+
+138
+00:11:14,500 --> 00:11:17,760
+As for the oval shaped face, you are the lucky
+ones!
+
+139
+00:11:17,760 --> 00:11:22,209
+With the shape being linked to a wide variety
+of hairstyles that can be considered most
+
+140
+00:11:22,209 --> 00:11:23,209
+attractive.
+
+141
+00:11:23,209 --> 00:11:27,129
+Unlike the round and square shapes though,
+it is advised against trying to add extra
+
+142
+00:11:27,129 --> 00:11:31,269
+height to your face shape, as the oval shape
+is already quite long.
+
+143
+00:11:31,269 --> 00:11:37,759
+For the oblong, or rectangular shaped face,
+curly hair is recommended as is short hair.
+
+144
+00:11:37,759 --> 00:11:41,319
+These features will reduce the height of the
+face, and will create the idea of a fuller
+
+145
+00:11:41,319 --> 00:11:43,619
+(defined as more surface area) face, which
+is recommended for facial harmony.
+
+146
+00:11:43,619 --> 00:11:47,019
+Finally, for the heart shaped face, a side
+swept fringe is suggested by the technology
+
+147
+00:11:47,019 --> 00:11:51,367
+to ensure width is maintained down the face
+(as the heart shape tends to get thinner as
+
+148
+00:11:51,367 --> 00:11:54,870
+it gets lower), long and layered hair is also
+recommended, with the option to be either
+
+149
+00:11:54,870 --> 00:12:19,660
+curly 
+or straight.
+
+150
+00:12:19,660 --> 00:12:45,949
+Overall, the facial shape of anyone can be
+objectively defined by looking at the skull
+
+151
+00:12:45,949 --> 00:12:50,980
+morphology, with specific reference to the
+chin, cheekbones and forehead, with special
+
+152
+00:12:50,980 --> 00:12:54,089
+consideration to their relationship to each
+other.
+
+153
+00:12:54,089 --> 00:13:00,129
+From this, specific hairstyles can be recommended
+that focus on the length, style, fringe and
+
+154
+00:13:00,129 --> 00:13:15,850
+layers 
+
+155
+00:13:15,850 --> 00:13:46,149
+of 
+the hair such that 
+
+156
+00:13:46,149 --> 00:14:05,799
+the specific features of the face are complimented
+well.
+
